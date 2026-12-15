@@ -1,6 +1,0 @@
-# Old URL -> new URL, one per line, 301 for permanent moves.
-# Only for pages from docs/url-contract.md that were renamed or removed.
-# Never send everything to the home page.
-#
-# Example:
-# /services/kredit   /services/finanzierung   301
