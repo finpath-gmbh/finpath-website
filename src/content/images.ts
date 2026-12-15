@@ -68,7 +68,7 @@ export const teamPhotos = {
   noah: img("/images/team/noah.jpg", 256, 256),
   mevan: img("/images/team/mevan.jpg", 256, 256),
   ruth: img("/images/team/ruth.jpg", 256, 256),
-  afraz: img("/images/team/afraz.jpg", 256, 256),
+  afraz: img("/images/team/afraz.jpg", 376, 414),
   daniel: img("/images/team/daniel.jpg", 256, 256),
   pavel: img("/images/team/pavel.jpg", 256, 256),
   marc: img("/images/team/marc.jpg", 256, 256),
