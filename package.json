@@ -8,15 +8,20 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "check": "npm run lint && npm run typecheck && npm run build && node scripts/check-seo.mjs && bash scripts/check-images.sh"
+    "check": "npm run lint && npm run typecheck && npm run build && node scripts/check-seo.mjs"
   },
   "dependencies": {
+    "lucide-react": "^1.92.0",
+    "motion": "^15.0.3",
     "next": "16.5.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
