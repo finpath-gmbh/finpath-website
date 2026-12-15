@@ -2,17 +2,21 @@
 // Checks every prerendered page after `npm run build`.
 // Each page needs: a <title>, a meta description, a canonical link on https://finpath.ch,
 // exactly one <h1>, and alt text on every <img>. Error pages are skipped.
+// Route templates of dynamic routes (for example "blog/[slug].html") are skipped too:
+// Next.js writes them as an empty or fallback shell, never as a page a visitor gets.
+// Every prerendered slug page of those routes ("blog/<slug>.html") is still checked.
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 
 const root = ".next/server/app";
 const skip = new Set(["_not-found.html", "_global-error.html"]);
+const routeTemplate = /^\[.+\]\.html$/;
 
 function htmlFiles(dir) {
   return readdirSync(dir).flatMap((name) => {
     const path = join(dir, name);
     if (statSync(path).isDirectory()) return htmlFiles(path);
-    return name.endsWith(".html") && !skip.has(name) ? [path] : [];
+    return name.endsWith(".html") && !skip.has(name) && !routeTemplate.test(name) ? [path] : [];
   });
 }
 
