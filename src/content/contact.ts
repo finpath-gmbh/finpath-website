@@ -4,18 +4,18 @@ import type { PageHeroContent, PageMeta } from "./types";
 
 export const contactMeta: PageMeta = {
   title: "Kontakt",
-  description: "Schreib uns oder buche ein kostenloses Kennenlerngespräch.",
+  description: "Schreib uns oder buche ein kostenloses Erstgespräch: 15 Minuten per Videocall.",
 };
 
 export const contactHero: PageHeroContent = {
   eyebrow: "Kontakt",
   title: "Schreib uns – wir",
   highlight: "melden uns schnell.",
-  text: "Am einfachsten buchst du direkt ein kostenloses Kennenlerngespräch. Oder du schreibst uns kurz, worum es geht.",
+  text: "Am einfachsten buchst du direkt ein kostenloses und unverbindliches Erstgespräch: 15 Minuten per Videocall. Oder du schreibst uns kurz, worum es geht.",
 };
 
 export const contactChannels = {
-  booking: { title: "Kennenlerngespräch buchen", text: "Kostenlos, unverbindlich, digital", href: links.booking },
+  booking: { title: "Erstgespräch buchen", text: "15 Min. per Videocall, kostenlos und unverbindlich", href: links.booking },
   list: [
     { icon: "Mail", label: company.email, href: `mailto:${company.email}` },
     { icon: "Phone", label: company.phone, href: company.phoneHref },
@@ -31,7 +31,7 @@ export const contactChannels = {
  * TODO(CTO): connect it to an endpoint (for example the Finly API) so requests arrive in Finly automatically.
  */
 export const contactForm = {
-  topics: ["Kennenlerngespräch", "Versicherungen", "Vorsorge", "Steuern", "Hypothek & Eigenheim", "Abo", "Etwas anderes"],
+  topics: ["Erstgespräch (15 Min. per Video)", "Versicherungen", "Vorsorge", "Steuern", "Hypothek & Eigenheim", "Abo", "Etwas anderes"],
   note: "Mit dem Absenden öffnet sich dein Mailprogramm mit der vorbereiteten Nachricht.",
   recipient: company.email,
   labels: { name: "Name", email: "E-Mail", phone: "Telefon", topic: "Thema", message: "Nachricht" },

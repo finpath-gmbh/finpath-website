@@ -56,7 +56,7 @@ export const advisorHomePhotos: PhotoStripItem[] = [
 
 export const advisorPaths: { title: string; text: string; href: string; image: ImageAsset }[] = [
   { title: "Warum Finpath", text: "Ehrlicher Vergleich mit Grossbrokern – und was du bei uns bekommst.", href: "/berater/warum", image: pfaediArt.pushA },
-  { title: "Unsere Technologie", text: "Finly, Advisely, Peerly und die Support-KI im Alltag.", href: "/berater/technologie", image: pfaediArt.pushB },
+  { title: "Unsere Technologie", text: "Finly, Advisely, Kundenportal und die Support-KI im Alltag.", href: "/berater/technologie", image: pfaediArt.pushB },
   { title: "Offene Stellen", text: "Finanzberater/in und Junior Advisor – Start ab Februar 2027.", href: "/career", image: pfaediArt.lookUp },
 ];
 
@@ -118,7 +118,7 @@ export const advisorWhyCta: CtaBannerContent = {
 
 export const advisorTechMeta: PageMeta = {
   title: "Technologie – Karriere bei Finpath",
-  description: "Finly, Advisely, Peerly und unsere Support-KI im Alltag.",
+  description: "Finly, Advisely, Kundenportal und unsere Support-KI im Alltag.",
 };
 
 export const advisorTechHero: PageHeroContent = {
@@ -133,7 +133,7 @@ export const techBanner = { text: "Eigene Entwickler. Eigene Systeme. Für Berat
 export const techTools = [
   { name: "Finly", tagline: "CRM & Analyse", text: "Über 100 Datenpunkte pro Kunde, Aufgaben, Dokumente, digitale Signatur und Rechnungen – alles an einem Ort.", image: systemImages.finly },
   { name: "Advisely", tagline: "Beratungstool", text: "Finanzplanungen, Vergleiche und klare Empfehlungen in einem Bruchteil der üblichen Zeit.", image: systemImages.advisely },
-  { name: "Peerly", tagline: "Empfehlungen", text: "Persönliche Links mit Erklärvideos – deine Kunden empfehlen dich mit einem Klick weiter.", image: systemImages.peerly },
+  { name: "Kundenportal", tagline: "App für deine Kunden", text: "Deine Kunden sehen Policen, Dokumente und ihren Status auf dem Handy – und erreichen dich direkt.", image: systemImages.app },
 ];
 
 export const supportAi = {

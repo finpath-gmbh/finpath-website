@@ -32,7 +32,7 @@ export const mainNav: Record<Audience, NavLink[]> = {
 };
 
 export const headerCta: Record<Audience, NavLink> = {
-  kunden: { label: "Kennenlerngespräch", href: links.booking },
+  kunden: { label: "Erstgespräch", href: links.booking },
   berater: { label: "Jetzt bewerben", href: links.apply },
 };
 

@@ -5,7 +5,7 @@
 import { links } from "./company";
 import type { CtaBannerContent, Feature, PageHeroContent, PageMeta, SectionContent } from "./types";
 
-const booking = { label: "Kostenloses Kennenlerngespräch", href: links.booking };
+const booking = { label: "Kostenloses Erstgespräch", href: links.booking };
 
 export const portalMeta: PageMeta = {
   title: "Kundenportal",
@@ -30,7 +30,7 @@ export const portalFeatures: Feature[] = [
 
 export const portalCta: CtaBannerContent = {
   title: "Interesse geweckt?",
-  text: "Vereinbare ein kostenloses Kennenlerngespräch und schau dir unser Angebot persönlich an.",
+  text: "Buche ein kostenloses Erstgespräch: 15 Minuten per Videocall, unverbindlich.",
   primary: booking,
   secondary: { label: "Kontakt", href: "/contact" },
 };
@@ -57,7 +57,7 @@ export const partnerListHead: SectionContent = { eyebrow: "Versicherer und Banke
 
 export const partnerCta: CtaBannerContent = {
   title: "Sichere dir den Zugang zum Netzwerk.",
-  text: "Unverbindlich, kostenlos und digital.",
+  text: "Starte mit einem kostenlosen Erstgespräch: 15 Minuten per Videocall, unverbindlich.",
   primary: booking,
 };
 
@@ -83,6 +83,6 @@ export const promisePoints: Feature[] = [
 
 export const promiseCta: CtaBannerContent = {
   title: "Hol dir die Kontrolle über deine Finanzen.",
-  text: "Unverbindlich, kostenlos und 100 % digital – starte noch heute.",
+  text: "Starte mit einem kostenlosen Erstgespräch: 15 Minuten per Videocall, unverbindlich.",
   primary: booking,
 };

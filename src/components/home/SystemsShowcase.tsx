@@ -52,7 +52,7 @@ export function SystemsShowcase({ systems }: { systems: System[] }) {
                 {...systemImages[system.key]}
                 alt={`${system.name} – ${system.tagline}`}
                 sizes="(min-width: 1024px) 576px, 100vw"
-                className={system.key === "app" ? "max-h-[20rem] w-auto object-contain drop-shadow-2xl" : "w-full max-w-xl object-contain drop-shadow-2xl"}
+                className="max-h-[22rem] w-full max-w-xl object-contain drop-shadow-2xl"
               />
             </div>
             <div>

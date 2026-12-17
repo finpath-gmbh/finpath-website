@@ -40,7 +40,7 @@ Jeder Franken, den du einzahlst, kannst du vom steuerbaren Einkommen abziehen. J
 
 ## Unser Tipp
 
-Lass deine 3a-Strategie einmal prüfen – sie hängt eng mit Pensionskasse, Steuern und deinen Zielen zusammen. Im kostenlosen Kennenlerngespräch schauen wir gemeinsam darauf.`,
+Lass deine 3a-Strategie einmal prüfen – sie hängt eng mit Pensionskasse, Steuern und deinen Zielen zusammen. Im kostenlosen Erstgespräch (15 Minuten per Videocall) schauen wir gemeinsam darauf.`,
   },
   {
     slug: "steuererklaerung-ohne-stress",
@@ -116,6 +116,6 @@ export const blogPostTexts = {
 
 export const blogPostCta = {
   title: "Willst du das für dich prüfen lassen?",
-  text: "Kostenlos und unverbindlich – 100 % digital.",
-  cta: { label: "Kennenlerngespräch buchen", href: links.booking },
+  text: "15 Minuten per Videocall – kostenlos und unverbindlich.",
+  cta: { label: "Kostenloses Erstgespräch (15 Min.)", href: links.booking },
 };

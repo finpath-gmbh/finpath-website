@@ -358,8 +358,8 @@ export const servicesHero: PageHeroContent = {
 
 export const servicesCta: CtaBannerContent = {
   title: "Nicht sicher, wo du anfangen sollst?",
-  text: "Im kostenlosen Kennenlerngespräch schauen wir gemeinsam, wo dein grösster Hebel liegt.",
-  primary: { label: "Kennenlerngespräch buchen", href: links.booking },
+  text: "Im kostenlosen Erstgespräch (15 Minuten per Videocall, unverbindlich) schauen wir gemeinsam, wo dein grösster Hebel liegt.",
+  primary: { label: "Erstgespräch buchen", href: links.booking },
 };
 
 export const servicesExplorerTexts = {
@@ -373,7 +373,7 @@ export const servicesExplorerTexts = {
 
 export const serviceDetailTexts = {
   back: "Alle Leistungen",
-  bookingCta: { label: "Kostenlose Analyse vereinbaren", href: links.booking },
+  bookingCta: { label: "Kostenloses Erstgespräch buchen", href: links.booking },
   factsheetButton: "Factsheet (PDF)",
   helpTitle: { title: "Wobei hilft", highlight: "Finpath?" },
   solutionLabel: "Finpath:",
@@ -386,10 +386,10 @@ export const serviceDetailTexts = {
   factsheetDownload: "Factsheet herunterladen",
   asideTitle: "Interesse geweckt?",
   asideText: (title: string) =>
-    `Vereinbare eine kostenlose Analyse. Wir schauen uns deine Situation zu «${title}» gemeinsam an – digital oder in Glattbrugg.`,
+    `Starte mit einem kostenlosen Erstgespräch: 15 Minuten per Videocall, unverbindlich. Wir schauen uns deine Situation zu «${title}» gemeinsam an.`,
   asidePrimary: { label: "Termin vereinbaren", href: links.booking },
   asideMail: "Lieber per Mail",
-  asideBullets: ["Kostenloses Erstgespräch", "100 % digital möglich", "Ein Ansprechpartner für alles"],
+  asideBullets: ["Kostenloses Erstgespräch (15 Min., Video)", "100 % digital möglich", "Ein Ansprechpartner für alles"],
   relatedTitle: "Passt auch dazu",
   relatedLink: "Ansehen",
 };

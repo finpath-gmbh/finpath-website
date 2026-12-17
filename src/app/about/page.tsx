@@ -46,6 +46,18 @@ export default function AboutPage() {
         <div className="fp-mesh pointer-events-none absolute inset-0 opacity-20" />
         <div className="container-fp relative">
           <SectionHead {...pfaediSection.head} center />
+          <ul className="mb-10 grid gap-5 sm:grid-cols-3">
+            {pfaediSection.scenes.map((scene, i) => (
+              <li key={scene.caption}>
+                <Reveal delay={i * 0.06}>
+                  <figure className="card-s relative overflow-hidden rounded-3xl">
+                    <Image {...scene.image} alt={scene.alt} sizes="(min-width: 640px) 33vw, 100vw" className="aspect-[4/5] w-full object-cover" />
+                    <figcaption className="absolute top-4 left-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-brand-purple">{scene.caption}</figcaption>
+                  </figure>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
           <ul className="grid grid-cols-2 gap-5 sm:grid-cols-4">
             {pfaediSection.crew.map((member, i) => (
               <li key={member.title}>
