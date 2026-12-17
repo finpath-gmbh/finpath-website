@@ -9,6 +9,7 @@ import { FeatureGrid } from "@/components/ui/FeatureGrid";
 import { PhotoStrip } from "@/components/ui/PhotoStrip";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
+import { Guides } from "@/components/ui/Guides";
 import { StatsBar } from "@/components/ui/StatsBar";
 import {
   advisorFeatures,
@@ -27,18 +28,21 @@ export const metadata = pageMetadata(advisorHomeMeta, "/berater");
 export default function AdvisorHomePage() {
   return (
     <>
-      <HomeHero
-        content={advisorHero}
-        photoPfaedi={{
-          place: "floor-left",
-          size: "h-[40%]",
-          look: { pose: "point", prop: "laptop", mood: "grin", look: "left", flip: true, scarf: "gold" },
-        }}
-        figurePfaedi={{ mood: "happy", hat: "purple", look: "left" }}
-      />
-      <section className="container-fp pb-20">
-        <StatsBar stats={advisorStats} />
-      </section>
+      <div className="relative">
+        <Guides />
+        <HomeHero
+          content={advisorHero}
+          photoPfaedi={{
+            place: "floor-left",
+            size: "h-[40%]",
+            look: { pose: "point", prop: "laptop", mood: "grin", look: "left", flip: true, scarf: "gold" },
+          }}
+          figurePfaedi={{ mood: "happy", hat: "purple", look: "left" }}
+        />
+        <section className="container-fp relative pb-20">
+          <StatsBar stats={advisorStats} />
+        </section>
+      </div>
       <section className="container-fp pb-24">
         <SectionHead {...advisorFeaturesHead} mascot={<Pfaedi pose="cheer" mood="grin" hat="gold" className="h-44 w-auto" />} />
         <FeatureGrid items={advisorFeatures} />

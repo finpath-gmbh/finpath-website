@@ -5,10 +5,10 @@
 /* Design tokens                                                       */
 /* ------------------------------------------------------------------ */
 @theme {
-  --color-brand-purple: #512d6d;
-  --color-brand-purple-dark: #3a1f50;
+  --color-brand-purple: #542778;
+  --color-brand-purple-dark: #3d1c58;
   --color-brand-purple-soft: #f1ebf6;
-  --color-brand-gold: #e9b949;
+  --color-brand-gold: #f2c359;
   --color-brand-gold-soft: #fbf3dd;
   --color-brand-paper: #fdfcf9;
   --color-brand-ink: #1f1a24;
@@ -91,11 +91,11 @@ body {
 /* Animated gradient: purple, lavender, gold, peach */
 .fp-mesh {
   background:
-    radial-gradient(at 12% 30%, #e9b949 0, transparent 45%),
+    radial-gradient(at 12% 30%, #f2c359 0, transparent 45%),
     radial-gradient(at 80% 10%, #8a55b5 0, transparent 50%),
     radial-gradient(at 60% 80%, #f3a6a0 0, transparent 45%),
-    radial-gradient(at 30% 90%, #512d6d 0, transparent 55%),
-    linear-gradient(120deg, #512d6d, #a26fd0, #e9b949, #f7c8a0, #512d6d);
+    radial-gradient(at 30% 90%, #542778 0, transparent 55%),
+    linear-gradient(120deg, #542778, #a26fd0, #f2c359, #f7c8a0, #542778);
   background-size: 200% 200%;
   animation: fp-gradient 18s ease infinite;
 }
@@ -119,7 +119,7 @@ body {
 
 /* Fine vertical guide lines */
 .fp-guides {
-  background-image: linear-gradient(to right, rgba(81, 45, 109, 0.06) 1px, transparent 1px);
+  background-image: linear-gradient(to right, rgba(84, 39, 120, 0.06) 1px, transparent 1px);
   background-size: 25% 100%;
 }
 

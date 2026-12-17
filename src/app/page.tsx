@@ -14,6 +14,7 @@ import { Icon } from "@/components/ui/Icon";
 import { PhotoStrip } from "@/components/ui/PhotoStrip";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
+import { Guides } from "@/components/ui/Guides";
 import { StatsBar } from "@/components/ui/StatsBar";
 import { homeCta, homeFeatures, homeFeaturesHead, homeHero, homeMeta, homePeople, homeStats, homeWhy } from "@/content/home";
 import { pfaediArt } from "@/content/images";
@@ -25,14 +26,17 @@ export const metadata = pageMetadata(homeMeta, "/", { absoluteTitle: true });
 export default function HomePage() {
   return (
     <>
-      <HomeHero
-        content={homeHero}
-        photoPfaedi={{ place: "floor-left", size: "h-[40%]", look: { pose: "wave", mood: "happy", look: "right", scarf: "purple" } }}
-        figurePfaedi={{ mood: "grin", hat: "gold", look: "left" }}
-      />
-      <section className="container-fp pb-20">
-        <StatsBar stats={homeStats} />
-      </section>
+      <div className="relative">
+        <Guides />
+        <HomeHero
+          content={homeHero}
+          photoPfaedi={{ place: "floor-left", size: "h-[40%]", look: { pose: "wave", mood: "happy", look: "right", scarf: "purple" } }}
+          figurePfaedi={{ mood: "grin", hat: "gold", look: "left" }}
+        />
+        <section className="container-fp relative pb-20">
+          <StatsBar stats={homeStats} />
+        </section>
+      </div>
       <section className="container-fp pb-20">
         <SectionHead {...homeFeaturesHead} mascot={<Image {...pfaediArt.stack} alt="" sizes="210px" className="h-40 w-auto" />} />
         <FeatureGrid items={homeFeatures} />

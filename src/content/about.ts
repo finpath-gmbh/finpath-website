@@ -1,6 +1,6 @@
 /** Texts of /about (Über uns, for customers). */
 import { company, customerCount } from "./company";
-import { photos } from "./images";
+import { photos, pfaediScenes } from "./images";
 import type { PfaediProps } from "@/components/pfaedi/Pfaedi";
 import type { PhotoStripItem } from "@/components/ui/PhotoStrip";
 import type { CtaBannerContent, Feature, PageHeroContent, PageMeta, SectionContent } from "./types";
@@ -45,6 +45,11 @@ export const pfaediSection = {
     title: "Klein, rund und immer auf dem richtigen Pfad.",
     text: "Die Pfädis sind unsere Maskottchen. Sie begleiten dich durch jedes Finanzthema – von der Krankenkasse bis zum Eigenheim.",
   } satisfies SectionContent,
+  scenes: [
+    { image: pfaediScenes.stopp, alt: "Pfädi hält Geldscheine fest, die zum Fenster hinausfliegen", caption: "Stopp, kein Steuergeld verschenken" },
+    { image: pfaediScenes.laptop, alt: "Pfädi mit Barett und Schal am Laptop", caption: "Säule 3a in fünf Minuten geprüft" },
+    { image: pfaediScenes.sparen, alt: "Pfädi wirft eine Münze ins Sparglas", caption: "CHF 200 im Monat sparen" },
+  ],
   crew: [
     { title: "Die Vorsorgerin", text: "Denkt heute an morgen.", look: { pose: "hold", prop: "coin", mood: "happy" } },
     { title: "Der Beschützer", text: "Versicherungen ohne Lücken.", look: { pose: "wave", prop: "shield", hat: "purple", mood: "grin" } },

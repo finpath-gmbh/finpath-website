@@ -8,8 +8,8 @@ import type { ImageAsset } from "./types";
 const img = (src: string, width: number, height: number): ImageAsset => ({ src, width, height });
 
 export const brand = {
-  logoPurple: img("/images/brand/logo-purple.png", 359, 96),
-  logoWhite: img("/images/brand/logo-white.png", 359, 96),
+  logoPurple: img("/images/brand/logo-purple.png", 598, 160),
+  logoWhite: img("/images/brand/logo-white.png", 598, 160),
 };
 
 export const photos = {
@@ -24,12 +24,12 @@ export const photos = {
   team: img("/images/photos/team.jpg", 1190, 730),
 };
 
-/** Screenshots of our own software (laptop and phone mockups). */
+/** Original device mockups of our own software (Finly, Advisely, customer app). */
 export const systemImages = {
-  finly: img("/images/systems/finly.png", 416, 217),
-  advisely: img("/images/systems/advisely.png", 414, 223),
-  peerly: img("/images/systems/peerly.png", 415, 217),
-  app: img("/images/systems/app.png", 437, 667),
+  finly: img("/images/systems/finly.webp", 683, 512),
+  advisely: img("/images/systems/advisely.webp", 828, 606),
+  adviselyMac: img("/images/systems/advisely-mac.webp", 828, 497),
+  app: img("/images/systems/app.webp", 828, 452),
 };
 
 export const charts = {
@@ -58,6 +58,13 @@ export const pfaediArt = {
   shrug: img("/images/pfaedi/shrug.webp", 769, 761),
   stack: img("/images/pfaedi/stack.webp", 668, 509),
   trio: img("/images/pfaedi/trio.webp", 504, 357),
+};
+
+/** Stills from our own 3D Pfädi video (Higgsfield), cropped without subtitles. */
+export const pfaediScenes = {
+  stopp: img("/images/pfaedi/scene-stopp.webp", 900, 1000),
+  laptop: img("/images/pfaedi/scene-laptop.webp", 900, 1100),
+  sparen: img("/images/pfaedi/scene-sparen.webp", 900, 1133),
 };
 
 /** Default link-preview image (Open Graph), 1200 × 630. */

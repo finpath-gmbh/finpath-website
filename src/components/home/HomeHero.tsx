@@ -13,6 +13,8 @@ export interface HomeHeroContent {
   text: string;
   badges: string[];
   primary: CallToAction;
+  /** Short line under the buttons, e.g. length and format of the first call. */
+  primaryNote?: string;
   secondary: CallToAction;
   referral?: CallToAction;
   image: ImageAsset & { alt: string };
@@ -32,14 +34,13 @@ export function HomeHero({
 }) {
   return (
     <section className="relative overflow-hidden pt-32 pb-24 sm:pt-40">
-      <div className="fp-hero-band fp-mesh opacity-95 [mask-image:linear-gradient(to_bottom,black_55%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent_8%,black_60%)]" />
-      <div className="fp-guides pointer-events-none absolute inset-0 hidden lg:block" />
-      <div className="container-fp relative grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
-        <div className="fp-enter rounded-3xl bg-brand-paper/80 p-1 backdrop-blur-sm lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+      <div className="fp-hero-band fp-mesh opacity-95 [mask-image:linear-gradient(to_bottom,black_55%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent_48%,black_78%)]" />
+      <div className="container-fp relative grid items-center gap-14 lg:grid-cols-2 lg:gap-0">
+        <div className="fp-enter rounded-3xl bg-brand-paper/80 p-1 backdrop-blur-sm lg:bg-transparent lg:p-0 lg:pr-14 lg:backdrop-blur-none">
           <p className="eyebrow mb-5">{content.eyebrow}</p>
           <h1 className="text-[2.6rem] leading-[1.04] font-bold tracking-[-0.03em] sm:text-6xl lg:text-[4.6rem]">
             {content.title}{" "}
-            <span className="bg-linear-to-r from-brand-purple via-[#8a55b5] to-[#c7902a] bg-clip-text text-transparent">{content.highlight}</span>
+            <span className="box-decoration-clone bg-linear-to-r from-brand-purple to-[#7b4aa6] bg-clip-text pb-[0.12em] text-transparent">{content.highlight}</span>
           </h1>
           <p className="lead mt-6 max-w-xl">{content.text}</p>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -50,6 +51,7 @@ export function HomeHero({
               {content.secondary.label}
             </SmartLink>
           </div>
+          {content.primaryNote && <p className="mt-3 text-sm text-brand-ink/60">{content.primaryNote}</p>}
           <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
             {content.badges.map((badge) => (
               <li key={badge} className="flex items-center gap-2 text-sm font-medium text-brand-ink/70">

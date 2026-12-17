@@ -37,7 +37,7 @@ export default function AdvisorTechPage() {
               <Reveal delay={i * 0.08} className="h-full">
                 <div className="h-full overflow-hidden rounded-[2rem] border border-brand-purple/10 bg-white">
                   <div className="bg-linear-to-b from-brand-purple-soft to-white p-6">
-                    <Image {...tool.image} alt={`${tool.name} auf einem Laptop`} sizes="340px" className="mx-auto h-44 w-auto object-contain" />
+                    <Image {...tool.image} alt={`${tool.name} – ${tool.tagline}`} sizes="340px" className="mx-auto h-44 w-auto object-contain drop-shadow-xl" />
                   </div>
                   <div className="p-7">
                     <p className="eyebrow">{tool.tagline}</p>

@@ -16,7 +16,8 @@ export const homeHero = {
   highlight: "aber richtig.",
   text: "Versicherungen, Vorsorge, Steuern, Eigenheim und Vermögen: Wir bringen deine Finanzen in Ordnung und bleiben danach an deiner Seite. Ein Ansprechpartner, ein Plan, ein Leben lang.",
   badges: ["Mit Erfolgsgarantie", "100 % digital", "Expertengeprüft"],
-  primary: { label: "Kostenloses Kennenlerngespräch", href: links.booking },
+  primary: { label: "Kostenloses Erstgespräch buchen", href: links.booking },
+  primaryNote: "15 Minuten per Videocall · kostenlos und unverbindlich",
   secondary: { label: "Leistungen ansehen", href: "/services" },
   referral: { label: "Schon Kunde? Empfiehl uns weiter", href: links.referral },
   image: { ...photos.stage, alt: "Finpath auf der Bühne" },
@@ -106,7 +107,7 @@ export const blogTeaserHead: SectionContent = { eyebrow: "Wissen", title: "Finan
 
 export const homeCta: CtaBannerContent = {
   title: "Hol dir die Kontrolle über deine Finanzen.",
-  text: "Unverbindlich, kostenlos und 100 % digital – starte noch heute.",
-  primary: { label: "Kennenlerngespräch buchen", href: links.booking },
+  text: "Starte mit einem kostenlosen und unverbindlichen Erstgespräch: 15 Minuten per Videocall.",
+  primary: { label: "Erstgespräch buchen", href: links.booking },
   secondary: { label: "Kontakt", href: "/contact" },
 };
