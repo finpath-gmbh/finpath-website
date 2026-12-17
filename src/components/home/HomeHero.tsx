@@ -27,16 +27,19 @@ export function HomeHero({
   content,
   photoPfaedi,
   figurePfaedi,
+  bandClassName = "h-[500px]! sm:h-[560px]! lg:h-[660px]!",
 }: {
   content: HomeHeroContent;
   photoPfaedi: PfaediPlacement;
   figurePfaedi: PfaediProps;
+  /** Height of the coloured band, so its slanted edge runs just below the heading. */
+  bandClassName?: string;
 }) {
   return (
     <section className="relative overflow-hidden pt-32 pb-24 sm:pt-40">
-      <div className="fp-hero-band fp-mesh opacity-95 [mask-image:linear-gradient(to_bottom,black_55%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent_48%,black_78%)]" />
+      <div className={`fp-hero-band fp-mesh top-[-140px]! ${bandClassName}`} />
       <div className="container-fp relative grid items-center gap-14 lg:grid-cols-2 lg:gap-0">
-        <div className="fp-enter rounded-3xl bg-brand-paper/80 p-1 backdrop-blur-sm lg:bg-transparent lg:p-0 lg:pr-14 lg:backdrop-blur-none">
+        <div className="fp-enter lg:pr-14">
           <p className="eyebrow mb-5">{content.eyebrow}</p>
           <h1 className="text-[2.6rem] leading-[1.04] font-bold tracking-[-0.03em] sm:text-6xl lg:text-[4.6rem]">
             {content.title}{" "}

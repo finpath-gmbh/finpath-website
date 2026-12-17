@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Pfaedi } from "@/components/pfaedi/Pfaedi";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { IconPoints } from "@/components/ui/IconPoints";
@@ -11,7 +10,8 @@ import { VideoBlock } from "@/components/ui/VideoBlock";
 import { aboutCta, aboutHero, aboutMeta, aboutPhotos, aboutVideoTitle, mission, partnersSectionHead, pfaediSection, teamSection } from "@/content/about";
 import { partners } from "@/content/approach";
 import { videos } from "@/content/company";
-import { pfaediArt, photos } from "@/content/images";
+import { PfaediTrio } from "@/components/pfaedi/PfaediTrio";
+import { photos } from "@/content/images";
 import { experts, team } from "@/content/team";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -20,7 +20,7 @@ export const metadata = pageMetadata(aboutMeta, "/about");
 export default function AboutPage() {
   return (
     <>
-      <PageHero {...aboutHero} mascot={<Image {...pfaediArt.trio} alt="" sizes="260px" preload className="h-48 w-auto drop-shadow-xl" />} />
+      <PageHero {...aboutHero} mascot={<PfaediTrio className="h-48" />} />
       <section className="container-fp grid items-center gap-10 pb-20 lg:grid-cols-2">
         <Reveal>
           <VideoBlock url={videos.kunden} poster={photos.stage} title={aboutVideoTitle} />
@@ -34,7 +34,7 @@ export default function AboutPage() {
       <section className="container-fp pb-20">
         <PhotoStrip photos={aboutPhotos} />
       </section>
-      <section className="bg-white py-20">
+      <section className="fp-lines bg-brand-mist py-20">
         <div className="container-fp">
           <SectionHead {...teamSection.head} center />
           <TeamGrid members={team} />
@@ -42,22 +42,10 @@ export default function AboutPage() {
           <TeamGrid members={experts} small />
         </div>
       </section>
-      <section className="fp-slant relative overflow-hidden bg-brand-paper">
+      <section className="fp-lines fp-slant relative overflow-hidden bg-brand-mist">
         <div className="fp-mesh pointer-events-none absolute inset-0 opacity-20" />
         <div className="container-fp relative">
           <SectionHead {...pfaediSection.head} center />
-          <ul className="mb-10 grid gap-5 sm:grid-cols-3">
-            {pfaediSection.scenes.map((scene, i) => (
-              <li key={scene.caption}>
-                <Reveal delay={i * 0.06}>
-                  <figure className="card-s relative overflow-hidden rounded-3xl">
-                    <Image {...scene.image} alt={scene.alt} sizes="(min-width: 640px) 33vw, 100vw" className="aspect-[4/5] w-full object-cover" />
-                    <figcaption className="absolute top-4 left-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-brand-purple">{scene.caption}</figcaption>
-                  </figure>
-                </Reveal>
-              </li>
-            ))}
-          </ul>
           <ul className="grid grid-cols-2 gap-5 sm:grid-cols-4">
             {pfaediSection.crew.map((member, i) => (
               <li key={member.title}>

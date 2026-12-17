@@ -50,7 +50,7 @@ export default function AdvisorTechPage() {
           ))}
         </ul>
       </section>
-      <section className="bg-brand-purple py-20 text-white">
+      <section className="fp-lines fp-lines-dark fp-slant bg-brand-purple text-white">
         <div className="container-fp grid items-center gap-12 lg:grid-cols-2">
           <SectionHead {...supportAi.head} light />
           <ol className="space-y-3">

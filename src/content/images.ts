@@ -49,24 +49,6 @@ export const serviceImages = {
   krankenkasse: img("/images/services/krankenkasse.jpg", 694, 500),
 };
 
-/** Cut-out illustrations of the Pfädis, the Finpath mascots. */
-export const pfaediArt = {
-  calculator: img("/images/pfaedi/calculator.webp", 856, 495),
-  lookUp: img("/images/pfaedi/look-up.webp", 309, 321),
-  pushA: img("/images/pfaedi/push-a.webp", 383, 270),
-  pushB: img("/images/pfaedi/push-b.webp", 358, 268),
-  shrug: img("/images/pfaedi/shrug.webp", 769, 761),
-  stack: img("/images/pfaedi/stack.webp", 668, 509),
-  trio: img("/images/pfaedi/trio.webp", 504, 357),
-};
-
-/** Stills from our own 3D Pfädi video (Higgsfield), cropped without subtitles. */
-export const pfaediScenes = {
-  stopp: img("/images/pfaedi/scene-stopp.webp", 900, 1000),
-  laptop: img("/images/pfaedi/scene-laptop.webp", 900, 1100),
-  sparen: img("/images/pfaedi/scene-sparen.webp", 900, 1133),
-};
-
 /** Default link-preview image (Open Graph), 1200 × 630. */
 export const ogImage = { ...img("/images/og/finpath.png", 1200, 630), alt: "Finpath – Unabhängige Finanzberatung, 100 % digital" };
 

@@ -12,6 +12,8 @@
   --color-brand-gold-soft: #fbf3dd;
   --color-brand-paper: #fdfcf9;
   --color-brand-ink: #1f1a24;
+  /* Light alternate section background (finance-paper grey with a hint of violet) */
+  --color-brand-mist: #f6f4f9;
 }
 
 /* Poppins is loaded with next/font in the root layout and exposed as --font-poppins. */
@@ -88,39 +90,86 @@ body {
 /* Brand effects                                                       */
 /* ------------------------------------------------------------------ */
 
-/* Animated gradient: purple, lavender, gold, peach */
+/* Animated gradient in brand tones: gold, apricot, rose, lavender, violet (Stripe-like flow, our colours) */
 .fp-mesh {
   background:
-    radial-gradient(at 12% 30%, #f2c359 0, transparent 45%),
-    radial-gradient(at 80% 10%, #8a55b5 0, transparent 50%),
-    radial-gradient(at 60% 80%, #f3a6a0 0, transparent 45%),
-    radial-gradient(at 30% 90%, #542778 0, transparent 55%),
-    linear-gradient(120deg, #542778, #a26fd0, #f2c359, #f7c8a0, #542778);
-  background-size: 200% 200%;
-  animation: fp-gradient 18s ease infinite;
+    radial-gradient(at 0% 60%, #f2c359 0, transparent 50%),
+    radial-gradient(at 28% 10%, #f7a86b 0, transparent 45%),
+    radial-gradient(at 52% 75%, #e2789a 0, transparent 40%),
+    radial-gradient(at 85% 0%, #c9a6ec 0, transparent 45%),
+    radial-gradient(at 95% 95%, #542778 0, transparent 50%),
+    linear-gradient(100deg, #f2c359 0%, #f6a272 30%, #e07a9c 52%, #a77ad6 76%, #6b36a0 100%);
+  background-size: 140% 140%;
+  animation: fp-gradient 20s ease infinite;
 }
 
-/* Slanted hero background */
+/*
+ * Page geometry (one system for every page):
+ * - One angle for every slanted shape: 6 degrees. Over the full width that is a drop of
+ *   tan(6deg) x 100vw = 10.51vw, so hero bands and slanted sections run exactly parallel.
+ * - Guide lines on the four columns of .container-fp, through the whole page. They sit
+ *   behind the content and above section backgrounds, light on dark sections.
+ */
+:root {
+  --fp-slope: 10.51vw;
+  --fp-gutter: 1.25rem;
+  --fp-line: rgba(84, 39, 120, 0.1);
+}
+@media (min-width: 640px) {
+  :root {
+    --fp-gutter: 2rem;
+  }
+}
+
+.fp-lines {
+  position: relative;
+  isolation: isolate;
+}
+.fp-lines::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  /* Same box as the content of .container-fp (max-w-7xl = 80rem incl. padding) */
+  left: max(var(--fp-gutter), calc(50% - 40rem + var(--fp-gutter)));
+  right: max(var(--fp-gutter), calc(50% - 40rem + var(--fp-gutter)));
+  z-index: -1;
+  pointer-events: none;
+  border-right: 1px solid var(--fp-line);
+  background-image: linear-gradient(to right, var(--fp-line) 1px, transparent 1px);
+  background-size: 50% 100%;
+  /* Dashed like a ledger */
+  mask-image: repeating-linear-gradient(to bottom, #000 0 6px, transparent 6px 12px);
+}
+@media (min-width: 1024px) {
+  .fp-lines::before {
+    background-size: 25% 100%;
+  }
+}
+.fp-lines-dark {
+  --fp-line: rgba(255, 255, 255, 0.12);
+}
+
+/* Slanted hero background, same angle as .fp-slant */
 .fp-hero-band {
   position: absolute;
   inset: 0 0 auto 0;
   height: 100%;
   top: -38%;
-  transform: skewY(-9deg);
+  transform: skewY(-6deg);
   transform-origin: 0 0;
 }
 
-/* Slanted section edges */
+/* Slanted section edges, parallel to the hero band */
 .fp-slant {
-  clip-path: polygon(0 4vw, 100% 0, 100% calc(100% - 4vw), 0 100%);
-  padding-top: calc(6rem + 4vw);
-  padding-bottom: calc(6rem + 4vw);
+  clip-path: polygon(0 var(--fp-slope), 100% 0, 100% calc(100% - var(--fp-slope)), 0 100%);
+  padding-top: calc(6rem + var(--fp-slope));
+  padding-bottom: calc(6rem + var(--fp-slope));
 }
-
-/* Fine vertical guide lines */
-.fp-guides {
-  background-image: linear-gradient(to right, rgba(84, 39, 120, 0.06) 1px, transparent 1px);
-  background-size: 25% 100%;
+/* Only the top edge slanted */
+.fp-slant-top {
+  clip-path: polygon(0 var(--fp-slope), 100% 0, 100% 100%, 0 100%);
+  padding-top: calc(6rem + var(--fp-slope));
 }
 
 /* Entrance animation for content above the fold. Pure CSS, so text is visible before JavaScript loads. */
@@ -185,5 +234,14 @@ body {
   .pfaedi-bob,
   .pfaedi-wave {
     animation: none !important;
+  }
+}
+
+/* Phones: the hero band shows only the warm part of the gradient, so dark text stays readable */
+@media (max-width: 1023px) {
+  .fp-hero-band.fp-mesh {
+    background-size: 300% 140%;
+    background-position: 0% 50%;
+    animation: none;
   }
 }

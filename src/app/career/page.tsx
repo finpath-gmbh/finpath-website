@@ -69,7 +69,7 @@ export default function CareerPage() {
           </Reveal>
         ))}
       </section>
-      <section className="bg-brand-purple py-20 text-white">
+      <section className="fp-lines fp-lines-dark fp-slant bg-brand-purple text-white">
         <div className="container-fp">
           <SectionHead {...jobBenefits.head} light />
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

@@ -9,7 +9,7 @@ const noteIcons = [Lock, Leaf];
 /** «Unsere Systeme»: shows customers which technology we work with. */
 export function SystemsSection() {
   return (
-    <section className="relative overflow-hidden bg-brand-ink py-24 text-white">
+    <section className="fp-lines fp-lines-dark fp-slant relative overflow-hidden bg-brand-ink text-white">
       <div className="pointer-events-none absolute -top-32 -right-32 h-[28rem] w-[28rem] rounded-full bg-brand-purple/40 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-40 -left-20 h-[24rem] w-[24rem] rounded-full bg-brand-gold/15 blur-3xl" />
       <div className="container-fp relative">

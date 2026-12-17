@@ -1,8 +1,9 @@
 /** Texts of the advisor (Berater) pages: /berater, /berater/warum, /berater/technologie, /berater/ueber-uns and /career. */
 import { company, links } from "./company";
-import { photos, pfaediArt, systemImages } from "./images";
+import type { PfaediProps } from "@/components/pfaedi/Pfaedi";
+import { photos, systemImages } from "./images";
 import type { PhotoStripItem } from "@/components/ui/PhotoStrip";
-import type { CtaBannerContent, Feature, ImageAsset, PageHeroContent, PageMeta, SectionContent, Stat, TitledText } from "./types";
+import type { CtaBannerContent, Feature, PageHeroContent, PageMeta, SectionContent, Stat, TitledText } from "./types";
 
 /* ------------------------------------------------------------------ */
 /* /berater                                                            */
@@ -54,10 +55,10 @@ export const advisorHomePhotos: PhotoStripItem[] = [
   { image: photos.speaker, caption: "Wissen teilen auf der Bühne", pfaedi: { place: "floor-right", look: { pose: "wave", prop: "megaphone", mood: "grin" } } },
 ];
 
-export const advisorPaths: { title: string; text: string; href: string; image: ImageAsset }[] = [
-  { title: "Warum Finpath", text: "Ehrlicher Vergleich mit Grossbrokern – und was du bei uns bekommst.", href: "/berater/warum", image: pfaediArt.pushA },
-  { title: "Unsere Technologie", text: "Finly, Advisely, Kundenportal und die Support-KI im Alltag.", href: "/berater/technologie", image: pfaediArt.pushB },
-  { title: "Offene Stellen", text: "Finanzberater/in und Junior Advisor – Start ab Februar 2027.", href: "/career", image: pfaediArt.lookUp },
+export const advisorPaths: { title: string; text: string; href: string; pfaedi: PfaediProps }[] = [
+  { title: "Warum Finpath", text: "Ehrlicher Vergleich mit Grossbrokern – und was du bei uns bekommst.", href: "/berater/warum", pfaedi: { pose: "point", mood: "grin", hat: "gold", look: "right" } },
+  { title: "Unsere Technologie", text: "Finly, Advisely, Kundenportal und die Support-KI im Alltag.", href: "/berater/technologie", pfaedi: { pose: "hold", prop: "laptop", mood: "happy", hat: "purple" } },
+  { title: "Offene Stellen", text: "Finanzberater/in und Junior Advisor – Start ab Februar 2027.", href: "/career", pfaedi: { pose: "wave", prop: "flag", mood: "grin", hat: "grey", scarf: "gold" } },
 ];
 
 export const advisorPathsLinkLabel = "Ansehen";

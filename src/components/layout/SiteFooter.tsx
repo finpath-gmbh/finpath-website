@@ -2,7 +2,8 @@ import Image from "next/image";
 import { cacheLife } from "next/cache";
 import { SmartLink } from "@/components/ui/SmartLink";
 import { company } from "@/content/company";
-import { brand, pfaediArt } from "@/content/images";
+import { Pfaedi } from "@/components/pfaedi/Pfaedi";
+import { brand } from "@/content/images";
 import { footer } from "@/content/navigation";
 import { AudienceSwitch } from "./AudienceSwitch";
 
@@ -15,13 +16,8 @@ async function CurrentYear() {
 
 export function SiteFooter() {
   return (
-    <footer className="relative bg-brand-ink pt-16 text-white">
-      <Image
-        {...pfaediArt.lookUp}
-        alt=""
-        sizes="96px"
-        className="pointer-events-none absolute -top-[5.5rem] right-6 h-24 w-auto sm:right-16"
-      />
+    <footer className="fp-lines fp-lines-dark relative bg-brand-ink pt-16 text-white">
+      <Pfaedi pose="peek" mood="happy" look="up" className="pointer-events-none absolute -top-[4.6rem] right-6 h-28 w-auto sm:right-16" />
       <div className="container-fp grid gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <Image {...brand.logoWhite} alt="Finpath" className="h-9 w-auto" />

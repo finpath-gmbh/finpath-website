@@ -16,7 +16,7 @@ export default function PartnerPage() {
       <section className="container-fp pb-20">
         <FeatureGrid items={partnerFeatures} columns={3} />
       </section>
-      <section className="bg-white py-20">
+      <section className="fp-lines bg-brand-mist py-20">
         <div className="container-fp">
           <SectionHead {...partnerListHead} center />
           <ul className="flex flex-wrap justify-center gap-3">

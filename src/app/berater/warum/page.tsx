@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Check, X } from "lucide-react";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { FeatureGrid } from "@/components/ui/FeatureGrid";
@@ -6,7 +5,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { advisorFeatures, advisorWhyCta, advisorWhyHero, advisorWhyMeta, comparison } from "@/content/advisor";
-import { pfaediArt } from "@/content/images";
+import { Pfaedi } from "@/components/pfaedi/Pfaedi";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(advisorWhyMeta, "/berater/warum");
@@ -14,7 +13,7 @@ export const metadata = pageMetadata(advisorWhyMeta, "/berater/warum");
 export default function AdvisorWhyPage() {
   return (
     <>
-      <PageHero {...advisorWhyHero} mascot={<Image {...pfaediArt.shrug} alt="" sizes="210px" preload className="h-52 w-auto drop-shadow-xl" />} />
+      <PageHero {...advisorWhyHero} mascot={<Pfaedi pose="hips" mood="grin" hat="gold" scarf="purple" className="h-52 w-auto" />} />
       <section className="container-fp pb-20">
         <FeatureGrid items={advisorFeatures} />
       </section>
