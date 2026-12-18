@@ -1,6 +1,6 @@
 /**
  * The 18 services. Paths (/services/<slug>) are the same as on the current finpath.ch.
- * Detail texts are based on the previous finpath.ch texts, revised. Factsheets (2023 versions) live in public/docs/factsheets.
+ * Detail texts are based on the previous finpath.ch texts, revised. Factsheets (Finpath layout, December 2026) live in public/docs/factsheets.
  */
 import { links } from "./company";
 import type { IconName } from "@/components/ui/Icon";
