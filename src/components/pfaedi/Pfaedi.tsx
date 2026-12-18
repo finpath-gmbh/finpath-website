@@ -5,7 +5,7 @@
  * glossy eye and a contact shadow on the ground.
  * Pure SVG with CSS animation: renders on the server and needs no JavaScript.
  */
-import { useId } from "react";
+import { useId, type CSSProperties } from "react";
 
 export type Pose = "hello" | "wave" | "point" | "cheer" | "think" | "hips" | "hold" | "sit" | "run" | "jump" | "peek" | "selfie";
 export type Mood = "happy" | "surprised" | "neutral" | "worried" | "wink" | "grin";
@@ -155,13 +155,13 @@ function Face({ mood, look, id }: { mood: Mood; look: Look; id: string }) {
       {mood === "wink" ? (
         <path d="M100 122 Q118 110 136 122" stroke="#fff" strokeWidth={8} strokeLinecap="round" fill="none" />
       ) : (
-        <>
+        <g className="pfaedi-blink" style={{ transformOrigin: "118px 120px" }}>
           <circle cx={118} cy={122} r={25} fill="#1a1824" opacity={0.35} />
           <circle cx={118} cy={120} r={24} fill={`url(#${id}-eye)`} />
           <circle cx={118 + dx} cy={120 + dy} r={10} fill="#25222f" />
           <circle cx={114 + dx} cy={116 + dy} r={3.4} fill="#fff" />
           <ellipse cx={109} cy={109} rx={7} ry={4} fill="#fff" opacity={0.85} transform="rotate(-30 109 109)" />
-        </>
+        </g>
       )}
       {mood === "happy" && <path d="M96 150 h40 q0 22 -20 22 q-20 0 -20 -22z" fill="#fff" />}
       {mood === "grin" && <path d="M92 148 h50 q-4 28 -25 28 q-21 0 -25 -28z" fill="#fff" />}
@@ -381,11 +381,15 @@ export function Pfaedi({
   const propBehind = prop === "umbrella";
   const id = "pf" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const tones = HAT_TONES[hat === "grad" ? "purple" : hat];
+  // Each Pfädi starts its idle loop at a different moment, so a group never moves in lockstep.
+  const seed = [...id].reduce((sum, c) => sum + c.charCodeAt(0) * 7, 0);
+  const timing = { "--pf-delay": `-${(seed % 32) / 10}s`, "--pf-blink": `-${(seed % 53) / 10}s` } as CSSProperties;
   return (
     <svg
       viewBox="-30 -60 260 300"
       overflow="visible"
-      className={className}
+      className={`pfaedi ${className}`}
+      style={timing}
       role={title ? "img" : undefined}
       aria-label={title}
       aria-hidden={title ? undefined : true}
@@ -419,8 +423,9 @@ export function Pfaedi({
           <feGaussianBlur stdDeviation="6" />
         </filter>
       </defs>
-      {pose !== "peek" && <ellipse cx={100} cy={pose === "sit" ? 246 : pose === "jump" ? 238 : 236} rx={62} ry={9} fill="#1f1a24" opacity={0.22} filter={`url(#${id}-soft)`} />}
+      {pose !== "peek" && <ellipse cx={100} cy={pose === "sit" ? 246 : pose === "jump" ? 238 : 236} rx={62} ry={9} fill="#1f1a24" opacity={0.22} filter={`url(#${id}-soft)`} className={bob ? "pfaedi-shadow" : undefined} style={{ transformOrigin: "100px 236px" }} />}
       <g transform={flip ? "translate(200 0) scale(-1 1)" : undefined}>
+        <g className="pfaedi-hop" style={{ transformOrigin: "100px 236px" }}>
         <g className={bob ? "pfaedi-bob" : undefined}>
           {propBehind && <PropShape prop={prop} pose={pose} />}
           <Legs pose={pose} id={id} />
@@ -434,6 +439,7 @@ export function Pfaedi({
           <Face mood={mood} look={look} id={id} />
           {scarf && pose !== "peek" && <Scarf color={scarf} />}
           {!propBehind && <PropShape prop={prop} pose={pose} />}
+        </g>
         </g>
       </g>
     </svg>

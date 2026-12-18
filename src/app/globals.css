@@ -195,11 +195,29 @@ body {
 }
 
 /* Pfädi mascot */
+/* Pfädi idle loop: only transform animations (GPU, no layout), each with its own start offset */
 .pfaedi-bob {
   animation: fp-bob 3.2s ease-in-out infinite;
+  animation-delay: var(--pf-delay, 0s);
+}
+.pfaedi-shadow {
+  animation: fp-shadow 3.2s ease-in-out infinite;
+  animation-delay: var(--pf-delay, 0s);
 }
 .pfaedi-wave {
   animation: fp-wave 1.4s ease-in-out infinite;
+}
+.pfaedi-blink {
+  animation: fp-blink 5.3s linear infinite;
+  animation-delay: var(--pf-blink, 0s);
+}
+/* Little hop when the Pfädi or its card is hovered */
+.pfaedi-hop {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.pfaedi:hover .pfaedi-hop,
+.group:hover .pfaedi-hop {
+  transform: translateY(-10px) rotate(-4deg);
 }
 
 @keyframes fp-gradient {
@@ -222,6 +240,14 @@ body {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-6px); }
 }
+@keyframes fp-shadow {
+  0%, 100% { transform: scaleX(1); }
+  50% { transform: scaleX(0.86); }
+}
+@keyframes fp-blink {
+  0%, 95%, 100% { transform: scaleY(1); }
+  97% { transform: scaleY(0.1); }
+}
 @keyframes fp-wave {
   0%, 100% { transform: rotate(0deg); }
   50% { transform: rotate(-14deg); }
@@ -236,8 +262,17 @@ body {
   .fp-marquee,
   .fp-float,
   .pfaedi-bob,
-  .pfaedi-wave {
+  .pfaedi-wave,
+  .pfaedi-shadow,
+  .pfaedi-blink {
     animation: none !important;
+  }
+  .pfaedi-hop {
+    transition: none;
+  }
+  .pfaedi:hover .pfaedi-hop,
+  .group:hover .pfaedi-hop {
+    transform: none;
   }
 }
 
