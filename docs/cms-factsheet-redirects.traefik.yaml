@@ -1,0 +1,115 @@
+# Redirects the 18 old factsheet addresses on cms.finpath.ch to finpath.ch (301).
+# For Coolify: Servers -> <server> -> Proxy -> Dynamic Configurations. Generated from cms-factsheet-redirects.csv.
+# Any other address on cms.finpath.ch goes to the finpath.ch home page (last middleware).
+http:
+  routers:
+    cms-redirects-https:
+      rule: "Host(`cms.finpath.ch`)"
+      entryPoints: [https]
+      priority: 1000
+      service: noop@internal
+      middlewares: [cms-factsheet-01, cms-factsheet-02, cms-factsheet-03, cms-factsheet-04, cms-factsheet-05, cms-factsheet-06, cms-factsheet-07, cms-factsheet-08, cms-factsheet-09, cms-factsheet-10, cms-factsheet-11, cms-factsheet-12, cms-factsheet-13, cms-factsheet-14, cms-factsheet-15, cms-factsheet-16, cms-factsheet-17, cms-factsheet-18, cms-catch-all]
+      tls:
+        certResolver: letsencrypt
+    cms-redirects-http:
+      rule: "Host(`cms.finpath.ch`)"
+      entryPoints: [http]
+      priority: 1000
+      service: noop@internal
+      middlewares: [cms-factsheet-01, cms-factsheet-02, cms-factsheet-03, cms-factsheet-04, cms-factsheet-05, cms-factsheet-06, cms-factsheet-07, cms-factsheet-08, cms-factsheet-09, cms-factsheet-10, cms-factsheet-11, cms-factsheet-12, cms-factsheet-13, cms-factsheet-14, cms-factsheet-15, cms-factsheet-16, cms-factsheet-17, cms-factsheet-18, cms-catch-all]
+  middlewares:
+    cms-factsheet-01:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/1ed6651f-9d9f-47b0-a33f-b7217185249d(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/steuererklarung.pdf"
+        permanent: true
+    cms-factsheet-02:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/f5096275-13d8-4071-827b-3abc122fb867(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/altersvorsorge.pdf"
+        permanent: true
+    cms-factsheet-03:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/a830b24a-02ab-492f-93fe-d28f847f4245(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/liegenschaft-finanzieren.pdf"
+        permanent: true
+    cms-factsheet-04:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/6751d36d-3fb5-4edf-a268-6708818d09eb(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/investieren.pdf"
+        permanent: true
+    cms-factsheet-05:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/1a466e44-2019-4f0e-8131-a4c2ccc09a36(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/budgetplanung.pdf"
+        permanent: true
+    cms-factsheet-06:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/c98f2fed-d7e9-4ab7-8618-3d7dd53f7a31(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/krankenkasse.pdf"
+        permanent: true
+    cms-factsheet-07:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/35d3fc10-62d6-430a-a21c-9f75ea2b7d32(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/autoversicherung.pdf"
+        permanent: true
+    cms-factsheet-08:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/04400d29-dfac-43a9-b5d9-b12eea73a343(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/hausrat-and-haftpflicht.pdf"
+        permanent: true
+    cms-factsheet-09:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/36ea6c6f-d575-488b-85f2-7069ab66a084(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/rechtsschutz.pdf"
+        permanent: true
+    cms-factsheet-10:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/f55d8dac-f762-4341-95b9-0b1ecef84ac2(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/gebaudeversicherung.pdf"
+        permanent: true
+    cms-factsheet-11:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/471666fc-74af-4722-8745-c8d272b10c49(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/kindervorsorge.pdf"
+        permanent: true
+    cms-factsheet-12:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/324e033b-8fe0-44de-be4e-8b4864fefce2(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/kredit.pdf"
+        permanent: true
+    cms-factsheet-13:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/d4804a98-5d4a-4a7c-ac1b-35efb1797351(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/todesfallversicherung.pdf"
+        permanent: true
+    cms-factsheet-14:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/ffc72cd6-0554-4b16-b050-25f9c8220880(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/bankkonto.pdf"
+        permanent: true
+    cms-factsheet-15:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/548528e7-3858-42e7-921f-a311341824de(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/vorsorgeauftrag.pdf"
+        permanent: true
+    cms-factsheet-16:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/0b7e089c-eec9-4795-a5c2-8b1a9e7e2774(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/testament.pdf"
+        permanent: true
+    cms-factsheet-17:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/6778094a-b725-4a41-9240-c921e876dff4(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/heiraten-and-ehe.pdf"
+        permanent: true
+    cms-factsheet-18:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/assets/8050efe9-b6ee-45fd-b935-aefbb415083d(/.*)?$"
+        replacement: "https://finpath.ch/docs/factsheets/einkommensabsicherung.pdf"
+        permanent: true
+    cms-catch-all:
+      redirectRegex:
+        regex: "^https?://cms\\.finpath\\.ch/.*$"
+        replacement: "https://finpath.ch/"
+        permanent: true
