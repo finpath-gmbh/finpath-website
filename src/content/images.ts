@@ -53,9 +53,9 @@ export const serviceImages = {
 export const ogImage = { ...img("/images/og/finpath.png", 1200, 630), alt: "Finpath – Unabhängige Finanzberatung, 100 % digital" };
 
 export const teamPhotos = {
-  fynn: img("/images/team/fynn.jpg", 256, 256),
-  noah: img("/images/team/noah.jpg", 256, 256),
-  mevan: img("/images/team/mevan.jpg", 256, 256),
+  fynn: img("/images/team/fynn-portrait.jpg", 512, 512),
+  noah: img("/images/team/noah-portrait.jpg", 512, 512),
+  mevan: img("/images/team/mevan-portrait.jpg", 512, 512),
   ruth: img("/images/team/ruth.jpg", 256, 256),
   afraz: img("/images/team/afraz.jpg", 376, 414),
   daniel: img("/images/team/daniel.jpg", 256, 256),
