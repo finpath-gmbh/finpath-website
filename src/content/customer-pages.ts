@@ -19,6 +19,9 @@ export const portalHero: PageHeroContent = {
   text: "Alle Verträge auf einen Blick, Antworten auf deine Fragen und ein Plan zu deinen Zielen – immer dabei auf deinem Handy.",
 };
 
+/** Fine print wherever the Kundenportal app appears (Fynn, 18.12.2026). */
+export const portalStatusNote = "Die App ist in Entwicklung und kommt voraussichtlich 2027.";
+
 export const portalImageAlt = "Das Finpath-Kundenportal auf dem Handy";
 
 export const portalFeatures: Feature[] = [

@@ -85,8 +85,9 @@ export function Masterclass({ heading, steps, cta }: { heading: ReactNode; steps
                 </span>
                 <div>
                   <p className="text-xs font-semibold tracking-wider text-brand-gold uppercase">System im Einsatz</p>
-                  <p className="font-semibold">{current.system}</p>
+                  <p className="font-semibold">{current.system}{current.systemNote && <sup aria-hidden="true">*</sup>}</p>
                   <p className="text-sm text-brand-ink/65">{current.systemText}</p>
+                  {current.systemNote && <p className="mt-1 text-xs text-brand-ink/50">* {current.systemNote}</p>}
                 </div>
               </div>
             </div>

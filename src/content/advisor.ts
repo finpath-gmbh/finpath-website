@@ -1,8 +1,10 @@
 /** Texts of the advisor (Berater) pages: /berater, /berater/warum, /berater/technologie, /berater/ueber-uns and /career. */
+import { portalStatusNote } from "./customer-pages";
 import { company, links } from "./company";
-import { photos, pfaediArt, systemImages } from "./images";
+import type { PfaediProps } from "@/components/pfaedi/Pfaedi";
+import { photos, systemImages } from "./images";
 import type { PhotoStripItem } from "@/components/ui/PhotoStrip";
-import type { CtaBannerContent, Feature, ImageAsset, PageHeroContent, PageMeta, SectionContent, Stat, TitledText } from "./types";
+import type { CtaBannerContent, Feature, PageHeroContent, PageMeta, SectionContent, Stat, TitledText } from "./types";
 
 /* ------------------------------------------------------------------ */
 /* /berater                                                            */
@@ -51,13 +53,13 @@ export const advisorHomePhotos: PhotoStripItem[] = [
   { image: photos.dev, caption: "Wir bauen unsere Software selbst", pfaedi: { place: "peek-bottom", size: "h-[70%]", look: { mood: "surprised", hat: "grey", look: "up" } } },
   { image: photos.audience, caption: "Weiterbildung & Events", pfaedi: { place: "floor-right", look: { pose: "think", hat: "grad", mood: "neutral" } } },
   { image: photos.office2, caption: "Büro in Glattbrugg", pfaedi: { place: "floor-left", look: { pose: "hold", prop: "coffee", mood: "happy", hat: "purple" } } },
-  { image: photos.speaker, caption: "Wissen teilen auf der Bühne", pfaedi: { place: "floor-right", look: { pose: "wave", prop: "megaphone", mood: "grin" } } },
+  { image: photos.speaker, position: "50% 18%", caption: "Wissen teilen auf der Bühne", pfaedi: { place: "floor-right", look: { pose: "wave", prop: "megaphone", mood: "grin" } } },
 ];
 
-export const advisorPaths: { title: string; text: string; href: string; image: ImageAsset }[] = [
-  { title: "Warum Finpath", text: "Ehrlicher Vergleich mit Grossbrokern – und was du bei uns bekommst.", href: "/berater/warum", image: pfaediArt.pushA },
-  { title: "Unsere Technologie", text: "Finly, Advisely, Kundenportal und die Support-KI im Alltag.", href: "/berater/technologie", image: pfaediArt.pushB },
-  { title: "Offene Stellen", text: "Finanzberater/in und Junior Advisor – Start ab Februar 2027.", href: "/career", image: pfaediArt.lookUp },
+export const advisorPaths: { title: string; text: string; href: string; pfaedi: PfaediProps }[] = [
+  { title: "Warum Finpath", text: "Ehrlicher Vergleich mit Grossbrokern – und was du bei uns bekommst.", href: "/berater/warum", pfaedi: { pose: "point", mood: "grin", hat: "gold", look: "right" } },
+  { title: "Unsere Technologie", text: "Finly, Advisely, Kundenportal und die Support-KI im Alltag.", href: "/berater/technologie", pfaedi: { pose: "hold", prop: "laptop", mood: "happy", hat: "purple" } },
+  { title: "Offene Stellen", text: "Finanzberater/in und Junior Advisor – Start ab Februar 2027.", href: "/career", pfaedi: { pose: "wave", prop: "flag", mood: "grin", hat: "grey", scarf: "gold" } },
 ];
 
 export const advisorPathsLinkLabel = "Ansehen";
@@ -133,7 +135,7 @@ export const techBanner = { text: "Eigene Entwickler. Eigene Systeme. Für Berat
 export const techTools = [
   { name: "Finly", tagline: "CRM & Analyse", text: "Über 100 Datenpunkte pro Kunde, Aufgaben, Dokumente, digitale Signatur und Rechnungen – alles an einem Ort.", image: systemImages.finly },
   { name: "Advisely", tagline: "Beratungstool", text: "Finanzplanungen, Vergleiche und klare Empfehlungen in einem Bruchteil der üblichen Zeit.", image: systemImages.advisely },
-  { name: "Kundenportal", tagline: "App für deine Kunden", text: "Deine Kunden sehen Policen, Dokumente und ihren Status auf dem Handy – und erreichen dich direkt.", image: systemImages.app },
+  { name: "Kundenportal", tagline: "App für deine Kunden", text: "Deine Kunden sehen Policen, Dokumente und ihren Status auf dem Handy – und erreichen dich direkt.", image: systemImages.app, note: portalStatusNote },
 ];
 
 export const supportAi = {
@@ -238,7 +240,7 @@ export const careerHero: PageHeroContent = {
 };
 
 export const careerPhotos: PhotoStripItem[] = [
-  { image: photos.speaker, caption: "Weiterbildung und Auftritte inklusive", pfaedi: { place: "floor-right", size: "h-[44%]", look: { pose: "wave", prop: "trophy", mood: "grin", scarf: "purple" } } },
+  { image: photos.speaker, position: "50% 18%", caption: "Weiterbildung und Auftritte inklusive", pfaedi: { place: "floor-right", size: "h-[44%]", look: { pose: "wave", prop: "trophy", mood: "grin", scarf: "purple" } } },
   { image: photos.dev, caption: "Deine Ideen werden umgesetzt", pfaedi: { place: "peek-bottom", size: "h-[70%]", look: { mood: "happy", hat: "purple", look: "up" } } },
   { image: photos.office2, caption: "Büro in Glattbrugg – oder Homeoffice", pfaedi: { place: "floor-left", look: { pose: "hold", prop: "plant", mood: "happy" } } },
   { image: photos.team, caption: "Ein Team, das dir den Rücken freihält", pfaedi: { place: "floor-right", look: { pose: "hips", mood: "grin", scarf: "gold" } } },

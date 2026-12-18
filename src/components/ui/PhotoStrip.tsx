@@ -8,6 +8,8 @@ export interface PhotoStripItem {
   /** Shown on the photo and used as its alt text. */
   caption: string;
   pfaedi?: PfaediPlacement;
+  /** CSS object-position, to keep faces in view when the photo is cropped. */
+  position?: string;
 }
 
 /** Photo grid from everyday life at Finpath. The first photo is large. */
@@ -21,6 +23,7 @@ export function PhotoStrip({ photos }: { photos: PhotoStripItem[] }) {
               image={photo.image}
               alt={photo.caption}
               pfaedi={photo.pfaedi}
+              objectPosition={photo.position}
               sizes={i === 0 ? "(min-width: 1024px) 640px, 100vw" : "(min-width: 1024px) 320px, 50vw"}
               className="h-full min-h-44"
             >

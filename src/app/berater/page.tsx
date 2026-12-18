@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { HashtagCollage } from "@/components/advisor/HashtagCollage";
@@ -9,7 +8,6 @@ import { FeatureGrid } from "@/components/ui/FeatureGrid";
 import { PhotoStrip } from "@/components/ui/PhotoStrip";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
-import { Guides } from "@/components/ui/Guides";
 import { StatsBar } from "@/components/ui/StatsBar";
 import {
   advisorFeatures,
@@ -29,7 +27,6 @@ export default function AdvisorHomePage() {
   return (
     <>
       <div className="relative">
-        <Guides />
         <HomeHero
           content={advisorHero}
           photoPfaedi={{
@@ -38,6 +35,7 @@ export default function AdvisorHomePage() {
             look: { pose: "point", prop: "laptop", mood: "grin", look: "left", flip: true, scarf: "gold" },
           }}
           figurePfaedi={{ mood: "happy", hat: "purple", look: "left" }}
+          bandClassName="h-[580px]! sm:h-[640px]! lg:h-[830px]!"
         />
         <section className="container-fp relative pb-20">
           <StatsBar stats={advisorStats} />
@@ -47,7 +45,7 @@ export default function AdvisorHomePage() {
         <SectionHead {...advisorFeaturesHead} mascot={<Pfaedi pose="cheer" mood="grin" hat="gold" className="h-44 w-auto" />} />
         <FeatureGrid items={advisorFeatures} />
       </section>
-      <section className="bg-white py-24">
+      <section className="fp-lines bg-brand-mist py-24">
         <div className="container-fp mb-10">
           <PhotoStrip photos={advisorHomePhotos} />
         </div>
@@ -56,12 +54,7 @@ export default function AdvisorHomePage() {
             <li key={path.href}>
               <Reveal delay={i * 0.07} className="h-full">
                 <article className="card-s card-s-hover group relative flex h-full flex-col p-8">
-                  <Image
-                    {...path.image}
-                    alt=""
-                    sizes="140px"
-                    className="mb-4 h-24 w-auto self-start transition duration-500 group-hover:translate-x-2"
-                  />
+                  <Pfaedi {...path.pfaedi} className="mb-4 h-24 w-auto self-start transition duration-500 group-hover:translate-x-2" />
                   <span className="text-sm font-semibold text-brand-gold" aria-hidden="true">
                     0{i + 1}
                   </span>

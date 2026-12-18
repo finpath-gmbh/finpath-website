@@ -41,8 +41,12 @@ export default function AdvisorTechPage() {
                   </div>
                   <div className="p-7">
                     <p className="eyebrow">{tool.tagline}</p>
-                    <h2 className="mt-2 text-xl font-semibold">{tool.name}</h2>
+                    <h2 className="mt-2 text-xl font-semibold">
+                      {tool.name}
+                      {"note" in tool && <sup aria-hidden="true">*</sup>}
+                    </h2>
                     <p className="mt-2 text-sm text-brand-ink/65">{tool.text}</p>
+                    {"note" in tool && <p className="mt-3 text-xs text-brand-ink/50">* {tool.note}</p>}
                   </div>
                 </div>
               </Reveal>
@@ -50,7 +54,7 @@ export default function AdvisorTechPage() {
           ))}
         </ul>
       </section>
-      <section className="bg-brand-purple py-20 text-white">
+      <section className="fp-lines fp-lines-dark fp-slant bg-brand-purple text-white">
         <div className="container-fp grid items-center gap-12 lg:grid-cols-2">
           <SectionHead {...supportAi.head} light />
           <ol className="space-y-3">

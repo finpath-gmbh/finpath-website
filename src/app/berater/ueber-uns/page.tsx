@@ -37,7 +37,7 @@ export default function AdvisorAboutPage() {
           </ul>
         </Reveal>
       </section>
-      <section className="bg-white py-20">
+      <section className="fp-lines bg-brand-mist py-20">
         <div className="container-fp">
           <SectionHead {...advisorTeamSection.head} center />
           <TeamGrid members={team} />

@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#512d6d",
+  themeColor: "#542778",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -46,7 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             Zum Inhalt springen
           </a>
           <SiteHeader />
-          <main id="inhalt" className="flex-1">
+          <main id="inhalt" className="fp-lines flex-1">
             {children}
           </main>
           <SiteFooter />

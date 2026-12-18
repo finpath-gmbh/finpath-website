@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { BlogTeaser } from "@/components/blog/BlogTeaser";
 import { HomeHero } from "@/components/home/HomeHero";
@@ -14,10 +13,8 @@ import { Icon } from "@/components/ui/Icon";
 import { PhotoStrip } from "@/components/ui/PhotoStrip";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
-import { Guides } from "@/components/ui/Guides";
 import { StatsBar } from "@/components/ui/StatsBar";
 import { homeCta, homeFeatures, homeFeaturesHead, homeHero, homeMeta, homePeople, homeStats, homeWhy } from "@/content/home";
-import { pfaediArt } from "@/content/images";
 import { services } from "@/content/services";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -27,7 +24,6 @@ export default function HomePage() {
   return (
     <>
       <div className="relative">
-        <Guides />
         <HomeHero
           content={homeHero}
           photoPfaedi={{ place: "floor-left", size: "h-[40%]", look: { pose: "wave", mood: "happy", look: "right", scarf: "purple" } }}
@@ -38,12 +34,12 @@ export default function HomePage() {
         </section>
       </div>
       <section className="container-fp pb-20">
-        <SectionHead {...homeFeaturesHead} mascot={<Image {...pfaediArt.stack} alt="" sizes="210px" className="h-40 w-auto" />} />
+        <SectionHead {...homeFeaturesHead} mascot={<Pfaedi pose="point" prop="magnifier" mood="grin" hat="purple" look="right" className="h-40 w-auto" />} />
         <FeatureGrid items={homeFeatures} />
       </section>
       <PartnerMarquee />
       <MasterclassSection />
-      <section className="fp-slant relative overflow-hidden bg-brand-purple text-white">
+      <section className="fp-lines fp-lines-dark fp-slant relative overflow-hidden bg-brand-purple text-white">
         <div className="fp-mesh pointer-events-none absolute inset-0 opacity-25 mix-blend-screen" />
         <div className="container-fp relative">
           <SectionHead {...homeWhy.head} light mascot={<Pfaedi pose="cheer" hat="gold" mood="grin" className="h-44 w-auto" />} />

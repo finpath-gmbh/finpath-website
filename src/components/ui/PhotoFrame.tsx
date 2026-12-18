@@ -23,6 +23,7 @@ export function PhotoFrame({
   preload = false,
   className,
   rounded = "rounded-[1.75rem]",
+  objectPosition,
   children,
 }: {
   image: ImageAsset;
@@ -32,6 +33,8 @@ export function PhotoFrame({
   preload?: boolean;
   className?: string;
   rounded?: string;
+  /** CSS object-position, for example "50% 15%" to keep a face in view. */
+  objectPosition?: string;
   children?: ReactNode;
 }) {
   const place = pfaedi?.place;
@@ -51,6 +54,7 @@ export function PhotoFrame({
           fill
           sizes={sizes}
           preload={preload}
+          style={objectPosition ? { objectPosition } : undefined}
           className="object-cover transition duration-700 group-hover:scale-105"
         />
         {inside && pfaedi && (

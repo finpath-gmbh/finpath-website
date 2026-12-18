@@ -10,9 +10,9 @@ import { Headline } from "./Headline";
 export function PageHero({ eyebrow, title, highlight, text, children, mascot }: PageHeroContent & { children?: ReactNode; mascot?: ReactNode }) {
   return (
     <section className="relative overflow-hidden pt-32 pb-16 sm:pt-40">
-      <div className="fp-hero-band fp-mesh -top-[45%]! opacity-90 [mask-image:linear-gradient(to_bottom,black_30%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent_25%,black_75%)]" />
+      <div className="fp-hero-band fp-mesh top-[-140px]! h-[calc(100%+140px)]! lg:h-[440px]!" />
       <div className="container-fp relative grid items-end gap-8 lg:grid-cols-[1fr_auto]">
-        <div className="fp-enter rounded-3xl bg-brand-paper/80 p-1 backdrop-blur-sm lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+        <div className="fp-enter">
           <p className="eyebrow mb-4">{eyebrow}</p>
           <h1 className="max-w-4xl text-4xl leading-[1.06] font-bold tracking-[-0.03em] sm:text-6xl">
             <Headline title={title} highlight={highlight} />
