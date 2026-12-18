@@ -22,9 +22,8 @@ export const links = {
   /** Prepared application e-mail for advisors. */
   apply:
     "mailto:info@finpath.ch?subject=Bewerbung%20Finanzberater%2Fin&body=Hallo%20Finpath-Team%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20eine%20Stelle%20als%20Berater%2Fin.%20Meinen%20Lebenslauf%20findet%20ihr%20im%20Anhang.%0A%0AName%3A%0ATelefon%3A%0A%0ABeste%20Gr%C3%BCsse",
-  /** Privacy policy PDF, version of 29.11.2026. */
-  privacyPolicyPdf:
-    "https://cms.finpath.ch/assets/b2da4b0b-dad5-4fe0-a216-f59819fc1d7a/Datenschutzerklaerung%20Finpath%2029.11.2026%203.pdf",
+  /** Privacy policy PDF, version 2.1 of 18.12.2026 (same text as /datenschutz). */
+  privacyPolicyPdf: "/docs/datenschutzerklaerung-finpath.pdf",
   /** TODO(Fynn): referral page is a temporary link; replace with an own address such as finpath.ch/empfehlen. */
   referral: "https://claude.ai/artifact/NyDpCvzGGzEHXDddPM6Fsr",
   maps: "https://maps.google.com/?q=S%C3%A4gereistrasse%2024%208152%20Glattbrugg",

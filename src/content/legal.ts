@@ -40,12 +40,12 @@ export const datenschutzMeta: PageMeta = {
 export const datenschutzHero: PageHeroContent = {
   eyebrow: "Rechtliches",
   title: "Datenschutz",
-  text: "Wie wir Personendaten bearbeiten, beschreibt unsere Datenschutzerklärung.",
+  text: "Wie wir Personendaten bearbeiten: unsere Datenschutzerklärung zum Lesen auf dieser Seite und als PDF.",
 };
 
 export const datenschutzDocument = {
   title: "Datenschutzerklärung",
-  version: "Stand 29. November 2026",
-  label: "Datenschutzerklärung als PDF öffnen",
+  version: "Version 2.1 · Stand 18. Dezember 2026",
+  label: "Als PDF herunterladen",
   href: links.privacyPolicyPdf,
 };
