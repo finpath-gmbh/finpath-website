@@ -1,6 +1,6 @@
 /**
  * The 18 services. Paths (/services/<slug>) are the same as on the current finpath.ch.
- * Detail texts are based on the previous finpath.ch texts, revised. Factsheets live in the CMS (2023 versions).
+ * Detail texts are based on the previous finpath.ch texts, revised. Factsheets (2023 versions) live in public/docs/factsheets.
  */
 import { links } from "./company";
 import type { IconName } from "@/components/ui/Icon";
@@ -28,7 +28,8 @@ export interface Service {
   factsheet: string;
 }
 
-const factsheet = (path: string) => `https://cms.finpath.ch/assets/${path}`;
+/** Factsheet PDFs live in public/docs/factsheets/<slug>.pdf. */
+const factsheet = (slug: string) => `/docs/factsheets/${slug}.pdf`;
 const illustration = (slug: string, width: number, height: number): ImageAsset => ({
   src: `/images/services/illustrations/${slug}.webp`,
   width,
@@ -51,7 +52,7 @@ export const services: Service[] = [
       { title: "Kontrolle der Veranlagung", problem: "Die definitive Veranlagung des Steueramts weicht manchmal von der eingereichten Erklärung ab – und fällt oft niemandem auf.", solution: "Wir prüfen die Veranlagung und erheben bei Fehlern fristgerecht Einsprache." },
     ],
     facts: ["Einzahlungen in die Säule 3a sind vom steuerbaren Einkommen abziehbar – mit Pensionskasse bis CHF 7'258 pro Jahr (2026).", "Freiwillige Einkäufe in die Pensionskasse sind ebenfalls abziehbar – ideal in Jahren mit hohem Einkommen.", "Fristen und Abzüge sind kantonal unterschiedlich. Wir kennen die Regeln in deinem Kanton."],
-    factsheet: factsheet("1ed6651f-9d9f-47b0-a33f-b7217185249d/Factsheet_Steuererkl%C3%A4rung_2023.pdf"),
+    factsheet: factsheet("steuererklarung"),
   },
   {
     slug: "altersvorsorge",
@@ -68,7 +69,7 @@ export const services: Service[] = [
       { title: "Pensionierung planen", problem: "Rente oder Kapital? Gestaffelter Bezug? Frühpension? Die Entscheide kurz vor der Pension sind kaum rückgängig zu machen.", solution: "Wir rechnen die Varianten mit dir durch – inklusive Steuern – damit du sicher entscheiden kannst." },
     ],
     facts: ["AHV und Pensionskasse decken zusammen oft nur rund 60 % des letzten Lohns.", "Fehlende AHV-Beitragsjahre kürzen die Rente lebenslang – Lücken lassen sich teils bis 5 Jahre rückwirkend schliessen.", "Die Säule 3a lässt sich auf mehrere Konten verteilen – das ermöglicht einen gestaffelten, steuergünstigeren Bezug."],
-    factsheet: factsheet("f5096275-13d8-4071-827b-3abc122fb867/Factsheet_Altersvorsorge_2023_zusammengef%C3%BCgt.pdf"),
+    factsheet: factsheet("altersvorsorge"),
   },
   {
     slug: "liegenschaft-finanzieren",
@@ -90,7 +91,7 @@ export const services: Service[] = [
       { title: "Kauf & Übertragung", text: "Beim Notartermin wird der Vertrag beurkundet, nach der Zahlung wirst du im Grundbuch eingetragen. Bei der Übergabe hältst du allfällige Mängel im Protokoll fest." },
     ],
     facts: ["Banken verlangen in der Regel mindestens 20 % Eigenmittel, davon mindestens 10 % ohne Pensionskassengeld.", "Für die Tragbarkeit rechnen Banken mit einem kalkulatorischen Zins von rund 5 % – die Wohnkosten sollten höchstens einen Drittel des Einkommens ausmachen.", "Säule 3a und Pensionskasse können für Wohneigentum vorbezogen oder verpfändet werden – mit Folgen für Steuern und Vorsorge."],
-    factsheet: factsheet("a830b24a-02ab-492f-93fe-d28f847f4245/Factsheet_Eigenheim_2023_zusammengef%C3%BChrt.pdf"),
+    factsheet: factsheet("liegenschaft-finanzieren"),
   },
   {
     slug: "investieren",
@@ -106,7 +107,7 @@ export const services: Service[] = [
       { title: "Regelmässige Anpassung", problem: "Investments lohnen sich meist erst über Jahre. Ohne Kontrolle verschiebt sich die Strategie unbemerkt.", solution: "Wir überwachen deine Anlagen und weisen dich auf Risiken und nötige Anpassungen hin." },
     ],
     facts: ["Je länger der Anlagehorizont, desto besser lassen sich Kursschwankungen aussitzen.", "Breite Streuung über Länder, Branchen und Anlageklassen senkt das Risiko.", "Schon 1 % weniger Kosten pro Jahr macht über 20 Jahre einen grossen Unterschied."],
-    factsheet: factsheet("6751d36d-3fb5-4edf-a268-6708818d09eb/Factsheet_Investieren_2023.pdf"),
+    factsheet: factsheet("investieren"),
   },
   {
     slug: "budgetplanung",
@@ -122,7 +123,7 @@ export const services: Service[] = [
       { title: "Automatisches Sparen", problem: "Steuern, Versicherungen und grosse Ausgaben kommen oft auf einmal – und dann fehlt das Geld.", solution: "Wir richten mit dir ein System ein, das jeden Monat automatisch Beträge für Steuern, Versicherungen und Ziele beiseitelegt." },
     ],
     facts: ["Eine Notreserve von drei bis sechs Monatsausgaben schützt vor teuren Krediten.", "Daueraufträge direkt nach dem Zahltag machen Sparen zur Gewohnheit.", "Kleine Abos und Gebühren summieren sich – ein jährlicher Check lohnt sich."],
-    factsheet: factsheet("1a466e44-2019-4f0e-8131-a4c2ccc09a36/Factsheet_Budgetplanung_2023.pdf"),
+    factsheet: factsheet("budgetplanung"),
   },
   {
     slug: "krankenkasse",
@@ -139,7 +140,7 @@ export const services: Service[] = [
       { title: "Zusatzversicherungen prüfen", problem: "Bei Zusatzversicherungen bezahlen viele für Leistungen, die sie nie brauchen – oder ihnen fehlt genau das Wichtige.", solution: "Wir prüfen deine Zusatzversicherungen und passen sie an deine Situation an." },
     ],
     facts: ["Die Grundversicherung kannst du jedes Jahr wechseln – die Kündigung muss bis 30. November bei der Kasse sein.", "Wer mindestens 8 Stunden pro Woche angestellt ist, ist über den Arbeitgeber gegen Unfall versichert und kann die Unfalldeckung ausschliessen.", "Für Zusatzversicherungen gilt eine Gesundheitsprüfung – kündige sie erst, wenn die neue Police bestätigt ist."],
-    factsheet: factsheet("c98f2fed-d7e9-4ab7-8618-3d7dd53f7a31/Factsheet_Krankenkasse_2023_zusammengef%C3%BCgt.pdf"),
+    factsheet: factsheet("krankenkasse"),
   },
   {
     slug: "autoversicherung",
@@ -155,7 +156,7 @@ export const services: Service[] = [
       { title: "Fragen rund um die Deckung", problem: "Was passiert mit meiner Prämie nach einem Unfall? Bin ich versichert, wenn ich kurz aufs Handy schaue?", solution: "Wir beantworten deine Fragen und helfen dir im Schadenfall." },
     ],
     facts: ["Die Haftpflichtversicherung ist obligatorisch, Teil- und Vollkasko sind freiwillig.", "Bei Leasing und Neuwagen verlangen die Leasinggeber meist eine Vollkasko.", "Ein Bonusschutz verhindert, dass die Prämie nach einem Schaden steigt."],
-    factsheet: factsheet("35d3fc10-62d6-430a-a21c-9f75ea2b7d32/Factsheet_Autoversicherung_2023.pdf"),
+    factsheet: factsheet("autoversicherung"),
   },
   {
     slug: "hausrat-and-haftpflicht",
@@ -171,7 +172,7 @@ export const services: Service[] = [
       { title: "Deckung prüfen", problem: "Unterdeckungen können schlimme finanzielle Folgen haben – etwa wenn die Versicherungssumme zu tief angesetzt ist.", solution: "Wir prüfen deine Deckung und weisen dich frühzeitig auf Lücken hin." },
     ],
     facts: ["Bei Unterversicherung kürzt die Versicherung die Leistung im Verhältnis – auch bei kleinen Schäden.", "Viele Vermieter verlangen eine Privathaftpflicht beim Einzug.", "Wertsachen wie Schmuck oder Velos brauchen oft eine separate Zusatzdeckung."],
-    factsheet: factsheet("04400d29-dfac-43a9-b5d9-b12eea73a343/Hausrat%20&%20Haftpflicht_2023.pdf"),
+    factsheet: factsheet("hausrat-and-haftpflicht"),
   },
   {
     slug: "rechtsschutz",
@@ -187,7 +188,7 @@ export const services: Service[] = [
       { title: "Hilfe im Streitfall", problem: "Streitigkeiten bringen Unsicherheit: Lohnt sich ein Anwalt? Habe ich vor Gericht eine Chance?", solution: "Wir helfen dir bei der Meldung und vermitteln dir passende Expertinnen und Experten." },
     ],
     facts: ["Streitfälle, die vor Vertragsbeginn entstanden sind, sind nicht versichert.", "Viele Policen haben Wartefristen, zum Beispiel im Arbeits- oder Vertragsrecht.", "Privat- und Verkehrsrechtsschutz lassen sich meist günstig kombinieren."],
-    factsheet: factsheet("36ea6c6f-d575-488b-85f2-7069ab66a084/Factsheet_Rechtschutz_2023.pdf"),
+    factsheet: factsheet("rechtsschutz"),
   },
   {
     slug: "gebaudeversicherung",
@@ -203,7 +204,7 @@ export const services: Service[] = [
       { title: "Hilfe im Schadenfall", problem: "Gebäudeschäden kosten Zeit und Nerven: Meldung, Handwerker, Abrechnung.", solution: "Wir stehen an deiner Seite und helfen dir bei jedem Schritt." },
     ],
     facts: ["In 19 Kantonen versichert eine kantonale Gebäudeversicherung Feuer- und Elementarschäden.", "Wasserschäden am Gebäude sind im Obligatorium meist nicht enthalten.", "Als Eigentümer haftest du für Schäden, die dein Gebäude Dritten verursacht – dafür gibt es die Gebäudehaftpflicht."],
-    factsheet: factsheet("f55d8dac-f762-4341-95b9-0b1ecef84ac2/Factsheet_Geb%C3%A4udeversicherung_2023.pdf"),
+    factsheet: factsheet("gebaudeversicherung"),
   },
   {
     slug: "kindervorsorge",
@@ -219,7 +220,7 @@ export const services: Service[] = [
       { title: "Sinnvoll sparen", problem: "Studium, erste Wohnung, ein eigener Weg – viele Schritte ins Erwachsenenleben brauchen Geld.", solution: "Wir zeigen dir, wie du mit kleinen Beträgen früh ein solides Polster aufbaust – zum Beispiel mit einem Kindersparplan." },
     ],
     facts: ["Melde dein Kind schon vor der Geburt bei der Krankenkasse an – dann gibt es Zusatzversicherungen ohne Gesundheitsprüfung.", "Bei Invalidität durch Krankheit sind Kinder oft nur über die IV abgesichert.", "Wer früh startet, profitiert am stärksten vom Zinseszinseffekt."],
-    factsheet: factsheet("471666fc-74af-4722-8745-c8d272b10c49/Factsheet_Kindervorsorge_2023.pdf"),
+    factsheet: factsheet("kindervorsorge"),
   },
   {
     slug: "kredit",
@@ -235,7 +236,7 @@ export const services: Service[] = [
       { title: "Budget statt Schuldenfalle", problem: "Ein Kredit belastet die Finanzen über Jahre. Ohne Plan droht Überschuldung.", solution: "Wir erarbeiten mit dir einen Budgetplan, damit der Kredit tragbar bleibt und schnell zurückbezahlt ist." },
     ],
     facts: ["Für Konsumkredite gilt in der Schweiz ein gesetzlicher Höchstzins.", "Vor jeder Kreditvergabe muss die Bank deine Kreditfähigkeit prüfen.", "Eine Umschuldung auf einen günstigeren Kredit kann mehrere hundert Franken pro Jahr sparen."],
-    factsheet: factsheet("324e033b-8fe0-44de-be4e-8b4864fefce2/Factsheet_Kredit_2023.pdf"),
+    factsheet: factsheet("kredit"),
   },
   {
     slug: "todesfallversicherung",
@@ -251,7 +252,7 @@ export const services: Service[] = [
       { title: "Anpassen in jeder Lebensphase", problem: "Eine Familie mit Neugeborenem braucht anderen Schutz als eine Familie mit erwachsenen Kindern.", solution: "Wir prüfen deine Deckung in jeder Lebensphase und passen sie an." },
     ],
     facts: ["Mit einer abnehmenden Versicherungssumme lässt sich eine Hypothek günstig absichern.", "Reine Risikoversicherungen sind deutlich günstiger als gemischte Lebensversicherungen.", "Konkubinatspaare sind gesetzlich schlechter abgesichert als Ehepaare – hier ist Vorsorge besonders wichtig."],
-    factsheet: factsheet("d4804a98-5d4a-4a7c-ac1b-35efb1797351/Factsheet_Todesfallversicherung_2023-zusammengef%C3%BCgt.pdf"),
+    factsheet: factsheet("todesfallversicherung"),
   },
   {
     slug: "bankkonto",
@@ -267,7 +268,7 @@ export const services: Service[] = [
       { title: "Zinsvergleich", problem: "Die Zinsen auf Spar- und Privatkonten unterscheiden sich je nach Anbieter deutlich.", solution: "Wir vergleichen die Anbieter und zeigen dir, wo dein Geld am meisten bringt." },
     ],
     facts: ["Einlagen sind bis CHF 100'000 pro Kunde und Bank durch die Einlagensicherung geschützt.", "Bei Fremdwährungen und Karten im Ausland fallen oft hohe Zusatzgebühren an.", "Neobanken sind im Alltag oft günstiger, klassische Banken bieten mehr Beratung."],
-    factsheet: factsheet("ffc72cd6-0554-4b16-b050-25f9c8220880/Factsheet_Bank_2023.pdf"),
+    factsheet: factsheet("bankkonto"),
   },
   {
     slug: "vorsorgeauftrag",
@@ -283,7 +284,7 @@ export const services: Service[] = [
       { title: "Verwalten", problem: "Es kann Jahrzehnte dauern, bis der Vorsorgeauftrag gebraucht wird. Dann muss er auffindbar und aktuell sein.", solution: "Wir bewahren eine Kopie für dich auf und prüfen den Inhalt regelmässig." },
     ],
     facts: ["Der Vorsorgeauftrag muss vollständig von Hand geschrieben, datiert und unterschrieben oder öffentlich beurkundet sein.", "Ohne Vorsorgeauftrag entscheidet im Ernstfall die KESB, wer dich vertritt.", "Den Hinterlegungsort kannst du beim Zivilstandsamt eintragen lassen."],
-    factsheet: factsheet("548528e7-3858-42e7-921f-a311341824de/Factsheet_Vorsorgeauftrag_2023.pdf"),
+    factsheet: factsheet("vorsorgeauftrag"),
   },
   {
     slug: "testament",
@@ -299,7 +300,7 @@ export const services: Service[] = [
       { title: "Verwalten", problem: "Bis ein Testament gebraucht wird, können Jahrzehnte vergehen. Dann muss es auffindbar und aktuell sein.", solution: "Wir bewahren eine Kopie für dich auf und prüfen den Inhalt regelmässig." },
     ],
     facts: ["Ein eigenhändiges Testament muss vollständig von Hand geschrieben, datiert und unterschrieben sein.", "Seit 2023 haben Eltern keinen Pflichtteil mehr, und der Pflichtteil der Kinder ist kleiner – du kannst freier verfügen.", "Konkubinatspartner erben ohne Testament nichts."],
-    factsheet: factsheet("0b7e089c-eec9-4795-a5c2-8b1a9e7e2774/Factsheet_Testament_2023.pdf"),
+    factsheet: factsheet("testament"),
   },
   {
     slug: "heiraten-and-ehe",
@@ -315,7 +316,7 @@ export const services: Service[] = [
       { title: "Nach der Heirat", problem: "Nach dem Ja-Wort müssen viele Finanzprodukte neu organisiert werden: Versicherungen, Konten, Vorsorge und Steuern.", solution: "Wir begleiten euch bei jedem Schritt, bis alles für das gemeinsame Leben passt." },
     ],
     facts: ["Ohne Ehevertrag gilt die Errungenschaftsbeteiligung.", "Ab der Heirat werdet ihr gemeinsam besteuert – je nach Einkommen kann das mehr oder weniger kosten.", "Die AHV-Renten eines Ehepaars sind zusammen auf 150 % der Maximalrente begrenzt."],
-    factsheet: factsheet("6778094a-b725-4a41-9240-c921e876dff4/Factsheet_Heiraten%20und%20Ehe_2023.pdf"),
+    factsheet: factsheet("heiraten-and-ehe"),
   },
   {
     slug: "einkommensabsicherung",
@@ -331,7 +332,7 @@ export const services: Service[] = [
       { title: "Hilfe im Ernstfall", problem: "Fällt der Lohn aus, muss es schnell gehen: Behörden und Versicherungen informieren, Belege nachreichen.", solution: "Wir stehen an deiner Seite und helfen dir bei jedem Schritt." },
     ],
     facts: ["Bei Unfall zahlt die Unfallversicherung in der Regel 80 % des Lohns, bei Krankheit hängt es vom Arbeitgeber ab.", "Eine IV-Rente gibt es frühestens nach einem Jahr Arbeitsunfähigkeit.", "Selbständige sind ohne eigene Lösung oft kaum abgesichert."],
-    factsheet: factsheet("8050efe9-b6ee-45fd-b935-aefbb415083d/Factsheet_Einkommensabsicherung_2023.pdf"),
+    factsheet: factsheet("einkommensabsicherung"),
   },
 ];
 
