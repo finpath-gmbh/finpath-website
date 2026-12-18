@@ -50,7 +50,7 @@ export default function AboutPage() {
             {pfaediSection.crew.map((member, i) => (
               <li key={member.title}>
                 <Reveal delay={(i % 4) * 0.05} className="h-full">
-                  <div className="card-s card-s-hover flex h-full flex-col items-center p-5 text-center">
+                  <div className="card-s card-s-hover group flex h-full flex-col items-center p-5 text-center">
                     <Pfaedi {...member.look} className="h-36 w-auto" />
                     <h3 className="mt-2 font-semibold">{member.title}</h3>
                     <p className="text-xs text-brand-ink/60">{member.text}</p>
