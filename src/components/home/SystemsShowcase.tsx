@@ -13,6 +13,8 @@ interface System {
   tagline: string;
   text: string;
   points: string[];
+  /** Fine print, shown small with an asterisk. */
+  note?: string;
 }
 
 /** Tabs that show one of our systems at a time. */
@@ -34,6 +36,7 @@ export function SystemsShowcase({ systems }: { systems: System[] }) {
             className={`rounded-full px-5 py-2.5 text-sm font-semibold transition ${i === index ? "bg-brand-gold text-brand-ink" : "bg-white/10 text-white/80 hover:bg-white/20"}`}
           >
             {s.name}
+            {s.note && <sup aria-hidden="true">*</sup>}
           </button>
         ))}
       </div>
@@ -57,7 +60,10 @@ export function SystemsShowcase({ systems }: { systems: System[] }) {
             </div>
             <div>
               <p className="eyebrow text-brand-gold!">{system.tagline}</p>
-              <h3 className="mt-2 text-3xl font-bold">{system.name}</h3>
+              <h3 className="mt-2 text-3xl font-bold">
+                {system.name}
+                {system.note && <sup aria-hidden="true">*</sup>}
+              </h3>
               <p className="mt-4 text-white/75">{system.text}</p>
               <ul className="mt-6 space-y-3">
                 {system.points.map((point) => (
@@ -69,6 +75,7 @@ export function SystemsShowcase({ systems }: { systems: System[] }) {
                   </li>
                 ))}
               </ul>
+              {system.note && <p className="mt-6 text-xs text-white/55">* {system.note}</p>}
             </div>
           </motion.div>
         </AnimatePresence>

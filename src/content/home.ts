@@ -64,7 +64,7 @@ export const homePeople = {
   } satisfies SectionContent,
   photos: [
     { image: photos.talk, caption: "Beratung auf Augenhöhe", pfaedi: { place: "floor-right", size: "h-[42%]", look: { pose: "hold", prop: "chart", mood: "happy", scarf: "purple" } } },
-    { image: photos.speaker, caption: "Money Masterclass live", pfaedi: { place: "peek-bottom", size: "h-[70%]", look: { mood: "happy", hat: "purple", look: "up" } } },
+    { image: photos.speaker, position: "50% 18%", caption: "Money Masterclass live", pfaedi: { place: "peek-bottom", size: "h-[70%]", look: { mood: "happy", hat: "purple", look: "up" } } },
     { image: photos.office, caption: "Unser Büro in Glattbrugg", pfaedi: { place: "floor-left", look: { pose: "hello", mood: "happy", scarf: "gold" } } },
     { image: photos.team, caption: "Das Finpath-Team", pfaedi: { place: "floor-right", look: { pose: "selfie", prop: "phone", mood: "wink", hat: "grey" } } },
     { image: photos.laptop, caption: "100 % digital beraten", pfaedi: { place: "floor-left", look: { pose: "hold", prop: "laptop", mood: "happy", hat: "purple" } } },

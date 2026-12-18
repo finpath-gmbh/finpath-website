@@ -1,4 +1,5 @@
 /** How Finpath works: Money Masterclass, our own systems and partners. Used on several pages. */
+import { portalStatusNote } from "./customer-pages";
 import { links } from "./company";
 import { charts, systemImages } from "./images";
 import type { Feature, ImageAsset, SectionContent, TitledText } from "./types";
@@ -16,7 +17,7 @@ export const masterclass = {
     { step: "01", title: "Analyse", duration: "ca. 90 Min.", text: "Wir erfassen gemeinsam deinen Ist-Stand und deine Wünsche – digital und in Ruhe.", system: "Finly", systemText: "Über 100 Datenpunkte pro Person – sicher an einem Ort statt in Ordnern.", visual: "finly" },
     { step: "02", title: "Auswertung", duration: "im Hintergrund", text: "Unser Team erstellt einen vollständigen Bericht mit allen Verbesserungen für dich.", system: "Finly + KI", systemText: "Vorsorgelücke, Steuern, Versicherungen: Alles wird automatisch durchgerechnet und von uns geprüft.", visual: "charts" },
     { step: "03", title: "Beratung", duration: "ca. 90 Min.", text: "Wir erklären dir jede Empfehlung verständlich. Du entscheidest, was umgesetzt wird.", system: "Advisely", systemText: "Interaktive Beratung statt statischer PDFs – du siehst live, was jede Entscheidung bewirkt.", visual: "advisely" },
-    { step: "04", title: "Betreuung", duration: "lebenslang", text: "Ein Ansprechpartner für alles – wir melden uns, bevor etwas fällig wird.", system: "Kundenportal", systemText: "Deine Versicherungen, Dokumente und dein Status jederzeit auf dem Handy.", visual: "app" },
+    { step: "04", title: "Betreuung", duration: "lebenslang", text: "Ein Ansprechpartner für alles – wir melden uns, bevor etwas fällig wird.", system: "Kundenportal", systemText: "Deine Versicherungen, Dokumente und dein Status jederzeit auf dem Handy.", systemNote: portalStatusNote, visual: "app" },
   ] satisfies MasterclassStep[],
 };
 
@@ -27,6 +28,8 @@ export interface MasterclassStep {
   text: string;
   system: string;
   systemText: string;
+  /** Fine print, shown small with an asterisk. */
+  systemNote?: string;
   visual: "finly" | "charts" | "advisely" | "app";
 }
 
@@ -52,8 +55,8 @@ export const systemsSection = {
   systems: [
     { key: "finly", name: "Finly", tagline: "Dein digitales Dossier", text: "Unser eigenes System: alle Verträge, Dokumente und Aufgaben an einem Ort. Unterschreiben kannst du digital – ganz ohne Papier.", points: ["100+ Datenpunkte pro Person", "Digitale Signatur", "Lückenloses Protokoll jeder Anfrage"] },
     { key: "advisely", name: "Advisely", tagline: "Interaktive Beratung", text: "Statt 40 Seiten PDF zeigen wir dir deine Finanzen interaktiv: Vorsorge, Steuern und Vergleiche verständlich auf einen Blick.", points: ["Vergleiche live im Gespräch", "Klare Empfehlungen", "Bericht jederzeit abrufbar"] },
-    { key: "app", name: "Kundenportal", tagline: "Alles auf dem Handy", text: "Deine Versicherungsübersicht, dein Status und was als Nächstes ansteht – immer dabei.", points: ["Versicherungsübersicht", "Erinnerungen vor Fristen", "Direkter Draht zu deinem Berater"] },
-  ] satisfies { key: SystemKey; name: string; tagline: string; text: string; points: string[] }[],
+    { key: "app", name: "Kundenportal", tagline: "Alles auf dem Handy", text: "Deine Versicherungsübersicht, dein Status und was als Nächstes ansteht – immer dabei.", points: ["Versicherungsübersicht", "Erinnerungen vor Fristen", "Direkter Draht zu deinem Berater"], note: portalStatusNote },
+  ] satisfies { key: SystemKey; name: string; tagline: string; text: string; points: string[]; note?: string }[],
   notes: [
     { title: "Deine Daten sind geschützt", text: "Bearbeitet nach Schweizer Datenschutzgesetz auf Servern in der Schweiz und der EU, mit digitaler Signatur und klaren Freigaben. Details in der Datenschutzerklärung." },
     { title: "KI bereitet vor – Menschen entscheiden", text: "Die Technik spart Zeit. Jede Empfehlung prüft und erklärt dir dein persönlicher Berater." },

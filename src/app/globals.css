@@ -23,6 +23,10 @@
 
 html {
   scroll-behavior: smooth;
+  /* No rubber-band scrolling past the footer (Edge/Chrome with touchpad), and if it
+     happens anyway the area below the footer stays footer-coloured. */
+  overscroll-behavior-y: none;
+  @apply bg-brand-ink;
 }
 
 body {
