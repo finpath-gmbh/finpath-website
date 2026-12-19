@@ -22,7 +22,7 @@ export const homeHero = {
   referral: { label: "Schon Kunde? Empfiehl uns weiter", href: links.referral },
   image: { ...photos.stage, alt: "Finpath auf der Bühne" },
   card: { label: "Deine Übersicht in Finly", status: "Alles geprüft" },
-  figure: { value: customerCount.value, label: "Kundinnen und Kunden – 95 % davon nie persönlich getroffen" },
+  figure: { value: customerCount.value, label: "Kundinnen und Kunden – 95 % davon rein digital betreut, egal wo auf der Welt" },
 };
 
 export const homeStats: Stat[] = [
