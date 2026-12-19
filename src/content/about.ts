@@ -14,7 +14,7 @@ export const aboutHero: PageHeroContent = {
   eyebrow: "Über uns",
   title: "Wir machen Finanzberatung",
   highlight: "so, wie sie sein sollte.",
-  text: `Finpath ist ein unabhängiges Schweizer Beratungsunternehmen aus Glattbrugg. Über ${customerCount.value.replace("+", "")} Kundinnen und Kunden vertrauen uns – die meisten davon haben wir nie persönlich getroffen.`,
+  text: `Finpath ist ein unabhängiges Schweizer Beratungsunternehmen aus Glattbrugg. Über ${customerCount.value.replace("+", "")} Kundinnen und Kunden vertrauen uns – 95 % davon betreuen wir rein digital, egal wo auf der Welt sie gerade sind.`,
 };
 
 export const aboutVideoTitle = "Finpath in 80 Sekunden";
