@@ -7,7 +7,9 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SmartLink } from "@/components/ui/SmartLink";
 import { mailto } from "@/content/company";
 import { getService, relatedServices, serviceDetailTexts as t, serviceMeta, services } from "@/content/services";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { pageMetadata } from "@/lib/metadata";
+import { serviceGraph } from "@/lib/structuredData";
 
 /** Every service page is fully prerendered; there is no half-empty fallback page for unknown addresses. */
 export const ensureStatic = "navigation";
@@ -33,6 +35,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
 
   return (
     <div className="pb-20">
+      <JsonLd data={serviceGraph(service)} />
       <section className="relative overflow-hidden pt-32 pb-12 sm:pt-40">
         <div className="pointer-events-none absolute -top-40 -right-40 h-[30rem] w-[30rem] rounded-full bg-brand-gold/20 blur-3xl" />
         <div className="container-fp relative">

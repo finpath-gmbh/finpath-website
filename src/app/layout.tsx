@@ -1,11 +1,15 @@
+import "./globals.css";
+
 import type { Metadata, Viewport } from "next";
-import { Poppins } from "next/font/google";
+
+import { JsonLd } from "@/components/seo/JsonLd";
 import { MotionProvider } from "@/components/layout/MotionProvider";
+import { Poppins } from "next/font/google";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { ogImage } from "@/content/images";
 import { site } from "@/lib/site";
-import "./globals.css";
+import { siteGraph } from "@/lib/structuredData";
 
 /** Self-hosted by next/font at build time: visitors' browsers never contact Google. */
 const poppins = Poppins({
@@ -38,6 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="de-CH" data-scroll-behavior="smooth" className={`${poppins.variable} h-full`}>
       <body className="flex min-h-full flex-col">
+        <JsonLd data={siteGraph()} />
         <MotionProvider>
           <a
             href="#inhalt"

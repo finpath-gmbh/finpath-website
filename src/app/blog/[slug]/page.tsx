@@ -6,7 +6,9 @@ import remarkGfm from "remark-gfm";
 import { ArrowLeft, Clock } from "lucide-react";
 import { SmartLink } from "@/components/ui/SmartLink";
 import { blogPostCta, blogPosts, blogPostTexts, formatPostDate, getBlogPost } from "@/content/blog";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { pageMetadata } from "@/lib/metadata";
+import { blogPostGraph } from "@/lib/structuredData";
 
 /** Every post page is fully prerendered; there is no half-empty fallback page for unknown addresses. */
 export const ensureStatic = "navigation";
@@ -40,6 +42,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
 
   return (
     <article className="container-fp max-w-3xl pt-32 pb-24 sm:pt-40">
+      <JsonLd data={blogPostGraph(post)} />
       <Link href="/blog" className="mb-8 inline-flex items-center gap-2 text-sm font-medium text-brand-ink/60 hover:text-brand-purple">
         <ArrowLeft className="h-4 w-4" aria-hidden="true" /> {blogPostTexts.back}
       </Link>
