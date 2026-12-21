@@ -154,6 +154,16 @@ body {
   --fp-line: rgba(255, 255, 255, 0.12);
 }
 
+/*
+ * Blocks and the guide lines:
+ * .fp-block: a see-through block (bg-white/10 on a coloured section) blurs what lies behind
+ *   it, so the guide lines disappear under the block instead of shining through.
+ */
+.fp-block {
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+
 /* Slanted hero background, same angle as .fp-slant */
 .fp-hero-band {
   position: absolute;

@@ -112,7 +112,7 @@ export function Masterclass({ heading, steps, cta }: { heading: ReactNode; steps
                       setActive(i);
                       setPaused(true);
                     }}
-                    className={`relative w-full overflow-hidden rounded-[2rem] border p-6 text-left transition ${on ? "border-brand-purple/30 bg-white shadow-xl shadow-brand-purple/10" : "border-transparent bg-white/60 hover:bg-white"}`}
+                    className={`fp-block relative w-full overflow-hidden rounded-[2rem] border p-6 text-left transition ${on ? "border-brand-purple/30 bg-white shadow-xl shadow-brand-purple/10" : "border-transparent bg-white/60 hover:bg-white"}`}
                   >
                     <div className="flex gap-5">
                       <span className={`text-3xl font-bold transition ${on ? "text-brand-gold" : "text-brand-gold/50"}`}>{step.step}</span>

@@ -33,7 +33,7 @@ export function SystemsShowcase({ systems }: { systems: System[] }) {
             aria-selected={i === index}
             aria-controls="system-panel"
             onClick={() => setIndex(i)}
-            className={`rounded-full px-5 py-2.5 text-sm font-semibold transition ${i === index ? "bg-brand-gold text-brand-ink" : "bg-white/10 text-white/80 hover:bg-white/20"}`}
+            className={`rounded-full px-5 py-2.5 text-sm font-semibold transition ${i === index ? "bg-brand-gold text-brand-ink" : "fp-block bg-white/10 text-white/80 hover:bg-white/20"}`}
           >
             {s.name}
             {s.note && <sup aria-hidden="true">*</sup>}
