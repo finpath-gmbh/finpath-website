@@ -6,6 +6,7 @@ import { Pfaedi } from "@/components/pfaedi/Pfaedi";
 import { brand } from "@/content/images";
 import { footer } from "@/content/navigation";
 import { AudienceSwitch } from "./AudienceSwitch";
+import { CookieSettingsButton } from "@/components/consent/CookieConsent";
 
 /** The year is cached for a day, so prerendered pages stay static and still show the current year. */
 async function CurrentYear() {
@@ -52,6 +53,7 @@ export function SiteFooter() {
                 {link.label}
               </SmartLink>
             ))}
+            <CookieSettingsButton className="cursor-pointer hover:text-white" />
           </nav>
         </div>
       </div>

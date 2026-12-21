@@ -45,7 +45,7 @@ export const datenschutzHero: PageHeroContent = {
 
 export const datenschutzDocument = {
   title: "Datenschutzerklärung",
-  version: "Version 2.1 · Stand 18. Dezember 2026",
+  version: "Version 2.2 · Stand 21. Dezember 2026",
   label: "Als PDF herunterladen",
   href: links.privacyPolicyPdf,
 };
