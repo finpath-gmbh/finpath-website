@@ -8,7 +8,7 @@ export function CtaBanner({ title, text, primary, secondary }: CtaBannerContent)
   return (
     <section className="container-fp py-20">
       <Reveal>
-        <div className="relative overflow-hidden rounded-[2rem] bg-brand-purple px-8 py-14 text-white sm:px-14">
+        <div className="fp-frame relative overflow-hidden rounded-[2rem] bg-brand-purple px-8 py-14 text-white sm:px-14">
           <div className="fp-mesh pointer-events-none absolute inset-0 opacity-40 mix-blend-screen" />
           <PfaediTrio className="pointer-events-none absolute right-4 -bottom-6 hidden h-52 md:flex lg:right-14 lg:h-60" />
           <div className="relative max-w-xl">

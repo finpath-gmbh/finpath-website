@@ -20,7 +20,7 @@ export function SystemsSection() {
             const NoteIcon = noteIcons[i % noteIcons.length];
             return (
               <Reveal key={note.title} delay={i * 0.06}>
-                <div className="flex gap-4 rounded-2xl bg-white/10 p-5">
+                <div className="flex gap-4 fp-block rounded-2xl bg-white/10 p-5">
                   <NoteIcon className="h-6 w-6 shrink-0 text-brand-gold" aria-hidden="true" />
                   <div>
                     <h3 className="font-semibold">{note.title}</h3>

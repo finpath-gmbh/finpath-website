@@ -46,7 +46,7 @@ export default function HomePage() {
           <div className="grid gap-5 md:grid-cols-3">
             {homeWhy.items.map((item, i) => (
               <Reveal key={item.title} delay={i * 0.07}>
-                <div className="h-full rounded-3xl bg-white/10 p-7">
+                <div className="h-full fp-block rounded-3xl bg-white/10 p-7">
                   <Icon name={item.icon} className="h-7 w-7 text-brand-gold" />
                   <h3 className="mt-4 text-lg font-semibold">{item.title}</h3>
                   <p className="mt-2 text-sm text-white/70">{item.text}</p>

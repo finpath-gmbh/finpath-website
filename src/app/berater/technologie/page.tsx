@@ -61,7 +61,7 @@ export default function AdvisorTechPage() {
             {supportAi.steps.map((step, i) => (
               <li key={step.title}>
                 <Reveal delay={i * 0.06}>
-                  <div className="flex gap-4 rounded-2xl bg-white/10 p-5">
+                  <div className="flex gap-4 fp-block rounded-2xl bg-white/10 p-5">
                     <Icon name={step.icon} className="h-6 w-6 shrink-0 text-brand-gold" />
                     <div>
                       <h3 className="font-semibold">{step.title}</h3>

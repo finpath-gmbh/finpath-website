@@ -76,7 +76,7 @@ export default function CareerPage() {
             {jobBenefits.items.map((benefit, i) => (
               <li key={benefit}>
                 <Reveal delay={i * 0.04}>
-                  <div className="rounded-2xl bg-white/10 px-5 py-4 font-medium">{benefit}</div>
+                  <div className="fp-block rounded-2xl bg-white/10 px-5 py-4 font-medium">{benefit}</div>
                 </Reveal>
               </li>
             ))}

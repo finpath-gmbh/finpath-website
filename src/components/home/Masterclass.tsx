@@ -64,7 +64,7 @@ export function Masterclass({ heading, steps, cta }: { heading: ReactNode; steps
         <div className="lg:sticky lg:top-28">
           {heading}
           <Reveal>
-            <div className="relative -mt-2 overflow-hidden rounded-[2.5rem] bg-linear-to-br from-brand-purple-soft via-white to-brand-gold-soft p-6 sm:p-8">
+            <div className="fp-frame relative -mt-2 overflow-hidden rounded-[2.5rem] bg-linear-to-br from-brand-purple-soft via-white to-brand-gold-soft p-6 sm:p-8">
               <div className="relative flex h-[17rem] items-center justify-center sm:h-[21rem]">
                 <AnimatePresence mode="wait">
                   <motion.div
@@ -112,7 +112,7 @@ export function Masterclass({ heading, steps, cta }: { heading: ReactNode; steps
                       setActive(i);
                       setPaused(true);
                     }}
-                    className={`relative w-full overflow-hidden rounded-[2rem] border p-6 text-left transition ${on ? "border-brand-purple/30 bg-white shadow-xl shadow-brand-purple/10" : "border-transparent bg-white/60 hover:bg-white"}`}
+                    className={`fp-block relative w-full overflow-hidden rounded-[2rem] border p-6 text-left transition ${on ? "border-brand-purple/30 bg-white shadow-xl shadow-brand-purple/10" : "border-transparent bg-white/60 hover:bg-white"}`}
                   >
                     <div className="flex gap-5">
                       <span className={`text-3xl font-bold transition ${on ? "text-brand-gold" : "text-brand-gold/50"}`}>{step.step}</span>
