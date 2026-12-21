@@ -16,9 +16,12 @@ export const company = {
 };
 
 export const links = {
-  /** Free introductory call (Google Calendar booking page). */
-  booking:
-    "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3BmmB3xamYidHaZdrwtY7k-p7YwrSG6ZEjqwEePsjcnL4PP5Afgd7hqWqs-KtjYI_pvaG344yO",
+  /**
+   * Free introductory call: service «Kostenloses Erstgespräch» (15 Min.) on the Microsoft
+   * Bookings page «Finpath Beratung», the same booking calendar as the marketing campaigns.
+   * Replaced the old Google Calendar page on 21.12.2026.
+   */
+  booking: "https://outlook.office.com/book/FinpathBeratung@finpath.ch/s/OLXq5X-X10uQPk2qwNEE4Q2",
   /** Prepared application e-mail for advisors. */
   apply:
     "mailto:info@finpath.ch?subject=Bewerbung%20Finanzberater%2Fin&body=Hallo%20Finpath-Team%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20eine%20Stelle%20als%20Berater%2Fin.%20Meinen%20Lebenslauf%20findet%20ihr%20im%20Anhang.%0A%0AName%3A%0ATelefon%3A%0A%0ABeste%20Gr%C3%BCsse",
