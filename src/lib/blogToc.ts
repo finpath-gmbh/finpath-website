@@ -26,14 +26,20 @@ function plainText(markdown: string): string {
     .trim();
 }
 
-/** Top-level sections of a post ("# " and "## " lines; both are shown as h2). */
+/**
+ * Sections of a post: the "#" and "##" lines (both are shown as h2).
+ * Posts with fewer than three of those list their "###" sub-sections instead.
+ */
 export function tableOfContents(body: string): TocEntry[] {
-  return body
-    .split("\n")
-    .map((line) => /^#{1,2}\s+(.+)$/.exec(line)?.[1])
-    .filter((title): title is string => Boolean(title))
-    .map((title) => {
-      const text = plainText(title);
-      return { id: headingId(text), title: text };
-    });
+  const lines = body.split("\n");
+  const pick = (pattern: RegExp) =>
+    lines
+      .map((line) => pattern.exec(line)?.[1])
+      .filter((title): title is string => Boolean(title))
+      .map((title) => {
+        const text = plainText(title);
+        return { id: headingId(text), title: text };
+      });
+  const sections = pick(/^#{1,2}\s+(.+)$/);
+  return sections.length >= 3 ? sections : pick(/^###\s+(.+)$/);
 }

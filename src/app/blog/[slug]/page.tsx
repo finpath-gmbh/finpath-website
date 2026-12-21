@@ -69,6 +69,14 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
       </h2>
     );
   };
+  const subheading = (props: { children?: ReactNode; node?: unknown }) => {
+    const { children, ...rest } = withoutNode(props);
+    return (
+      <h3 id={headingId(textOf(children))} className="scroll-mt-28" {...rest}>
+        {children}
+      </h3>
+    );
+  };
 
   return (
     <>
@@ -135,12 +143,19 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             )}
 
             {/* Post bodies may contain their own "#" headings; shift them so the page keeps a single <h1>. */}
-            <div className="prose max-w-none sm:prose-lg prose-headings:font-semibold prose-headings:text-brand-ink prose-h2:mt-12 prose-a:text-brand-purple prose-strong:text-brand-ink prose-table:text-base prose-th:bg-brand-purple-soft prose-th:px-3 prose-th:py-2 prose-td:px-3 prose-td:py-2">
+            <div className="prose max-w-none sm:prose-lg prose-headings:font-semibold prose-headings:text-brand-ink prose-h2:mt-14 prose-h2:mb-4 prose-h3:mt-10 prose-h3:text-brand-purple prose-p:leading-relaxed prose-li:my-1 prose-a:text-brand-purple prose-strong:text-brand-ink prose-table:text-base prose-th:bg-brand-purple-soft prose-th:px-3 prose-th:py-2 prose-td:px-3 prose-td:py-2">
               <Markdown
                 remarkPlugins={[remarkGfm]}
                 components={{
                   h1: heading,
                   h2: heading,
+                  h3: subheading,
+                  blockquote: (props) => (
+                    <blockquote
+                      className="not-prose my-8 rounded-2xl border-l-4 border-brand-purple bg-brand-purple-soft/70 px-6 py-5 text-base leading-relaxed text-brand-ink/80 [&_p+p]:mt-2 [&_strong]:text-brand-purple"
+                      {...withoutNode(props)}
+                    />
+                  ),
                   table: (props) => (
                     <div className="not-prose overflow-x-auto rounded-2xl border border-brand-purple/10">
                       <table className="w-full text-left text-sm [&_td]:border-t [&_td]:border-brand-purple/10 [&_td]:px-4 [&_td]:py-3 [&_th]:bg-brand-purple-soft [&_th]:px-4 [&_th]:py-3 [&_th]:font-semibold" {...withoutNode(props)} />

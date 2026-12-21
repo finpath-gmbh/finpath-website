@@ -33,7 +33,7 @@ Für den Steuerabzug 2026 zählt, dass deine Einzahlung im Jahr 2026 bei deiner 
 
 Die Anbieter setzen deshalb eigene Fristen. Bei PostFinance zum Beispiel gelten für 2026: elektronische Aufträge bis 30. Dezember, 23.59 Uhr, schriftliche Aufträge bis 29. Dezember, Aufträge für Vorsorgefonds bis 30. Dezember, 10.00 Uhr. Andere Anbieter haben andere Fristen, prüfe sie in deinem E-Banking oder in der App.
 
-**Unser Tipp aus der Praxis:** Zahl spätestens zwischen den Feiertagen ein und kontrolliere danach im E-Banking, ob die Belastung ausgeführt wurde. Ein Auftrag, der wegen fehlender Deckung liegen bleibt, fällt oft erst im Januar auf.
+> **Unser Tipp aus der Praxis:** Zahl spätestens zwischen den Feiertagen ein und kontrolliere danach im E-Banking, ob die Belastung ausgeführt wurde. Ein Auftrag, der wegen fehlender Deckung liegen bleibt, fällt oft erst im Januar auf.
 
 ## Wie viel darfst du 2026 einzahlen?
 
@@ -53,7 +53,7 @@ Wichtig dabei:
 
 Den einbezahlten Betrag ziehst du vollständig vom steuerbaren Einkommen ab. Wie viel Steuern du dadurch sparst, hängt von deinem Grenzsteuersatz ab, also davon, wie stark dein letzter verdienter Franken besteuert wird. Er hängt von Einkommen, Wohnort, Zivilstand und Konfession ab.
 
-**Rechenbeispiel (Annahme):** Bei einem Grenzsteuersatz von 25 % spart eine Einzahlung von 7'258 Franken rund 1'815 Franken Steuern (7'258 × 0,25). Bei einem tieferen Einkommen ist die Ersparnis kleiner, bei einem höheren grösser. Deinen eigenen Grenzsteuersatz rechnen wir dir im Erstgespräch aus.
+> **Rechenbeispiel (Annahme):** Bei einem Grenzsteuersatz von 25 % spart eine Einzahlung von 7'258 Franken rund 1'815 Franken Steuern (7'258 × 0,25). Bei einem tieferen Einkommen ist die Ersparnis kleiner, bei einem höheren grösser. Deinen eigenen Grenzsteuersatz rechnen wir dir im Erstgespräch aus.
 
 ## Lücke aus 2025? So funktioniert der 3a-Einkauf
 
@@ -69,7 +69,7 @@ Die Regeln laut Bundesamt für Sozialversicherungen:
 
 Für den Einkauf verlangen die Anbieter in der Regel ein eigenes Formular. Frag früh nach, denn dafür gelten oft frühere Fristen als für normale Einzahlungen.
 
-**Aus unseren Beratungen:** Eine Lücke entsteht oft unbemerkt, etwa bei einem Stellenwechsel, einer Babypause mit kleinem Pensum oder wenn der Dauerauftrag nach einer Lohnerhöhung nie angepasst wurde. Ein Blick auf die Steuerbescheinigung 2025 deines 3a-Kontos zeigt dir sofort, ob du den Höchstbetrag erreicht hast.
+> **Aus unseren Beratungen:** Eine Lücke entsteht oft unbemerkt, etwa bei einem Stellenwechsel, einer Babypause mit kleinem Pensum oder wenn der Dauerauftrag nach einer Lohnerhöhung nie angepasst wurde. Ein Blick auf die Steuerbescheinigung 2025 deines 3a-Kontos zeigt dir sofort, ob du den Höchstbetrag erreicht hast.
 
 ## Fünf Punkte, die du jetzt erledigen kannst
 
