@@ -28,17 +28,21 @@ export interface PfaediProps {
   bob?: boolean;
   /** Scout scarf in purple or gold. */
   scarf?: "purple" | "gold";
+  /** Personal touch such as hair or a beard, e.g. "ponytail" or "beard" (see images.ts, keys after "--"). */
+  trait?: string;
 }
 
 const KEYS = Object.keys(PFAEDI_IMAGES);
 
 /** Exact image for the combination, or the closest one (pose counts most, then prop, hat, mood, scarf). */
-function pickImage(pose: Pose, mood: Mood, hat: Hat, prop: Prop, scarf: string): string {
+function pickImage(pose: Pose, mood: Mood, hat: Hat, prop: Prop, scarf: string, trait?: string): string {
   const exact = `${pose}-${mood}-${hat}-${prop}-${scarf}`;
+  if (trait && `${exact}--${trait}` in PFAEDI_IMAGES) return `${exact}--${trait}`;
   if (exact in PFAEDI_IMAGES) return exact;
   let best = KEYS[0];
   let bestScore = -1;
   for (const key of KEYS) {
+    if (key.includes("--")) continue;
     const [p, m, h, pr, s] = key.split("-");
     const score = (p === pose ? 16 : 0) + (pr === prop ? 8 : 0) + (h === hat ? 4 : 0) + (m === mood ? 2 : 0) + (s === scarf ? 1 : 0);
     if (score > bestScore) {
@@ -62,10 +66,11 @@ export function Pfaedi({
   flip = false,
   bob = true,
   scarf,
+  trait,
   className = "",
   title,
 }: PfaediProps & { className?: string; title?: string }) {
-  const key = pickImage(pose, mood, hat, prop, scarf ?? "noscarf");
+  const key = pickImage(pose, mood, hat, prop, scarf ?? "noscarf", trait);
   const [width, height] = PFAEDI_IMAGES[key];
   const seed = seedOf(key + (flip ? "f" : ""));
   const style = {
