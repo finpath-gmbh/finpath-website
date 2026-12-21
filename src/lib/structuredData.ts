@@ -123,7 +123,9 @@ export function blogPostGraph(post: BlogPost) {
         description: post.excerpt,
         image: [absolute(post.image.src)],
         datePublished: post.date,
-        dateModified: post.date,
+        dateModified: post.updated ?? post.date,
+        ...(post.keyPoints?.length ? { abstract: post.keyPoints.join(" ") } : {}),
+        ...(post.sources?.length ? { citation: post.sources.map((source) => source.href) } : {}),
         articleSection: post.category,
         inLanguage: "de-CH",
         url: absolute(path),
@@ -137,6 +139,20 @@ export function blogPostGraph(post: BlogPost) {
         { name: "Blog", path: "/blog" },
         { name: post.title, path },
       ]),
+      ...(post.faq?.length
+        ? [
+            {
+              "@type": "FAQPage",
+              "@id": `${absolute(path)}#faq`,
+              inLanguage: "de-CH",
+              mainEntity: post.faq.map((item) => ({
+                "@type": "Question",
+                name: item.question,
+                acceptedAnswer: { "@type": "Answer", text: item.answer },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 }
