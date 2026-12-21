@@ -41,6 +41,7 @@ export const charts = {
 
 /** Blog header pictures: Pfädi scenes rendered with Higgsfield (gpt_image_2_6), 1344 × 752. */
 export const blogImages = {
+  pensionskasseEinkauf: img("/images/blog/pensionskasse-einkauf.webp", 1344, 752),
   saeule3aJahresende: img("/images/blog/saeule-3a-jahresende.webp", 1344, 752),
   krankenkasse: img("/images/blog/krankenkasse.webp", 1344, 752),
   freizuegigkeit: img("/images/blog/freizuegigkeit.webp", 1344, 752),
