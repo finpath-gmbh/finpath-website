@@ -81,7 +81,7 @@ export const promiseVideoTitle = "Finpath in 80 Sekunden";
 export const promisePoints: Feature[] = [
   { icon: "Handshake", title: "Unabhängiger Vermittler", text: "Finpath bleibt zu 100 % unabhängig und vergleicht über 20 Partner." },
   { icon: "Search", title: "Laufende Prüfung", text: "Ein durchgängiges System prüft deine Finanzen laufend. Dein Berater bleibt dein persönlicher Ansprechpartner." },
-  { icon: "BadgePercent", title: "Digitalisierung für dich", text: "Kein Datenverkauf, kein Tracking gegen dich – wir nutzen Technologie, damit du profitierst." },
+  { icon: "BadgePercent", title: "Digitalisierung für dich", text: "Kein Datenverkauf, Werbe-Messung nur mit deiner Zustimmung – wir nutzen Technologie, damit du profitierst." },
 ];
 
 export const promiseCta: CtaBannerContent = {
