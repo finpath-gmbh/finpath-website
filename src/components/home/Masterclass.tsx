@@ -64,7 +64,7 @@ export function Masterclass({ heading, steps, cta }: { heading: ReactNode; steps
         <div className="lg:sticky lg:top-28">
           {heading}
           <Reveal>
-            <div className="fp-frame relative -mt-2 overflow-hidden rounded-[2.5rem] bg-linear-to-br from-brand-purple-soft via-white to-brand-gold-soft p-6 sm:p-8">
+            <div className="relative -mt-2 overflow-hidden rounded-[2.5rem] bg-linear-to-br from-brand-purple-soft via-white to-brand-gold-soft p-6 sm:p-8">
               <div className="relative flex h-[17rem] items-center justify-center sm:h-[21rem]">
                 <AnimatePresence mode="wait">
                   <motion.div

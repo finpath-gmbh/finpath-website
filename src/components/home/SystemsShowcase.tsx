@@ -50,7 +50,7 @@ export function SystemsShowcase({ systems }: { systems: System[] }) {
             transition={{ duration: 0.3 }}
             className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr]"
           >
-            <div className="fp-frame flex min-h-[18rem] items-center justify-center rounded-[2.5rem] bg-linear-to-br from-white to-brand-purple-soft p-6 sm:min-h-[22rem] sm:p-10">
+            <div className="flex min-h-[18rem] items-center justify-center rounded-[2.5rem] bg-linear-to-br from-white to-brand-purple-soft p-6 sm:min-h-[22rem] sm:p-10">
               <Image
                 {...systemImages[system.key]}
                 alt={`${system.name} – ${system.tagline}`}
