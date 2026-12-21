@@ -11,6 +11,144 @@ import type { BlogPost } from "./blog";
 
 export const newPosts: BlogPost[] = [
   {
+    slug: "pensionskasse-einkauf-vor-jahresende",
+    title: "Pensionskasse einkaufen: Lohnt sich der Einkauf vor Jahresende – und worauf musst du achten?",
+    excerpt:
+      "Wie du dein Einkaufspotenzial findest, bis wann das Geld bei der Pensionskasse sein muss, was die 3-Jahres-Sperre bedeutet und wann ein Einkauf eher nicht passt.",
+    category: "Vorsorge",
+    date: "2026-12-21",
+    readingMinutes: 7,
+    image: blogImages.pensionskasseEinkauf,
+    keyPoints: [
+      "Ein freiwilliger Einkauf in die Pensionskasse ist vom steuerbaren Einkommen abziehbar, und zwar im Jahr, in dem das Geld auf dem Konto der Pensionskasse gutgeschrieben wird.",
+      "Wie viel du einkaufen kannst, steht meist auf deinem Vorsorgeausweis. Fehlt die Angabe, gibt dir die Pensionskasse Auskunft.",
+      "Nach einem Einkauf darfst du drei Jahre lang kein Kapital beziehen, auch nicht für Wohneigentum. Sonst fällt der Steuerabzug nachträglich weg.",
+      "Hast du für Wohneigentum Geld aus der Pensionskasse vorbezogen, musst du diesen Vorbezug zuerst zurückzahlen, bevor ein freiwilliger Einkauf möglich ist.",
+    ],
+    body: `Im Dezember fragen uns viele Kundinnen und Kunden: «Soll ich noch etwas in die Pensionskasse einzahlen, um Steuern zu sparen?» Die kurze Antwort: Oft lohnt es sich, aber nicht für alle und nicht zu jedem Zeitpunkt. Hier findest du die Regeln, die du kennen musst, und die Fragen, die du dir vorher stellen solltest.
+
+## Was ist ein Einkauf in die Pensionskasse?
+
+In der Pensionskasse (2. Säule) sparst du mit jedem Lohn automatisch Altersguthaben an. Hast du Beitragsjahre verpasst, zum Beispiel wegen Ausbildung, Auslandaufenthalt, Teilzeit oder einer Lohnerhöhung, entsteht eine Lücke zwischen deinem Guthaben und dem, was dein Reglement maximal vorsieht.
+
+Diese Lücke kannst du mit freiwilligen Einzahlungen schliessen. Das nennt man Einkauf. Er erhöht deine späteren Leistungen und senkt im Jahr der Einzahlung deine Steuern.
+
+Ein Einkauf ist nur möglich, solange du bei einer Pensionskasse versichert bist und dein Reglement es erlaubt.
+
+## Wie viel kannst du einkaufen?
+
+Den Betrag findest du in der Regel auf deinem jährlichen Vorsorgeausweis, meist als «maximal möglicher Einkauf» oder «Einkaufspotenzial». Steht dort nichts, frag direkt bei deiner Pensionskasse nach.
+
+Der Betrag auf dem Ausweis ist nicht immer das letzte Wort. Er kann sich reduzieren, zum Beispiel durch:
+
+- Freizügigkeitsguthaben, die du noch nicht in die Pensionskasse eingebracht hast,
+- ein grosses Guthaben in der Säule 3a,
+- einen Vorbezug für Wohneigentum, der noch nicht zurückbezahlt ist,
+- Vorsorgeleistungen, die du bereits bezogen hast.
+
+> **Unser Tipp aus der Praxis:** Lass dir vor einem grösseren Einkauf den aktuellen Einkaufsbetrag schriftlich von der Pensionskasse bestätigen. Der Ausweis zeigt den Stand vom Jahresanfang, dein Spielraum kann sich seither verändert haben.
+
+## Bis wann muss das Geld bei der Pensionskasse sein?
+
+Für den Steuerabzug 2026 zählt das Datum, an dem dein Geld auf dem Konto der Pensionskasse gutgeschrieben wird, nicht das Datum deines Zahlungsauftrags. So hält es zum Beispiel die Steuerverwaltung Basel-Landschaft fest. Wegen der Feiertage empfiehlt sie, Anfang Dezember einzuzahlen.
+
+Viele Pensionskassen verlangen zudem ein Einkaufsformular, bevor sie Geld annehmen. Wenn du jetzt noch für 2026 einkaufen willst:
+
+1. Ruf deine Pensionskasse an und frag, bis wann sie Einkäufe für 2026 noch gutschreibt.
+2. Füll das Einkaufsformular sofort aus.
+3. Zahl mit der Referenz der Pensionskasse ein und kontrolliere die Gutschrift.
+
+Klappt es nicht mehr, ist das kein Drama: Ein Einkauf im Januar 2027 ist im Steuerjahr 2027 abziehbar.
+
+## Was bringt dir ein Einkauf bei den Steuern?
+
+Den Einkauf ziehst du vollständig vom steuerbaren Einkommen ab, bei der direkten Bundessteuer und bei den Kantons- und Gemeindesteuern. Wie viel du sparst, hängt von deinem Grenzsteuersatz ab, also davon, wie stark dein letzter verdienter Franken besteuert wird.
+
+> **Rechenbeispiel (Annahme):** Bei einem Grenzsteuersatz von 30 % spart ein Einkauf von 10'000 Franken rund 3'000 Franken Steuern (10'000 × 0,30). Bei tieferem Einkommen ist die Ersparnis kleiner. Deinen eigenen Grenzsteuersatz rechnen wir dir im Erstgespräch aus.
+
+Bei einem grossen Einkaufspotenzial lohnt es sich oft, die Einzahlungen auf mehrere Jahre zu verteilen. Wegen der Progression sparst du mit mehreren kleineren Einkäufen meist mehr als mit einem grossen. Später, beim Bezug als Kapital, wird das Geld separat zu einem reduzierten Satz besteuert.
+
+## Welche Regeln musst du unbedingt kennen?
+
+### Die 3-Jahres-Sperre
+
+Nach einem Einkauf darfst du drei Jahre lang kein Kapital aus der Pensionskasse beziehen. Das gilt unabhängig vom Grund, also auch für einen Vorbezug für Wohneigentum, eine Pensionierung mit Kapitalbezug oder den Wegzug ins Ausland. Die Frist läuft ab dem Tag des Einkaufs.
+
+Beziehst du trotzdem Kapital, streichen die Steuerbehörden den Abzug für den Einkauf. Ist die Veranlagung schon rechtskräftig, folgt ein Nachsteuerverfahren.
+
+### Erst den Wohneigentums-Vorbezug zurückzahlen
+
+Hast du Geld aus der Pensionskasse für ein Eigenheim vorbezogen, darfst du erst wieder freiwillig einkaufen, wenn dieser Vorbezug vollständig zurückbezahlt ist. Die Rückzahlung selbst ist nicht abziehbar. Du kannst aber die Steuer, die du beim Vorbezug bezahlt hast, zurückfordern.
+
+### Zuzug aus dem Ausland
+
+Bist du aus dem Ausland in die Schweiz gezogen und warst vorher noch nie in einer Schweizer Pensionskasse versichert, ist der Einkauf in den ersten fünf Jahren begrenzt: höchstens 20 % des versicherten Lohnes pro Jahr.
+
+> **Aus unseren Beratungen:** Häufig sehen wir Paare, die 2026 einkaufen und 2027 oder 2028 eine Wohnung kaufen wollen. Genau dort greift die 3-Jahres-Sperre. Ebenso oft liegen alte Freizügigkeitskonten vergessen bei einer Bank und verringern das Einkaufspotenzial, ohne dass es jemand bemerkt. Wer seine Pläne für die nächsten drei Jahre vorher offenlegt, vermeidet teure Überraschungen.
+
+## Für wen lohnt sich ein Einkauf – und für wen eher nicht?
+
+| Eher sinnvoll, wenn … | Eher zurückhaltend, wenn … |
+| --- | --- |
+| du ein hohes Einkommen und damit einen hohen Grenzsteuersatz hast | du in den nächsten drei Jahren Kapital beziehen willst, etwa für Wohneigentum |
+| du noch etwa 5 bis 15 Jahre bis zur Pensionierung hast | du das Geld als Reserve oder für andere Ziele brauchst |
+| deine Pensionskasse finanziell gesund ist (Deckungsgrad von 100 % oder mehr) | deine Pensionskasse in Unterdeckung ist |
+| du Lücken in deiner Altersvorsorge schliessen willst | deine Stelle unsicher ist oder du bald ins Ausland ziehst |
+
+Prüfe ausserdem drei Punkte im Reglement deiner Pensionskasse:
+
+- **Verzinsung:** Wie wird dein Guthaben verzinst? Der BVG-Mindestzins steigt 2027 von 1,25 % auf 2 %. Er gilt aber nur für den obligatorischen Teil. Eingekauftes Geld zählt oft zum überobligatorischen Teil, für den deine Kasse den Zins selbst festlegt.
+- **Umwandlungssatz:** Mit welchem Satz wird dein Kapital bei der Pensionierung in eine Rente umgerechnet?
+- **Todesfall:** Wer bekommt dein Guthaben, wenn du stirbst? Besonders für unverheiratete Paare lohnt sich ein Blick auf die Begünstigung.
+
+## Was gilt für Ehepaare und kurz vor der Pensionierung?
+
+Ehepaare werden gemeinsam besteuert. Plant deshalb Einkäufe und Kapitalbezüge in verschiedenen Jahren, damit nicht alles in dasselbe Steuerjahr fällt. Seid ihr bei verschiedenen Pensionskassen versichert, lohnt sich ein Vergleich, in welche der beiden ein Einkauf mehr bringt.
+
+Kurz vor der Pensionierung ist ein Einkauf steuerlich oft besonders interessant. Er ist aber nur möglich, solange du noch angestellt bist. Willst du dein Altersguthaben ganz oder teilweise als Kapital beziehen, musst du die drei Jahre Sperrfrist einplanen.
+
+## Fazit
+
+Ein Pensionskasseneinkauf ist eines der wirksamsten Mittel, um Steuern zu sparen und gleichzeitig die Altersvorsorge zu stärken. Er bindet dein Geld aber für lange Zeit. Entscheidend sind das richtige Timing, die 3-Jahres-Sperre und ein Blick ins Reglement deiner Pensionskasse.
+
+Am besten planst du Einkäufe zusammen mit [Säule 3a](/blog/saeule-3a-vor-jahresende-checkliste), [Steuererklärung](/services/steuererklarung) und allfälligen [Eigenheim-Plänen](/services/liegenschaft-finanzieren). In unserer [Beratung zur Altersvorsorge](/services/altersvorsorge) schauen wir mit dir an, ob und wie viel sich für dich lohnt.`,
+    faq: [
+      {
+        question: "Bis wann muss ein Pensionskasseneinkauf erfolgen, damit ich ihn 2026 abziehen kann?",
+        answer:
+          "Massgebend ist das Datum, an dem das Geld auf dem Konto der Pensionskasse gutgeschrieben wird. Es muss im Jahr 2026 sein. Viele Pensionskassen haben eigene Fristen im Dezember, frag deshalb direkt bei deiner Kasse nach.",
+      },
+      {
+        question: "Wo sehe ich, wie viel ich in die Pensionskasse einkaufen kann?",
+        answer:
+          "Auf deinem Vorsorgeausweis, meist unter «maximal möglicher Einkauf». Fehlt die Angabe, gibt dir die Pensionskasse Auskunft. Nicht eingebrachte Freizügigkeitsguthaben oder ein offener Wohneigentums-Vorbezug können den Betrag verringern.",
+      },
+      {
+        question: "Kann ich nach einem Einkauf Geld für ein Eigenheim beziehen?",
+        answer:
+          "Nicht innerhalb von drei Jahren nach dem Einkauf. Beziehst du in dieser Zeit Kapital, auch für Wohneigentum, streichen die Steuerbehörden den Abzug für den Einkauf nachträglich.",
+      },
+      {
+        question: "Was ist besser: Säule 3a oder Pensionskasseneinkauf?",
+        answer:
+          "Meist zuerst die Säule 3a, weil sie flexibler ist und jedes Jahr einen festen Höchstbetrag hat. Bleibt danach Geld übrig, das du langfristig nicht brauchst, kann ein Einkauf in die Pensionskasse zusätzlich sinnvoll sein.",
+      },
+      {
+        question: "Ist der Einkauf in die Pensionskasse vollständig abziehbar?",
+        answer:
+          "Ja, sofern eine echte Lücke besteht, das Reglement den Einkauf erlaubt und du in den drei Jahren danach kein Kapital beziehst. Der Abzug gilt bei der direkten Bundessteuer und bei den Kantons- und Gemeindesteuern.",
+      },
+    ],
+    sources: [
+      { label: "Steuerverwaltung Basel-Landschaft: FAQ Einkäufe Pensionskasse und Säule 3a (Gutschriftsdatum, Vorbezug)", href: "https://www.baselland.ch/politik-und-behorden/direktionen/finanz-und-kirchendirektion/steuerverwaltung/faq/einkaeufe-pensionskasse-saeule-3a" },
+      { label: "Kanton Thurgau, Steuerpraxis (Stand 2026): Einkauf von Beitragsjahren und Kapitalbezug (3-Jahres-Sperre)", href: "https://steuerpraxis.tg.ch/steuerpraxis/2026-09/stp-34-nr-14-einkauf-beitragsjahre-in-die-berufliche-vorsorge-und-kapitalbezug" },
+      { label: "Bundesamt für Sozialversicherungen: BVG-Mindestzinssatz 2027 (Medienmitteilung vom 4. November 2026)", href: "https://www.bsv.admin.ch/de/newnsb/8DF8zxcfvu7l" },
+      { label: "Raiffeisen: Merkblatt Einkauf in die Pensionskasse (Einkaufspotenzial, Ehepaare)", href: "https://www.raiffeisen.ch/content/dam/www/rch/pdf/privatkunden/vorsorgen-und-absichern/merkblaetter/merkblatt-einkauf-in-pensionskasse-de.pdf" },
+      { label: "Thurgauer Kantonalbank: Merkblatt Einkauf in die Pensionskasse (Zuzug aus dem Ausland)", href: "https://tkb.ch/.dam/a8ecf36c-0d8e-43dd-8eb7-2a8b86c92c01/Merkblatt-Einkauf-in-die-Pensionskasse.pdf" },
+      { label: "UBS: Lücken in der Pensionskasse schliessen", href: "https://www.ubs.com/ch/de/services/guide/pension/articles/pension-fund-gaps.html" },
+    ],
+  },
+  {
     slug: "saeule-3a-vor-jahresende-checkliste",
     title: "Säule 3a vor dem 31. Dezember: Checkliste für die letzten Tage – und was 2027 neu gilt",
     excerpt:
