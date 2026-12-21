@@ -22,4 +22,9 @@ export const redirects: Redirect[] = [
   { source: "/kontakt", destination: "/contact", permanent: true },
   { source: "/schaden-melden", destination: "/report-damage", permanent: true },
   { source: "/berater/stellen", destination: "/career", permanent: true },
+
+  // Blog posts of the relaunch that were removed on 21.12.2026 (AI drafts with made-up dates). Each goes to the closest real post.
+  { source: "/blog/saeule-3a-richtig-nutzen", destination: "/blog/saeule-3a-vor-jahresende-checkliste", permanent: true },
+  { source: "/blog/steuererklaerung-ohne-stress", destination: "/blog/tipps-und-tricks-fur-tiefere-steuern-4", permanent: true },
+  { source: "/blog/vergessene-freizuegigkeitsgelder", destination: "/blog/freizugigkeitskonto-fluch-oder-segen-je-nach-planung.-6", permanent: true },
 ];

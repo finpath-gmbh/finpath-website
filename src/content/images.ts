@@ -39,10 +39,14 @@ export const charts = {
   vermoegen: img("/images/charts/vermoegen.jpg", 900, 600),
 };
 
+/** Blog header pictures: Pfädi scenes rendered with Higgsfield (gpt_image_2_6), 1344 × 752. */
 export const blogImages = {
-  saeule3a: img("/images/blog/saeule-3a.jpg", 900, 305),
-  steuern: img("/images/blog/steuern.jpg", 534, 560),
-  freizuegigkeit: img("/images/blog/freizuegigkeit.jpg", 900, 704),
+  saeule3aJahresende: img("/images/blog/saeule-3a-jahresende.webp", 1344, 752),
+  krankenkasse: img("/images/blog/krankenkasse.webp", 1344, 752),
+  freizuegigkeit: img("/images/blog/freizuegigkeit.webp", 1344, 752),
+  eigenheim: img("/images/blog/eigenheim.webp", 1344, 752),
+  steuern: img("/images/blog/steuern.webp", 1344, 752),
+  finanzberatung: img("/images/blog/finanzberatung.webp", 1344, 752),
 };
 
 export const serviceImages = {
