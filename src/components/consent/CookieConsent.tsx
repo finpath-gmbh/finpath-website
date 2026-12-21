@@ -4,13 +4,15 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { links } from "@/content/company";
-import { consentBanner } from "@/content/tracking";
+import { consentBanner, tracking } from "@/content/tracking";
 import {
   clearTrackerCookies,
   loadTrackers,
+  noticePreviewHere,
   readConsent,
   saveConsent,
   trackersLoaded,
+  trackingActiveHere,
   trackLead,
   trackPageView,
   type ConsentChoice,
@@ -20,9 +22,19 @@ import {
 /** Fired by the "Cookie-Einstellungen" button in the footer. */
 export const openCookieSettingsEvent = "fp:cookie-settings";
 
+function safeDecode(value: string) {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return value;
+  }
+}
+
 function leadKind(href: string): LeadKind | null {
+  const path = window.location.pathname;
+  if (tracking.noLeadPaths.some((prefix) => path === prefix || path.startsWith(`${prefix}/`))) return null;
   if (href.startsWith("tel:")) return "phone";
-  if (href.startsWith("mailto:")) return /bewerbung/i.test(decodeURIComponent(href)) ? null : "email";
+  if (href.startsWith("mailto:")) return /bewerbung/i.test(safeDecode(href)) ? null : "email";
   if (/wa\.me\/|whatsapp\.com\//.test(href)) return "whatsapp";
   if (href === links.booking || href.includes("outlook.office.com/book/") || href.includes("calendar.google.com/calendar/")) {
     return "booking";
@@ -31,23 +43,33 @@ function leadKind(href: string): LeadKind | null {
 }
 
 /**
- * Cookie notice: Meta Pixel and Google tag load only after "Akzeptieren".
+ * Cookie notice: Meta Pixel and Google tag load only after "Akzeptieren", and only on the live site
+ * with at least one ID (see src/content/tracking.ts). On previews, "?cookie-vorschau" shows it for review.
  * Also reports clicks on booking, phone, e-mail and WhatsApp links as leads (only with consent).
  */
 export function CookieConsent() {
   const [open, setOpen] = useState(false);
   const [choice, setChoice] = useState<ConsentChoice | null>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
+  /** The footer button that opened the notice; focus goes back there on close. */
+  const openerRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
-    const saved = readConsent();
-    // Reading localStorage is only possible after mount, so the banner opens here.
+    const active = trackingActiveHere();
+    const preview = noticePreviewHere();
+    if (!active && !preview) return;
+
+    const saved = preview ? null : readConsent();
+    // Reading localStorage and the host is only possible after mount, so the notice opens here.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setChoice(saved);
     if (saved === "granted") loadTrackers();
     else if (saved === null) setOpen(true);
 
-    const reopen = () => setOpen(true);
+    const reopen = (event: Event) => {
+      openerRef.current = (event as CustomEvent<HTMLElement | null>).detail ?? null;
+      setOpen(true);
+    };
     window.addEventListener(openCookieSettingsEvent, reopen);
 
     const onClick = (event: MouseEvent) => {
@@ -65,13 +87,20 @@ export function CookieConsent() {
   }, []);
 
   useEffect(() => {
-    if (open) dialogRef.current?.focus();
+    // Take focus only when the visitor opened the notice on purpose, not on first load.
+    if (open && openerRef.current) dialogRef.current?.focus();
   }, [open]);
 
   const decide = (next: ConsentChoice) => {
+    if (noticePreviewHere()) {
+      setOpen(false);
+      return;
+    }
     saveConsent(next);
     setChoice(next);
     setOpen(false);
+    openerRef.current?.focus();
+    openerRef.current = null;
     if (next === "granted") {
       loadTrackers();
     } else if (trackersLoaded()) {
@@ -117,7 +146,7 @@ export function CookieConsent() {
         </p>
       )}
       <div className="mt-3 grid grid-cols-2 gap-3 sm:mt-4">
-        <button type="button" onClick={() => decide("denied")} className="btn-secondary w-full px-4 py-2.5 sm:py-3">
+        <button type="button" onClick={() => decide("denied")} className="btn-primary w-full px-4 py-2.5 sm:py-3">
           {consentBanner.reject}
         </button>
         <button type="button" onClick={() => decide("granted")} className="btn-primary w-full px-4 py-2.5 sm:py-3">
@@ -142,10 +171,21 @@ export function TrackPageViews() {
   return null;
 }
 
-/** Footer button that reopens the cookie notice. */
+/** Footer button that reopens the cookie notice. Shown only where the notice can appear. */
 export function CookieSettingsButton({ className }: { className?: string }) {
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    // The host is only known in the browser.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setVisible(trackingActiveHere() || noticePreviewHere());
+  }, []);
+  if (!visible) return null;
   return (
-    <button type="button" className={className} onClick={() => window.dispatchEvent(new Event(openCookieSettingsEvent))}>
+    <button
+      type="button"
+      className={className}
+      onClick={(event) => window.dispatchEvent(new CustomEvent(openCookieSettingsEvent, { detail: event.currentTarget }))}
+    >
       {consentBanner.settingsLabel}
     </button>
   );

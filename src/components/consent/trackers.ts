@@ -1,4 +1,4 @@
-import { consentMaxAgeDays, consentStorageKey, tracking } from "@/content/tracking";
+import { consentMaxAgeDays, consentStorageKey, tracking, trackingConfigured } from "@/content/tracking";
 
 /** Browser-only helpers for the cookie notice and the ad tags. Import them from client components. */
 
@@ -46,12 +46,23 @@ function addScript(src: string) {
 
 let loaded = false;
 
+/** The live site with at least one ID: only then may the notice and the tags run. */
+export function trackingActiveHere() {
+  return trackingConfigured && (tracking.productionHosts as readonly string[]).includes(window.location.hostname);
+}
+
+/** Review mode on previews: shows the notice, never loads tags. */
+export function noticePreviewHere() {
+  return !trackingActiveHere() && new URLSearchParams(window.location.search).has(tracking.previewParam);
+}
+
 /** Loads the Google tag (Consent Mode v2, granted) and the Meta Pixel. Call only after consent. */
 export function loadTrackers() {
-  if (loaded) return;
+  if (loaded || !trackingActiveHere()) return;
   loaded = true;
 
-  if (tracking.googleTagId) {
+  const googleIds = [tracking.googleTagId, tracking.googleAdsId].filter(Boolean);
+  if (googleIds.length > 0) {
     window.dataLayer = window.dataLayer || [];
     // gtag must push the arguments object itself, not an array.
     window.gtag = function gtag() {
@@ -71,8 +82,8 @@ export function loadTrackers() {
       analytics_storage: "granted",
     });
     window.gtag("js", new Date());
-    window.gtag("config", tracking.googleTagId);
-    addScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(tracking.googleTagId)}`);
+    for (const id of googleIds) window.gtag("config", id);
+    addScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(googleIds[0])}`);
   }
 
   if (tracking.metaPixelId && !window.fbq) {
@@ -109,7 +120,9 @@ export function trackLead(kind: LeadKind) {
   if (kind === "booking") {
     window.fbq?.("track", "Lead", { content_name: "Erstgespräch buchen" });
     window.gtag?.("event", "generate_lead", { method: "booking" });
-    if (tracking.googleAdsLeadSendTo) window.gtag?.("event", "conversion", { send_to: tracking.googleAdsLeadSendTo });
+    if (tracking.googleAdsId && tracking.googleAdsLeadLabel) {
+      window.gtag?.("event", "conversion", { send_to: `${tracking.googleAdsId}/${tracking.googleAdsLeadLabel}` });
+    }
   } else {
     window.fbq?.("track", "Contact", { content_name: kind });
     window.gtag?.("event", "contact", { method: kind });
