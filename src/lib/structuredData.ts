@@ -49,7 +49,7 @@ export function organization() {
       { "@type": "PropertyValue", name: "UID", value: company.uid },
       { "@type": "PropertyValue", name: "FINMA-Registernummer", value: company.finma },
     ],
-    sameAs: [company.linkedin],
+    sameAs: [company.linkedin, company.instagram],
   };
 }
 

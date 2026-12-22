@@ -214,12 +214,24 @@ body {
   animation: fp-shadow 3.2s ease-in-out infinite;
   animation-delay: var(--pf-delay, 0s);
 }
-.pfaedi-wave {
-  animation: fp-wave 1.4s ease-in-out infinite;
+/* Peeking over an edge: the body grows a little, but its lower edge stays on the line */
+.pfaedi-breathe {
+  transform-origin: 50% 98%;
+  animation: fp-breathe 3.2s ease-in-out infinite;
+  animation-delay: var(--pf-delay, 0s);
+}
+/* Parts of the figure (see src/components/pfaedi/rig.ts) */
+.pfaedi-arm {
+  animation: fp-wave 5.6s ease-in-out infinite;
+  animation-delay: var(--pf-delay-face, 0s);
 }
 .pfaedi-blink {
-  animation: fp-blink 5.3s linear infinite;
-  animation-delay: var(--pf-blink, 0s);
+  animation: fp-blink 4.7s linear infinite;
+  animation-delay: var(--pf-delay-face, 0s);
+}
+.pfaedi-look {
+  animation: fp-look 8.9s ease-in-out infinite;
+  animation-delay: var(--pf-delay-face, 0s);
 }
 /* Little hop when the Pfädi or its card is hovered */
 .pfaedi-hop {
@@ -254,13 +266,24 @@ body {
   0%, 100% { transform: scaleX(1); }
   50% { transform: scaleX(0.86); }
 }
-@keyframes fp-blink {
-  0%, 95%, 100% { transform: scaleY(1); }
-  97% { transform: scaleY(0.1); }
+@keyframes fp-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(0.99, 1.04); }
 }
+@keyframes fp-blink {
+  0%, 46%, 50%, 93%, 97%, 100% { transform: scaleY(1); }
+  48%, 95% { transform: scaleY(0.06); }
+}
+@keyframes fp-look {
+  0%, 30%, 82%, 100% { transform: translate(0, 0); }
+  34%, 52% { transform: translate(calc(var(--pf-look) * -1), 0); }
+  57%, 78% { transform: translate(calc(var(--pf-look) * -0.4), calc(var(--pf-look) * -0.35)); }
+}
+/* Three waves, then a rest */
 @keyframes fp-wave {
-  0%, 100% { transform: rotate(0deg); }
-  50% { transform: rotate(-14deg); }
+  0%, 48%, 100% { transform: rotate(0deg); }
+  54%, 66%, 78% { transform: rotate(var(--pf-swing, 8deg)); }
+  60%, 72%, 84% { transform: rotate(calc(var(--pf-swing, 8deg) * -0.5)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -272,7 +295,9 @@ body {
   .fp-marquee,
   .fp-float,
   .pfaedi-bob,
-  .pfaedi-wave,
+  .pfaedi-breathe,
+  .pfaedi-arm,
+  .pfaedi-look,
   .pfaedi-shadow,
   .pfaedi-blink {
     animation: none !important;

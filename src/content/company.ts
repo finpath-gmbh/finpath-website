@@ -13,6 +13,7 @@ export const company = {
   uid: "CHE-355.569.162",
   finma: "F01533256",
   linkedin: "https://www.linkedin.com/company/finpath-gmbh/",
+  instagram: "https://www.instagram.com/finpath.ch/",
 };
 
 export const links = {
