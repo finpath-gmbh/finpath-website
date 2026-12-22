@@ -18,7 +18,7 @@ async function CurrentYear() {
 export function SiteFooter() {
   return (
     <footer className="fp-lines fp-lines-dark relative bg-brand-ink pt-16 text-white">
-      <Pfaedi pose="peek" mood="happy" look="up" className="pointer-events-none absolute -top-[4.6rem] right-6 h-28 w-auto sm:right-16" />
+      <Pfaedi pose="peek" mood="happy" look="up" className="pointer-events-none absolute bottom-full right-5 h-20 w-auto translate-y-[8%] sm:right-16 sm:h-24" />
       <div className="container-fp grid gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <Image {...brand.logoWhite} alt="Finpath" className="h-9 w-auto" />
