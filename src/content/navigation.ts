@@ -69,6 +69,7 @@ export const footer = {
         { label: company.phone, href: company.phoneHref },
         { label: `${company.street}, ${company.city}`, href: "/contact" },
         { label: "LinkedIn", href: company.linkedin },
+        { label: "Instagram", href: company.instagram },
       ],
     },
   ] satisfies { title: string; links: NavLink[] }[],
