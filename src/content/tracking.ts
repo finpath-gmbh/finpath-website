@@ -8,8 +8,8 @@
 export const tracking = {
   /** Meta Events Manager → Datenquellen → Pixel-ID (only digits). TODO: ID von Fynn/Valim eintragen. */
   metaPixelId: "",
-  /** Google Analytics 4 measurement ID, "G-XXXXXXX". Empty = no Analytics. TODO: ID eintragen. */
-  googleTagId: "",
+  /** Google Analytics 4 measurement ID, "G-XXXXXXX". Empty = no Analytics. Property «Finpath», stream finpath.ch. */
+  googleTagId: "G-57KC6G8SC3",
   /** Google Ads account ID, "AW-XXXXXXXXX". Empty = no Google Ads. TODO: ID eintragen. */
   googleAdsId: "",
   /** Label of the Google Ads conversion for booking clicks (the part after "AW-…/"). Empty = none. */
