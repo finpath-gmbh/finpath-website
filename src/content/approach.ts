@@ -98,11 +98,16 @@ const partnerLogo = (name: string, file: string, width: number, height: number, 
  * only trimmed to their edges; the grey look is pure CSS. No logo for Baloise: the brand became Helvetia in 2026.
  */
 export const partnerLogos: PartnerLogo[] = [
+  partnerLogo("neon", "neon.svg", 44, 42),
+  partnerLogo("Everon", "everon.svg", 145, 17),
+  partnerLogo("Interactive Brokers", "interactive-brokers.svg", 131, 19),
+  partnerLogo("Die Mobiliar", "mobiliar.svg", 127, 20),
   partnerLogo("Allianz", "allianz.svg", 100, 25),
   partnerLogo("AXA", "axa.svg", 42, 42, true),
-  partnerLogo("Die Mobiliar", "mobiliar.svg", 127, 20),
   partnerLogo("Helvetia", "helvetia.svg", 115, 22),
   partnerLogo("Zurich", "zurich.png", 61, 41),
+  partnerLogo("Maklerzentrum", "maklerzentrum.png", 189, 33, true),
+  partnerLogo("Howden", "howden.svg", 109, 23),
   partnerLogo("Generali", "generali.svg", 52, 42),
   partnerLogo("Vaudoise", "vaudoise.svg", 91, 27),
   partnerLogo("PAX", "pax.svg", 89, 28),
@@ -121,7 +126,4 @@ export const partnerLogos: PartnerLogo[] = [
   partnerLogo("Smile", "smile.svg", 75, 33),
   partnerLogo("Dextra", "dextra.svg", 100, 25),
   partnerLogo("Protekta", "protekta.svg", 109, 23),
-  partnerLogo("Everon", "everon.svg", 145, 17),
-  partnerLogo("neon", "neon.svg", 44, 42),
-  partnerLogo("Interactive Brokers", "interactive-brokers.svg", 131, 19),
 ];
