@@ -15,6 +15,9 @@ function LogoRow({ hidden = false }: { hidden?: boolean }) {
             width={width}
             height={height}
             unoptimized
+            // Lazy loading would let logos pop in while the band moves.
+            loading="eager"
+            fetchPriority="low"
             className={cn("max-w-none", keepContrast ? "opacity-55 grayscale" : "opacity-45 brightness-0")}
             style={{ width, height }}
           />
