@@ -75,6 +75,55 @@ export const digitalSection = {
 
 export const partners = [
   "Allianz", "AXA", "Baloise", "Die Mobiliar", "Helvetia", "Zurich", "Generali", "Vaudoise", "PAX", "Swiss Life",
-  "Liechtenstein Life", "Elipse Life", "CSS", "Helsana", "SWICA", "Sympany", "Visana", "Concordia", "ÖKK", "Groupe Mutuel",
+  "Liechtenstein Life", "elipsLife", "CSS", "Helsana", "SWICA", "Sympany", "Visana", "Concordia", "ÖKK", "Groupe Mutuel",
   "Emmental", "Smile", "Dextra", "Protekta", "Everon", "neon", "Interactive Brokers",
+];
+
+export interface PartnerLogo extends ImageAsset {
+  name: string;
+  /** The logo only works with its inner contrast (white on a filled shape), so it is not turned into one flat colour. */
+  keepContrast?: boolean;
+}
+
+const partnerLogo = (name: string, file: string, width: number, height: number, keepContrast = false): PartnerLogo => ({
+  name,
+  src: `/images/partners/${file}`,
+  width,
+  height,
+  keepContrast,
+});
+
+/**
+ * Logos for the band on the home page. Taken from the partners' own websites,
+ * only trimmed to their edges; the grey look is pure CSS. No logo for Baloise: the brand became Helvetia in 2026.
+ */
+export const partnerLogos: PartnerLogo[] = [
+  partnerLogo("neon", "neon.svg", 44, 42),
+  partnerLogo("Everon", "everon.svg", 145, 17),
+  partnerLogo("Interactive Brokers", "interactive-brokers.svg", 131, 19),
+  partnerLogo("Die Mobiliar", "mobiliar.svg", 127, 20),
+  partnerLogo("Allianz", "allianz.svg", 100, 25),
+  partnerLogo("AXA", "axa.svg", 42, 42, true),
+  partnerLogo("Helvetia", "helvetia.svg", 115, 22),
+  partnerLogo("Zurich", "zurich.png", 61, 41),
+  partnerLogo("Maklerzentrum", "maklerzentrum.png", 189, 33, true),
+  partnerLogo("Howden", "howden.svg", 109, 23),
+  partnerLogo("Generali", "generali.svg", 52, 42),
+  partnerLogo("Vaudoise", "vaudoise.svg", 91, 27),
+  partnerLogo("PAX", "pax.svg", 89, 28),
+  partnerLogo("Swiss Life", "swiss-life.svg", 100, 25, true),
+  partnerLogo("Liechtenstein Life", "liechtenstein-life.svg", 116, 22),
+  partnerLogo("elipsLife", "elips-life.svg", 92, 27),
+  partnerLogo("CSS", "css.svg", 77, 32),
+  partnerLogo("Helsana", "helsana.svg", 115, 22),
+  partnerLogo("SWICA", "swica.svg", 107, 23),
+  partnerLogo("Sympany", "sympany.svg", 86, 29),
+  partnerLogo("Visana", "visana.svg", 92, 27),
+  partnerLogo("Concordia", "concordia.svg", 104, 24),
+  partnerLogo("ÖKK", "oekk.svg", 84, 30),
+  partnerLogo("Groupe Mutuel", "groupe-mutuel.svg", 128, 20),
+  partnerLogo("Emmental", "emmental.svg", 83, 30),
+  partnerLogo("Smile", "smile.svg", 75, 33),
+  partnerLogo("Dextra", "dextra.svg", 100, 25),
+  partnerLogo("Protekta", "protekta.svg", 109, 23),
 ];

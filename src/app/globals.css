@@ -196,7 +196,7 @@ body {
 
 /* Endless partner logo band */
 .fp-marquee {
-  animation: fp-marquee 40s linear infinite;
+  animation: fp-marquee 60s linear infinite;
 }
 
 /* Floating hashtags */
