@@ -11,6 +11,174 @@ import type { BlogPost } from "./blog";
 
 export const newPosts: BlogPost[] = [
   {
+    slug: "skiunfall-welche-versicherung-zahlt",
+    title: "Skiunfall: Welche Versicherung zahlt Arzt, Rettung und Lohnausfall?",
+    excerpt:
+      "Wer nach einem Skiunfall die Kosten übernimmt, wo bei der Rettung mit dem Helikopter Lücken bleiben, was bei einer Kollision gilt und was du vor den Skiferien prüfen solltest.",
+    category: "Versicherungen",
+    date: "2026-12-24",
+    readingMinutes: 7,
+    image: blogImages.skiunfall,
+    keyPoints: [
+      "Arbeitest du mindestens acht Stunden pro Woche beim gleichen Arbeitgeber, zahlt nach einem Skiunfall die Unfallversicherung deines Arbeitgebers. Sonst ist deine Krankenkasse zuständig.",
+      "Die Krankenkasse übernimmt nur die Hälfte der Rettungskosten, höchstens 5'000 Franken pro Jahr, und das nur für Rettungen in der Schweiz.",
+      "Die Unfallversicherung zahlt ab dem dritten Tag nach dem Unfall 80 % des versicherten Lohns. Die Krankenkasse zahlt keinen Lohnausfall.",
+      "Verletzt du jemanden auf der Piste, haftest du grundsätzlich für den Schaden. Dafür ist die Privathaftpflicht da.",
+      "Vor allem Kinder, Pensionierte, Selbständige und Teilzeitangestellte unter acht Stunden sollten ihre Deckung vor den Skiferien prüfen.",
+    ],
+    body: `Ein Sturz auf der Piste, der Helikopter kommt, das Knie ist verletzt. Wer zahlt jetzt? Die Antwort hängt vor allem davon ab, ob und wie viel du arbeitest. Hier siehst du, welche Versicherung wann zuständig ist, wo Lücken bleiben und was du vor den Skiferien in wenigen Minuten prüfen kannst.
+
+Mit dem Thema bist du nicht allein: Laut Suva passieren in der Schweiz jedes Jahr rund 35'000 Ski- und Snowboardunfälle. Über 90 % der Unfälle auf der Piste sind Selbstunfälle, also ohne Beteiligung anderer.
+
+## Welche Versicherung zahlt nach einem Skiunfall?
+
+Entscheidend ist die Acht-Stunden-Regel. Arbeitest du mindestens acht Stunden pro Woche beim gleichen Arbeitgeber, bist du über ihn auch in der Freizeit gegen Unfall versichert. Das nennt sich Nichtberufsunfallversicherung und ist im Unfallversicherungsgesetz (UVG) geregelt.
+
+In allen anderen Fällen ist deine Krankenkasse zuständig. Dann muss die Unfalldeckung in deiner Grundversicherung eingeschlossen sein.
+
+| Deine Situation | Behandlung zahlt | Lohn gedeckt? |
+| --- | --- | --- |
+| Angestellt ab 8 Stunden pro Woche | Unfallversicherung | Ja, 80 % |
+| Angestellt unter 8 Stunden pro Woche | Krankenkasse | Nein |
+| Ohne Anstellung, z. B. Kinder oder Pensionierte | Krankenkasse | Nein |
+| Selbständig | Krankenkasse oder eigene Police | Nur mit eigener Police |
+
+## Was zahlt die Unfallversicherung und was die Krankenkasse?
+
+Der Unterschied ist grösser, als viele denken.
+
+### Über den Arbeitgeber versichert
+
+Die Unfallversicherung übernimmt die notwendige Behandlung in der allgemeinen Abteilung eines Spitals, ohne Franchise und Selbstbehalt. Medizinisch notwendige Rettungs- und Transportkosten in der Schweiz zahlt sie ohne Höchstbetrag.
+
+Bist du arbeitsunfähig, bekommst du ab dem dritten Tag nach dem Unfall ein Taggeld. Es beträgt 80 % des versicherten Lohns. Versichert ist ein Jahreslohn bis 148'200 Franken. Verdienst du mehr, ist der Teil darüber nur mit einer Zusatzlösung gedeckt.
+
+### Über die Krankenkasse versichert
+
+Hier beteiligst du dich an den Kosten:
+
+- **Franchise:** je nach Wahl 300 bis 2'500 Franken pro Jahr für Erwachsene. Für Kinder gilt keine ordentliche Franchise.
+- **Selbstbehalt:** 10 % der Kosten über der Franchise, höchstens 700 Franken pro Jahr, bei Kindern höchstens 350 Franken.
+- **Spitalbeitrag:** 15 Franken pro Spitaltag für Erwachsene. Kinder und junge Erwachsene bis 25 Jahre in Ausbildung zahlen ihn nicht.
+
+Einen Lohnausfall deckt die Grundversicherung nicht.
+
+## Wer zahlt den Helikopter und die Rettung auf der Piste?
+
+Hier liegt die häufigste Lücke. Laut der Krankenkasse CSS kostet eine Bergung, etwa mit der Luftrettung, durchschnittlich zwischen 4'500 und 10'000 Franken oder mehr.
+
+- **Unfallversicherung:** Sie zahlt medizinisch notwendige Rettungen in der Schweiz vollständig.
+- **Krankenkasse:** Sie zahlt die Hälfte der Rettungskosten, höchstens 5'000 Franken pro Jahr. An medizinisch notwendige Transporte, zum Beispiel mit der Ambulanz, zahlt sie ebenfalls die Hälfte, höchstens 500 Franken pro Jahr.
+
+> **Rechenbeispiel (Annahme):** Die Rettung kostet 6'000 Franken und du bist über die Krankenkasse versichert. Sie rechnet die Hälfte an, also 3'000 Franken. Die anderen 3'000 Franken bleiben bei dir. Dazu kommen Franchise und Selbstbehalt auf dem Anteil der Kasse.
+
+### Reicht eine Rega-Gönnerschaft?
+
+Eine Gönnerschaft ist sinnvoll, aber keine Versicherung. Sie kostet 40 Franken pro Jahr für Erwachsene, für Kinder und Jugendliche ist sie gratis.
+
+Die Rega kann dir Einsatzkosten erlassen, wenn keine Versicherung zahlt. Sie muss es aber nicht. Fliegt eine andere Organisation, kannst du dich nicht auf die Gönnerschaft verlassen. Verlässlicher schliesst du die Lücke mit einer Zusatzversicherung, die Rettung und Transport deckt.
+
+> **Unser Tipp aus der Praxis:** Such in der Police deiner Zusatzversicherung nach «Rettung», «Bergung» und «Transport». Notier dir den Höchstbetrag und ob er auch im Ausland gilt. Viele haben diese Deckung schon und wissen es nicht, andere zahlen sie doppelt, etwa über die Krankenkasse und eine Reiseversicherung.
+
+## Kann die Versicherung Leistungen kürzen?
+
+Ja, aber nicht bei den Behandlungskosten. Arzt, Spital und Rettung zahlt die Unfallversicherung auch dann, wenn du unvorsichtig warst. Kürzen kann sie die Geldleistungen, also Taggeld und Invalidenrente. Die Suva unterscheidet dabei:
+
+- **Absolutes Wagnis:** Das Risiko lässt sich nicht auf ein vernünftiges Mass senken, zum Beispiel bei Ski-Geschwindigkeits-Rekordfahrten oder Speedflying. Die Geldleistungen werden um mindestens 50 % gekürzt.
+- **Relatives Wagnis:** Du fährst abseits der markierten Pisten und missachtest Regeln schwerwiegend, zum Beispiel eine Lawinenwarnung. Möglich ist eine Kürzung bis 50 %.
+- **Besonders schwere Fälle:** Die Geldleistungen können ganz verweigert werden.
+
+Auch grobe Fahrlässigkeit kann zu einer Kürzung führen. Freeriden allein ist noch kein Problem. Entscheidend ist, wie du dich vorbereitest und verhältst.
+
+## Was gilt bei einer Kollision mit anderen?
+
+Wer auf der Piste einen Unfall verursacht, haftet grundsätzlich für den Schaden. Als Massstab dienen die Verhaltensregeln des Internationalen Skiverbands (FIS). Typische Verstösse sind zu hohes Tempo, zu wenig Abstand und das Missachten der Spur der Person vor dir.
+
+Verletzt du jemanden, kommt deine Privathaftpflicht zum Zug. Bei grober Fahrlässigkeit kann sie einen Teil der Kosten von dir zurückfordern. Eine Privathaftpflicht ist in der Schweiz freiwillig, für uns gehört sie aber zum Grundschutz. Mehr dazu unter [Hausrat und Haftpflicht](/services/hausrat-and-haftpflicht).
+
+### Was du nach dem Unfall tun solltest
+
+1. **Unfallstelle sichern und Hilfe holen:** In der Schweiz über 144 oder die Rega unter 1414, in Europa über 112.
+2. **Beweise sammeln:** Fotos der Stelle, Namen und Kontaktdaten der Beteiligten und von Zeugen.
+3. **Polizei beiziehen,** wenn jemand schwer verletzt ist.
+4. **Unfall rasch melden:** Angestellte beim Arbeitgeber, alle anderen bei der Krankenkasse.
+5. **Belege aufbewahren,** bis der Fall abgeschlossen ist.
+
+## Skiferien im Ausland: Was ist anders?
+
+Im Ausland wird die Deckung dünner, vor allem bei Rettung und Rückreise:
+
+- **Mit Unfallversicherung in EU- und EFTA-Ländern:** Behandlung und Rettung laufen über den Sozialtarif des Landes. Privatkliniken können teurer sein als das, was gedeckt ist.
+- **Mit Unfallversicherung in Ländern ohne Abkommen,** etwa USA oder Kanada: Bezahlt wird höchstens das Doppelte der Schweizer Behandlungskosten. Für Rettung, Transport und Rückreise gilt eine Obergrenze von 29'640 Franken.
+- **Mit Krankenkasse:** Der Rettungsbeitrag von bis zu 5'000 Franken gilt nur in der Schweiz. Auch ein Rücktransport in die Schweiz ist nicht gedeckt. Hier brauchst du eine Reise- oder Zusatzversicherung.
+
+**Achtung bei Italien:** Dort ist auf der Piste seit 2022 eine Haftpflichtversicherung Pflicht, seit 2025 auch ein Helm für alle Altersgruppen. Nimm eine Bestätigung deiner Privathaftpflicht mit, am besten auf Italienisch oder Englisch.
+
+## Checkliste: Was du vor den Skiferien prüfen solltest
+
+- **Unfalldeckung:** Ist sie bei der Krankenkasse eingeschlossen, wenn du nicht über einen Arbeitgeber versichert bist? Bei Kindern gehört sie immer dazu.
+- **Stelle gekündigt oder Pensum reduziert?** Nach dem Ende der Lohnzahlung bist du noch 31 Tage versichert. Mit einer Abredeversicherung kannst du die Deckung um bis zu sechs Monate verlängern. Du musst sie aber innerhalb dieser 31 Tage abschliessen und bezahlen.
+- **Rettung und Transport:** Hast du eine Zusatzversicherung und gilt sie auch im Ausland?
+- **Privathaftpflicht:** Besteht eine Police und sind alle im Haushalt mitversichert? Frag auch, ob gemietete Ski gedeckt sind.
+- **Lohnausfall:** Selbständige und Personen mit hohem Lohn sollten ihre [Einkommensabsicherung](/services/einkommensabsicherung) anschauen.
+
+> **Aus unseren Beratungen:** Typisch ist die Familie, in der beide Eltern über den Arbeitgeber gut versichert sind und davon ausgehen, dass das auch für die Kinder gilt. Für die Kinder ist aber die Krankenkasse zuständig, mit halber Deckung bei der Rettung. Ebenso häufig: Jemand hat die Unfalldeckung bei der Krankenkasse ausgeschlossen, hört später auf zu arbeiten und denkt nicht mehr daran, sie wieder einzuschliessen.
+
+## Fazit
+
+Angestellte ab acht Stunden pro Woche sind nach einem Skiunfall in der Schweiz gut geschützt. Lücken gibt es vor allem bei Kindern, Pensionierten, Selbständigen und kleinen Pensen, und zwar bei der Rettung, beim Lohnausfall und im Ausland.
+
+Ein kurzer Blick in deine Policen vor der Abreise genügt oft. Wenn du unsicher bist, schauen wir deine [Krankenkasse](/services/krankenkasse) und deine übrigen Versicherungen gemeinsam an. Mehr zu Franchise und Modellen liest du im Beitrag [Schweizer Krankenkassen](/blog/schweizer-krankenkassen-alles-was-du-wissen-musst.-7).`,
+    faq: [
+      {
+        question: "Zahlt die Krankenkasse bei einem Skiunfall?",
+        answer:
+          "Ja, wenn du nicht über einen Arbeitgeber gegen Freizeitunfälle versichert bist und die Unfalldeckung eingeschlossen ist. Du zahlst Franchise und Selbstbehalt. Arbeitest du mindestens acht Stunden pro Woche beim gleichen Arbeitgeber, zahlt stattdessen dessen Unfallversicherung.",
+      },
+      {
+        question: "Wer zahlt die Rettung mit dem Helikopter nach einem Skiunfall?",
+        answer:
+          "Die Unfallversicherung des Arbeitgebers zahlt medizinisch notwendige Rettungen in der Schweiz vollständig. Die Krankenkasse übernimmt nur die Hälfte, höchstens 5'000 Franken pro Jahr. Den Rest zahlst du selbst oder deine Zusatzversicherung.",
+      },
+      {
+        question: "Ist die Rega-Gönnerschaft eine Versicherung?",
+        answer:
+          "Nein. Die Rega kann Gönnerinnen und Gönnern die Einsatzkosten erlassen, wenn keine Versicherung zahlt, ist dazu aber nicht verpflichtet. Eine Zusatzversicherung mit Rettungsdeckung gibt dir mehr Sicherheit.",
+      },
+      {
+        question: "Bin ich beim Freeriden abseits der Piste versichert?",
+        answer:
+          "Ja, die Behandlungskosten sind gedeckt. Missachtest du aber Regeln schwerwiegend, zum Beispiel eine Lawinenwarnung, kann die Unfallversicherung Taggelder und Renten kürzen, in besonders schweren Fällen sogar ganz verweigern.",
+      },
+      {
+        question: "Wie sind Kinder beim Skifahren versichert?",
+        answer:
+          "Kinder sind über ihre Krankenkasse gegen Unfall versichert, nicht über den Arbeitgeber der Eltern. An Rettungskosten zahlt die Grundversicherung nur die Hälfte, höchstens 5'000 Franken pro Jahr. Eine Zusatzversicherung kann diese Lücke schliessen.",
+      },
+      {
+        question: "Brauche ich für Skiferien in Italien eine Haftpflichtversicherung?",
+        answer:
+          "Ja, auf italienischen Pisten ist sie seit 2022 obligatorisch. Prüfe, ob deine Privathaftpflicht im Ausland gilt, und nimm eine Bestätigung mit. Seit 2025 gilt in Italien zudem eine Helmpflicht für alle.",
+      },
+    ],
+    sources: [
+      { label: "ch.ch: Unfallversicherung (Acht-Stunden-Regel, Taggeld)", href: "https://ch.ch/de/unfallversicherung-uvg" },
+      { label: "Bundesamt für Gesundheit: Leistungen der Unfallversicherung (Behandlung, Rettung, Ausland)", href: "https://www.bag.admin.ch/de/pflegeleistungen-und-kostenverguetungen-der-unfallversicherung" },
+      { label: "Bundesamt für Gesundheit: Transport- und Rettungskosten in der Krankenversicherung", href: "https://www.bag.admin.ch/de/transport-und-rettungskosten" },
+      { label: "Bundesamt für Gesundheit: Kostenbeteiligung (Franchise, Selbstbehalt, Spitalbeitrag)", href: "https://www.bag.admin.ch/de/krankenversicherung-kostenbeteiligung-fuer-in-der-schweiz-wohnhafte-versicherte" },
+      { label: "Bundesamt für Gesundheit: Anfang und Ende der Unfallversicherungsdeckung (31 Tage, Abredeversicherung)", href: "https://www.bag.admin.ch/de/anfang-und-ende-der-unfallversicherungsdeckung" },
+      { label: "Suva: Abredeversicherung (Frist und Dauer)", href: "https://www.suva.ch/de-ch/versicherung/unfallversicherung/abredeversicherung" },
+      { label: "Suva: Gründe für Skiunfälle (Unfallzahlen)", href: "https://www.suva.ch/de-ch/ueber-uns/magazin-und-medien/magazin/gruende-skiunfaelle" },
+      { label: "Suva: Gefährliche Sportarten und Wagnisse (Kürzungen)", href: "https://www.suva.ch/de-ch/praevention/freizeit/gefaehrliche-sportarten-wagnisse-risiken-versicherungsleistungen" },
+      { label: "CSS: Skiunfall (durchschnittliche Bergungskosten)", href: "https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/versicherungstipps/skiunfall.html" },
+      { label: "Comparis: Skiunfall (Rettung und Rückführung im Ausland)", href: "https://www.comparis.ch/krankenkassen/unfallversicherung/skiunfall" },
+      { label: "Rega: Gönnerschaft (Beitrag, keine Versicherung)", href: "https://www.rega.ch/en/rega-patron/become-a-patron" },
+      { label: "Beobachter: Wer haftet bei einem Skiunfall?", href: "https://www.beobachter.ch/geld/versicherungen/wer-haftet-bei-einem-skiunfall-918971" },
+      { label: "AXA: Skiunfall und Haftung (FIS-Regeln, Grobfahrlässigkeit)", href: "https://www.axa.ch/de/privatkunden/blog/zuhause/recht-und-justiz/skiunfall-skipiste-rechtsschutz.html" },
+      { label: "ADAC: Helm- und Versicherungspflicht auf Skipisten in Italien", href: "https://www.adac.de/reise-freizeit/ratgeber/reiserecht/skihelmpflicht/" },
+    ],
+  },
+  {
     slug: "pensionskasse-einkauf-vor-jahresende",
     title: "Pensionskasse einkaufen: Lohnt sich der Einkauf vor Jahresende – und worauf musst du achten?",
     excerpt:
