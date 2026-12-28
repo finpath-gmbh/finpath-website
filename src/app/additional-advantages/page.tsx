@@ -7,7 +7,6 @@ import { Reveal } from "@/components/ui/Reveal";
 import { VideoBlock } from "@/components/ui/VideoBlock";
 import { videos } from "@/content/company";
 import { promiseCta, promiseHero, promiseMeta, promisePoints, promiseVideoTitle } from "@/content/customer-pages";
-import { photos } from "@/content/images";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(promiseMeta, "/additional-advantages");
@@ -18,7 +17,7 @@ export default function PromisePage() {
       <PageHero {...promiseHero} mascot={<Pfaedi pose="hold" prop="shield" mood="grin" hat="purple" className="h-56 w-auto drop-shadow-xl" />} />
       <section className="container-fp grid items-center gap-10 pb-20 lg:grid-cols-2">
         <Reveal>
-          <VideoBlock url={videos.kunden} poster={photos.stage} title={promiseVideoTitle} />
+          <VideoBlock video={videos.kunden} title={promiseVideoTitle} />
         </Reveal>
         <Reveal delay={0.1}>
           <IconPoints items={promisePoints} className="space-y-5" />
