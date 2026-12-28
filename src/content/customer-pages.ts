@@ -76,7 +76,7 @@ export const promiseHero: PageHeroContent = {
   text: "Klassische Finanzberatung setzt auf Verkauf – gewählt wird, was die höchste Provision bringt. Diese Abhängigkeit gibt es bei uns nicht.",
 };
 
-export const promiseVideoTitle = "Finpath in 80 Sekunden";
+export const promiseVideoTitle = "Finpath in 95 Sekunden";
 
 export const promisePoints: Feature[] = [
   { icon: "Handshake", title: "Unabhängiger Vermittler", text: "Finpath bleibt zu 100 % unabhängig und vergleicht über 20 Partner." },

@@ -17,7 +17,7 @@ export const aboutHero: PageHeroContent = {
   text: `Finpath ist ein unabhängiges Schweizer Beratungsunternehmen aus Glattbrugg. Über ${customerCount.value.replace("+", "")} Kundinnen und Kunden vertrauen uns – 95 % davon betreuen wir rein digital, egal wo auf der Welt sie gerade sind.`,
 };
 
-export const aboutVideoTitle = "Finpath in 80 Sekunden";
+export const aboutVideoTitle = "Finpath in 95 Sekunden";
 
 export const mission = {
   title: "Unsere Mission",

@@ -7,6 +7,12 @@ export interface ImageAsset {
   height: number;
 }
 
+/** A video in public/videos with its cover picture. */
+export interface VideoAsset {
+  src: string;
+  poster: string;
+}
+
 /** Page title and description for search engines and link previews. */
 export interface PageMeta {
   title: string;

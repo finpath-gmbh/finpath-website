@@ -11,7 +11,6 @@ import { aboutCta, aboutHero, aboutMeta, aboutPhotos, aboutVideoTitle, mission, 
 import { partners } from "@/content/approach";
 import { videos } from "@/content/company";
 import { PfaediTrio } from "@/components/pfaedi/PfaediTrio";
-import { photos } from "@/content/images";
 import { experts, team } from "@/content/team";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -23,7 +22,7 @@ export default function AboutPage() {
       <PageHero {...aboutHero} mascot={<PfaediTrio className="h-48" />} />
       <section className="container-fp grid items-center gap-10 pb-20 lg:grid-cols-2">
         <Reveal>
-          <VideoBlock url={videos.kunden} poster={photos.stage} title={aboutVideoTitle} />
+          <VideoBlock video={videos.kunden} title={aboutVideoTitle} />
         </Reveal>
         <Reveal delay={0.1}>
           <h2 className="text-2xl font-semibold">{mission.title}</h2>
