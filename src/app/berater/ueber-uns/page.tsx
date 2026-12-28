@@ -8,7 +8,6 @@ import { TeamGrid } from "@/components/ui/TeamGrid";
 import { VideoBlock } from "@/components/ui/VideoBlock";
 import { advisorAboutCta, advisorAboutHero, advisorAboutMeta, advisorBenefits, advisorTeamSection, advisorVideoTitle } from "@/content/advisor";
 import { videos } from "@/content/company";
-import { photos } from "@/content/images";
 import { experts, team } from "@/content/team";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -20,7 +19,7 @@ export default function AdvisorAboutPage() {
       <PageHero {...advisorAboutHero} mascot={<Pfaedi pose="hips" hat="purple" mood="grin" className="h-56 w-auto drop-shadow-xl" />} />
       <section className="container-fp grid items-center gap-10 pb-20 lg:grid-cols-2">
         <Reveal>
-          <VideoBlock url={videos.berater} poster={photos.team} title={advisorVideoTitle} />
+          <VideoBlock video={videos.berater} title={advisorVideoTitle} />
         </Reveal>
         <Reveal delay={0.1}>
           <h2 className="text-2xl font-semibold">{advisorBenefits.title}</h2>
