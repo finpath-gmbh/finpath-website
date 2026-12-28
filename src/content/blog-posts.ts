@@ -11,6 +11,180 @@ import type { BlogPost } from "./blog";
 
 export const newPosts: BlogPost[] = [
   {
+    slug: "eigenmietwert-abschaffung-2029",
+    title: "Eigenmietwert abgeschafft: Was gilt ab 2029 – und was solltest du bis Ende 2028 tun?",
+    excerpt:
+      "Ab 2029 zahlst du keine Steuern mehr auf den Eigenmietwert, verlierst aber wichtige Abzüge. Was sich ändert, wer gewinnt und wie du Renovation und Hypothek jetzt planst.",
+    category: "Eigenheim",
+    date: "2026-12-28",
+    readingMinutes: 8,
+    image: blogImages.eigenmietwert,
+    keyPoints: [
+      "Der Eigenmietwert fällt am 1. Januar 2029 weg. Bis und mit Steuerjahr 2028 gelten die heutigen Regeln unverändert.",
+      "Gleichzeitig verschwindet für selbst bewohntes Wohneigentum der Abzug für Unterhalt, und Schuldzinsen kannst du nur noch in Ausnahmefällen abziehen.",
+      "Wer zum ersten Mal ein Eigenheim kauft, darf Schuldzinsen während zehn Jahren begrenzt abziehen: Ehepaare anfangs bis 10'000 Franken, alle anderen bis 5'000 Franken.",
+      "Ohnehin geplante Unterhaltsarbeiten bringen dir nur noch bis Ende 2028 einen Steuerabzug. Plane sie früh und verteile sie, wenn möglich, auf mehrere Steuerjahre.",
+    ],
+    body: `Du wohnst in den eigenen vier Wänden und fragst dich, was die Abschaffung des Eigenmietwerts für dich bedeutet? Die kurze Antwort: Eine Steuer fällt weg, aber mit ihr auch Abzüge, die viele heute nutzen. Ob du am Ende mehr oder weniger Steuern zahlst, hängt vor allem von deiner Hypothek und vom Zustand deines Hauses ab.
+
+Bis zum Wechsel bleiben noch zwei volle Steuerjahre: 2027 und 2028. Das ist genug Zeit, um gut zu planen, aber zu wenig, um es lange aufzuschieben.
+
+## Was ist der Eigenmietwert, und ab wann fällt er weg?
+
+Der Eigenmietwert ist ein fiktives Einkommen. Er entspricht dem Betrag, den du als Miete einnehmen könntest, wenn du dein Haus oder deine Wohnung nicht selbst bewohnen würdest. Diesen Betrag versteuerst du heute zusätzlich zu deinem Lohn.
+
+Volk und Stände haben am 28. September 2025 Ja zur Reform gesagt. Der Bundesrat setzt sie auf den **1. Januar 2029** in Kraft. Das heisst für dich:
+
+- **Steuerjahre 2026, 2027 und 2028:** Du deklarierst den Eigenmietwert wie bisher und darfst auch alle bisherigen Abzüge machen.
+- **Ab Steuerjahr 2029:** Der Eigenmietwert entfällt bei Bund, Kanton und Gemeinde, für den Hauptwohnsitz und für selbst genutzte Ferienwohnungen.
+
+## Welche Abzüge ändern sich ab 2029?
+
+Der Wegfall des Eigenmietwerts hat seinen Preis. Diese Tabelle zeigt dir den Vergleich für selbst bewohntes Wohneigentum:
+
+| Bis Ende 2028 | Ab 2029 |
+| --- | --- |
+| **Eigenmietwert** wird als Einkommen besteuert | entfällt |
+| **Unterhalt** (z. B. Malerarbeiten, Reparaturen) ist abziehbar, effektiv oder pauschal | nicht mehr abziehbar |
+| **Hypothekarzinsen** sind bis zur gesetzlichen Obergrenze abziehbar | nicht mehr abziehbar, ausser beim Ersterwerb oder anteilig, wenn du auch Liegenschaften vermietest |
+| **Energiesparen und Umweltschutz** sind abziehbar | beim Bund nicht mehr, Kantone dürfen den Abzug bis längstens 2050 weiterführen |
+| **Denkmalpflegerische Arbeiten** sind abziehbar | beim Bund weiterhin abziehbar |
+
+Die Vermögenssteuer bleibt, wie sie ist: Deine Liegenschaft zählt zum Vermögen, die Hypothek ziehst du als Schuld ab.
+
+### Du vermietest eine Wohnung?
+
+Dann versteuerst du die Mieteinnahmen weiterhin und darfst den Unterhalt dieser Liegenschaft weiter abziehen. Schuldzinsen sind aber nur noch anteilig abziehbar, nämlich im Verhältnis deiner vermieteten Liegenschaften zu deinem gesamten Vermögen.
+
+Ein Beispiel aus dem Faktenblatt des Bundes: Machen vermietete Liegenschaften 80 % deines Vermögens aus, sind von 10'000 Franken Schuldzinsen noch 8'000 Franken abziehbar.
+
+### Du hast eine Ferienwohnung?
+
+Auch hier fällt der Eigenmietwert weg, sofern du sie selbst nutzt. Die Kantone dürfen dafür neu eine besondere Liegenschaftssteuer auf überwiegend selbst genutzte Zweitliegenschaften einführen. Ob und wie hoch, entscheidet jeder Kanton selbst.
+
+## Wer profitiert, und wer zahlt künftig mehr?
+
+Entscheidend ist die Rechnung «Eigenmietwert minus Abzüge». Ist das Ergebnis heute positiv, versteuerst du ein zusätzliches Einkommen, das ab 2029 wegfällt. Ist es negativ, senkt dein Eigenheim heute deine Steuern, und dieser Vorteil verschwindet.
+
+> **Rechenbeispiel (Annahme):** Eigenmietwert 20'000 Franken, Hypothekarzinsen 8'000 Franken, Unterhalt pauschal 4'000 Franken. Heute versteuerst du 8'000 Franken zusätzlich. Bei einem Grenzsteuersatz von 25 % sind das 2'000 Franken Steuern pro Jahr, die ab 2029 wegfallen.
+
+| Du fährst eher besser, wenn … | Du fährst eher schlechter, wenn … |
+| --- | --- |
+| deine Hypothek klein oder weitgehend abbezahlt ist | deine Hypothek hoch ist und die Zinsen steigen |
+| dein Haus in gutem Zustand ist | bei dir ab 2029 grosse Renovationen anstehen |
+| du pensioniert bist und wenig Schulden hast | du heute hohe Abzüge machst, die den Eigenmietwert übersteigen |
+
+Wichtig ist auch das Zinsniveau. Laut Bund zahlt bei tiefen Hypothekarzinsen eine Mehrheit der Eigenheimbesitzenden weniger Steuern als heute. Bei hohen Zinsen kehrt sich das um, weil der Schuldzinsabzug fehlt.
+
+## Solltest du deine Renovation vor 2029 machen?
+
+Steht eine Unterhaltsarbeit ohnehin an, spricht viel dafür, sie bis Ende 2028 abzuschliessen. Danach zahlst du sie vollständig aus versteuertem Einkommen.
+
+> **Rechenbeispiel (Annahme):** Du lässt für 30'000 Franken Fassade und Fenster gleichwertig instand stellen. Bei einem Grenzsteuersatz von 25 % spart dir der volle Abzug bis 2028 bis zu 7'500 Franken Steuern (30'000 × 0,25). Ab 2029 sind es bei der gleichen Arbeit 0 Franken.
+
+Eine Renovation nur wegen der Steuern lohnt sich dagegen kaum: Du gibst einen Franken aus, um einen Teil davon zurückzubekommen.
+
+### Werterhaltend oder wertvermehrend?
+
+Abziehbar sind nur Kosten, die den Wert deines Hauses **erhalten**, zum Beispiel ein neuer Anstrich oder der gleichwertige Ersatz einer alten Küche. Ein Wintergarten oder ein Ausbau des Dachstocks **vermehrt** den Wert und ist nicht vom Einkommen abziehbar.
+
+Bewahre diese Belege trotzdem auf. Wertvermehrende Kosten kannst du bei einem späteren Verkauf bei der Grundstückgewinnsteuer anrechnen lassen.
+
+### Welches Datum zählt für den Abzug?
+
+Das regeln die Kantone in ihrer Praxis. Im Kanton Zürich zählt je nach gewählter Methode die Fälligkeit oder die Zahlung der Rechnung, und du musst bei deiner Methode bleiben. Der Kanton Thurgau hält fest, dass Vorauszahlungen für Arbeiten, die erst im Folgejahr erbracht werden, im Zahlungsjahr nicht zählen.
+
+Verlass dich also nicht darauf, im Dezember 2028 noch schnell eine Rechnung im Voraus zu bezahlen. Sicher bist du, wenn die Arbeit bis Ende 2028 **ausgeführt, verrechnet und bezahlt** ist.
+
+> **Unser Tipp aus der Praxis:** Verteile grössere Arbeiten auf 2027 und 2028, statt alles in ein Jahr zu legen. Wegen der Progression sparst du so oft mehr Steuern. Hol die Offerten früh ein, denn gegen Ende 2028 dürften viele Eigentümerinnen und Eigentümer gleichzeitig Handwerker suchen.
+
+## Was gilt, wenn du zum ersten Mal ein Eigenheim kaufst?
+
+Für den ersten Kauf in der Schweiz gibt es den Ersterwerberabzug. Du kannst damit Schuldzinsen für dein selbst bewohntes Eigenheim noch begrenzt abziehen:
+
+- **Ehepaare:** im ersten Steuerjahr nach dem Kauf bis 10'000 Franken
+- **Alle anderen:** im ersten Steuerjahr nach dem Kauf bis 5'000 Franken
+- **Danach:** Der Höchstbetrag sinkt jedes Jahr um 10 % des Anfangsbetrags, bei Ehepaaren also um 1'000 Franken. Nach zehn Jahren ist Schluss.
+
+Hast du schon vor 2029 gekauft? Dann gilt der Abzug für die verbleibenden Jahre. Der Bund nennt dieses Beispiel: Wer drei Jahre vor dem Wechsel gekauft hat, kann ihn noch sieben Jahre nutzen.
+
+Den Weg zum ersten Eigenheim beschreiben wir im Beitrag [Zum Eigenheim in 4 Schritten](/blog/zum-eigenheim-in-4-schritten-5).
+
+## Solltest du jetzt deine Hypothek zurückzahlen?
+
+Heute senken Hypothekarzinsen dein steuerbares Einkommen. Ab 2029 fällt dieser Vorteil für die meisten weg. Schulden abzubauen wird damit attraktiver, ist aber nicht automatisch richtig.
+
+Stell dir vorher diese Fragen:
+
+1. **Bleibt genug Reserve?** Geld, das im Haus steckt, bekommst du nicht einfach zurück. Eine spätere Erhöhung der Hypothek muss die Bank erst bewilligen, was nach der Pensionierung schwieriger sein kann.
+2. **Wann läuft deine Hypothek ab?** Eine Festhypothek vorzeitig zurückzuzahlen, kostet meist eine Entschädigung. Prüfe, ob du den Ablauf auf die Zeit um 2029 abstimmen kannst.
+3. **Was bringt das Geld anderswo?** Einzahlungen in die [Säule 3a](/blog/saeule-3a-vor-jahresende-checkliste) oder ein [Einkauf in die Pensionskasse](/blog/pensionskasse-einkauf-vor-jahresende) sind von der Reform nicht betroffen und bleiben abziehbar.
+
+> **Aus unseren Beratungen:** Typisch sind zwei Situationen. Paare kurz vor der Pensionierung möchten die Hypothek möglichst rasch tilgen und merken erst beim Rechnen, dass ihnen danach das flüssige Geld für die nächsten Jahre fehlt. Und junge Familien mit einem älteren Haus wissen zwar, dass Dach oder Heizung bald fällig sind, haben aber noch keinen Zeitplan. In beiden Fällen hilft eine einfache Übersicht über Hypothek, Reserven und geplante Arbeiten bis 2029.
+
+## Checkliste: Was kannst du 2027 und 2028 tun?
+
+1. **Zustand aufnehmen:** Welche Arbeiten stehen in den nächsten fünf bis zehn Jahren an? Trenne Werterhalt und Wertvermehrung.
+2. **Kanton prüfen:** Frag bei deinem Steueramt nach, welches Datum für den Abzug zählt und ob energetische Massnahmen nach 2029 noch abziehbar bleiben.
+3. **Pauschal oder effektiv vergleichen:** In vielen Kantonen kannst du jedes Jahr neu wählen. Bündle Rechnungen in einem Jahr und nimm in ruhigen Jahren die Pauschale.
+4. **Stockwerkeigentum:** Sprich in der Eigentümerversammlung früh über anstehende Sanierungen und Einlagen in den Erneuerungsfonds. Wie hoch diese abziehbar sind, hängt von der kantonalen Praxis ab.
+5. **Hypothek planen:** Notiere Ablaufdatum, Zinssatz und Kündigungsfrist.
+6. **Belege sammeln:** für die Steuererklärung und für einen späteren Verkauf.
+
+### Was ist noch offen?
+
+Die Verordnung mit den Details ist noch nicht definitiv. Der Bundesrat hat dazu am 18. November 2026 eine Vernehmlassung eröffnet, die bis am 4. März 2027 läuft. Auch viele Kantone müssen ihre Gesetze noch anpassen. Wir aktualisieren diesen Beitrag, sobald mehr feststeht.
+
+## Fazit
+
+Die Abschaffung des Eigenmietwerts entlastet vor allem, wer wenig Schulden und ein gut unterhaltenes Haus hat. Mit hoher Hypothek oder grossem Renovationsbedarf kann die Rechnung anders aussehen. Nutze die Steuerjahre 2027 und 2028, um nötigen Unterhalt zu planen und deine Hypothek zu überdenken.
+
+Am besten schaust du dir beides zusammen an: [Liegenschaft und Hypothek](/services/liegenschaft-finanzieren), [Steuern](/services/steuererklarung) und [Altersvorsorge](/services/altersvorsorge). Im kostenlosen Erstgespräch klären wir, wo du stehst und was sich für dich lohnt.`,
+    faq: [
+      {
+        question: "Ab wann muss ich den Eigenmietwert nicht mehr versteuern?",
+        answer:
+          "Ab dem 1. Januar 2029. In den Steuererklärungen für die Jahre 2026, 2027 und 2028 deklarierst du den Eigenmietwert noch und darfst die bisherigen Abzüge machen.",
+      },
+      {
+        question: "Kann ich Renovationen nach 2029 noch von den Steuern abziehen?",
+        answer:
+          "Bei selbst bewohntem Wohneigentum nicht mehr. Beim Bund bleiben nur denkmalpflegerische Arbeiten abziehbar. Für Energiesparen und Umweltschutz dürfen die Kantone einen Abzug bis längstens 2050 weiterführen. Bei vermieteten Liegenschaften bleibt der Unterhalt abziehbar.",
+      },
+      {
+        question: "Sind Hypothekarzinsen ab 2029 noch abziehbar?",
+        answer:
+          "Für dein selbst bewohntes Eigenheim grundsätzlich nicht mehr. Ausnahmen sind der befristete Abzug beim ersten Kauf und ein anteiliger Abzug, wenn du auch Liegenschaften vermietest.",
+      },
+      {
+        question: "Wie hoch ist der Ersterwerberabzug?",
+        answer:
+          "Im ersten Steuerjahr nach dem Kauf können Ehepaare bis 10'000 Franken und alle anderen bis 5'000 Franken Schuldzinsen abziehen. Der Höchstbetrag sinkt jedes Jahr um 10 % des Anfangsbetrags und läuft nach zehn Jahren aus.",
+      },
+      {
+        question: "Gilt die Abschaffung auch für Ferienwohnungen?",
+        answer:
+          "Ja, der Eigenmietwert entfällt auch für selbst genutzte Zweitliegenschaften. Die Kantone dürfen dafür neu eine besondere Liegenschaftssteuer auf solchen Objekten einführen.",
+      },
+      {
+        question: "Ändert sich etwas für Mieterinnen und Mieter?",
+        answer:
+          "Direkt kaum. Die Reform betrifft die Besteuerung von selbst genutztem Wohneigentum und die Schuldzinsabzüge. Vermieterinnen und Vermieter versteuern ihre Mieteinnahmen wie bisher.",
+      },
+    ],
+    sources: [
+      { label: "Bundesrat: Abschaffung des Eigenmietwerts auf 2029 in Kraft gesetzt (Medienmitteilung vom 1. April 2026)", href: "https://www.admin.ch/de/newnsb/yGTqBPowRqyVh0zPokW-q" },
+      { label: "Bundesrat: Vernehmlassung zur Liegenschaftskostenverordnung (Medienmitteilung vom 18. November 2026)", href: "https://www.admin.ch/de/newnsb/cMRcBbv5OK0u" },
+      { label: "Eidgenössisches Finanzdepartement: Reform der Wohneigentumsbesteuerung (Regeln, Auswirkungen nach Zinsniveau)", href: "https://www.efd.admin.ch/de/abstimmung-reform-wohneigentumsbesteuerung" },
+      { label: "Eidgenössisches Finanzdepartement: Faktenblatt Schuldzinsenregelung (August 2025)", href: "https://www.efd.admin.ch/dam/de/sd-web/66rexPfy0QJ1/20250815-faktenblatt-schuldzinsenregelung-wohneigentumsbesteuerung-de.pdf" },
+      { label: "Parlament: Bundesgesetz über den Systemwechsel bei der Wohneigentumsbesteuerung (Text vom 20. Dezember 2024)", href: "https://www.parlament.ch/centers/eparl/curia/2017/20170400/Schlussabstimmungstext%201%20SN%20D.pdf" },
+      { label: "Kanton Zürich, Steuerbuch: Unterhalt von Liegenschaften (Zeitpunkt des Abzugs, Pauschale)", href: "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-30-3.html" },
+      { label: "Kanton Thurgau, Steuerpraxis (Stand 2026): Liegenschaftsunterhalt (Zeitpunkt, Vorauszahlungen)", href: "https://steuerpraxis.tg.ch/steuerpraxis/2026-09/stp-34-nr-1-liegenschaftsunterhalt" },
+      { label: "Raiffeisen: Abschaffung Eigenmietwert (Stand Oktober 2026, Stockwerkeigentum, Vermögenssteuer)", href: "https://www.raiffeisen.ch/rch/de/wissen/wohnen/aktuelle-diskussion-eigenmietwert.html" },
+      { label: "PostFinance: Eigenmietwert (Amortisation, Belege für wertvermehrende Investitionen)", href: "https://www.postfinance.ch/de/blog/geld-einfach-erklaert/eigenmietwert.html" },
+    ],
+  },
+  {
     slug: "skiunfall-welche-versicherung-zahlt",
     title: "Skiunfall: Welche Versicherung zahlt Arzt, Rettung und Lohnausfall?",
     excerpt:

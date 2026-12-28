@@ -17,7 +17,7 @@ export function PhotoStrip({ photos }: { photos: PhotoStripItem[] }) {
   return (
     <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
       {photos.map((photo, i) => (
-        <Reveal key={photo.image.src + i} delay={i * 0.06} className={i === 0 ? "col-span-2 row-span-2 lg:col-span-2" : undefined}>
+        <Reveal key={i} delay={i * 0.06} className={i === 0 ? "col-span-2 row-span-2 lg:col-span-2" : undefined}>
           <figure className="h-full">
             <PhotoFrame
               image={photo.image}

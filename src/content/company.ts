@@ -1,4 +1,5 @@
 /** Contact details, legal data and links used across the whole site. */
+import type { VideoAsset } from "./types";
 
 export const company = {
   legalName: "Finpath GmbH",
@@ -33,16 +34,13 @@ export const links = {
   maps: "https://maps.google.com/?q=S%C3%A4gereistrasse%2024%208152%20Glattbrugg",
 };
 
-/**
- * Introduction videos as YouTube/Vimeo embed URLs.
- * TODO(Fynn): add the URLs. While empty, the page shows a cover image with a play symbol.
- */
+/** Introduction videos (portrait 9:16) in public/videos, with a cover picture in public/images/videos. */
 export const videos = {
-  /** «Finpath in 80 Sekunden» */
-  kunden: "",
-  /** Career film, about 3 minutes */
-  berater: "",
-};
+  /** Finpath for customers, 1:35 min. */
+  kunden: { src: "/videos/finpath-kunden.mp4", poster: "/images/videos/finpath-kunden.webp" },
+  /** Career film for advisors, 0:52 min. */
+  berater: { src: "/videos/finpath-berater.mp4", poster: "/images/videos/finpath-berater.webp" },
+} satisfies Record<string, VideoAsset>;
 
 /** Customer count from Finly. TODO(Fynn): verify and update monthly (as of December 2026, not yet checked). */
 export const customerCount = { value: "500+", asOf: "Dezember 2026" };
