@@ -8,6 +8,7 @@ import { ArrowLeft, CheckCircle2, Clock } from "lucide-react";
 import { BlogCard } from "@/components/blog/BlogCard";
 import { ReadingProgress } from "@/components/blog/ReadingProgress";
 import { TableOfContents } from "@/components/blog/TableOfContents";
+import { FaqSection, SourceList } from "@/components/ui/FaqSection";
 import { SmartLink } from "@/components/ui/SmartLink";
 import { blogPostCta, blogPosts, blogPostTexts, formatPostDate, getBlogPost, relatedPosts } from "@/content/blog";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -175,43 +176,9 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
               </Markdown>
             </div>
 
-            {post.faq && post.faq.length > 0 && (
-              <section aria-labelledby="faq" className="mt-14">
-                <h2 id="faq" className="scroll-mt-28 text-2xl font-semibold">
-                  {blogPostTexts.faq}
-                </h2>
-                <div className="mt-6 divide-y divide-brand-purple/10 rounded-3xl border border-brand-purple/10 bg-white">
-                  {post.faq.map((item) => (
-                    <details key={item.question} className="group p-6">
-                      <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-semibold text-brand-ink">
-                        <h3 className="text-base">{item.question}</h3>
-                        <span className="text-xl leading-none text-brand-purple transition group-open:rotate-45" aria-hidden="true">
-                          +
-                        </span>
-                      </summary>
-                      <p className="mt-3 text-brand-ink/75">{item.answer}</p>
-                    </details>
-                  ))}
-                </div>
-              </section>
-            )}
+            {post.faq && post.faq.length > 0 && <FaqSection title={blogPostTexts.faq} items={post.faq} />}
 
-            {post.sources && post.sources.length > 0 && (
-              <section aria-labelledby="sources" className="mt-12 text-sm text-brand-ink/60">
-                <h2 id="sources" className="font-semibold text-brand-ink">
-                  {blogPostTexts.sources}
-                </h2>
-                <ul className="mt-2 list-disc space-y-1 pl-5">
-                  {post.sources.map((source) => (
-                    <li key={source.href}>
-                      <a href={source.href} className="underline decoration-brand-purple/30 underline-offset-2 hover:text-brand-purple" rel="noopener" target="_blank">
-                        {source.label}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
+            {post.sources && post.sources.length > 0 && <SourceList title={blogPostTexts.sources} sources={post.sources} />}
 
             <aside className="glass-card mt-14 flex flex-col items-start gap-4 p-8 sm:flex-row sm:items-center sm:justify-between">
               <div>

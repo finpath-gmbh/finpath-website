@@ -2,10 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, CalendarCheck, Check, Download, FileText, Lightbulb } from "lucide-react";
+import { FaqSection, SourceList } from "@/components/ui/FaqSection";
 import { Icon } from "@/components/ui/Icon";
 import { Reveal } from "@/components/ui/Reveal";
 import { SmartLink } from "@/components/ui/SmartLink";
 import { mailto } from "@/content/company";
+import { getServiceFaq } from "@/content/service-faqs";
 import { getService, relatedServices, serviceDetailTexts as t, serviceMeta, services } from "@/content/services";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { pageMetadata } from "@/lib/metadata";
@@ -32,10 +34,11 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
   const service = getService(slug);
   if (!service) notFound();
   const related = relatedServices(service);
+  const questions = getServiceFaq(service.slug);
 
   return (
     <div className="pb-20">
-      <JsonLd data={serviceGraph(service)} />
+      <JsonLd data={serviceGraph(service, questions?.faq)} />
       <section className="relative overflow-hidden pt-32 pb-12 sm:pt-40">
         <div className="pointer-events-none absolute -top-40 -right-40 h-[30rem] w-[30rem] rounded-full bg-brand-gold/20 blur-3xl" />
         <div className="container-fp relative">
@@ -147,6 +150,13 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
               </ul>
               <p className="mt-5 text-xs text-white/45">{t.factsNote}</p>
             </div>
+
+            {questions && (
+              <>
+                <FaqSection title={t.faqTitle} items={questions.faq} />
+                <SourceList title={t.sourcesTitle} sources={questions.sources} />
+              </>
+            )}
 
             <Reveal>
               <div className="relative mt-12 overflow-hidden rounded-[2.5rem] bg-linear-to-br from-brand-gold-soft to-white p-8 sm:p-10">

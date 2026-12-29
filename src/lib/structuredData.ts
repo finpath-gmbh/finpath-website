@@ -7,6 +7,7 @@ import type { BlogPost } from "@/content/blog";
 import { company } from "@/content/company";
 import { brand } from "@/content/images";
 import type { Service } from "@/content/services";
+import type { FaqItem } from "@/content/types";
 import { site } from "./site";
 
 const context = "https://schema.org";
@@ -83,8 +84,22 @@ export function breadcrumbs(items: { name: string; path: string }[]) {
   };
 }
 
-/** A service page (/services/<slug>) with its breadcrumb trail. */
-export function serviceGraph(service: Service) {
+/** Frequently asked questions of a page, exactly as shown on it. */
+function faqPage(path: string, items: FaqItem[]) {
+  return {
+    "@type": "FAQPage",
+    "@id": `${absolute(path)}#faq`,
+    inLanguage: "de-CH",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  };
+}
+
+/** A service page (/services/<slug>) with its breadcrumb trail and its questions, if it has any. */
+export function serviceGraph(service: Service, faq?: FaqItem[]) {
   const path = `/services/${service.slug}`;
   return {
     "@context": context,
@@ -105,6 +120,7 @@ export function serviceGraph(service: Service) {
         { name: "Leistungen", path: "/services" },
         { name: service.title, path },
       ]),
+      ...(faq?.length ? [faqPage(path, faq)] : []),
     ],
   };
 }
@@ -139,20 +155,7 @@ export function blogPostGraph(post: BlogPost) {
         { name: "Blog", path: "/blog" },
         { name: post.title, path },
       ]),
-      ...(post.faq?.length
-        ? [
-            {
-              "@type": "FAQPage",
-              "@id": `${absolute(path)}#faq`,
-              inLanguage: "de-CH",
-              mainEntity: post.faq.map((item) => ({
-                "@type": "Question",
-                name: item.question,
-                acceptedAnswer: { "@type": "Answer", text: item.answer },
-              })),
-            },
-          ]
-        : []),
+      ...(post.faq?.length ? [faqPage(path, post.faq)] : []),
     ],
   };
 }

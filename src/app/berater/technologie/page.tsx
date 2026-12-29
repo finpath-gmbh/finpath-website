@@ -5,6 +5,7 @@ import { Icon } from "@/components/ui/Icon";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
+import { SmartLink } from "@/components/ui/SmartLink";
 import { advisorTechCta, advisorTechHero, advisorTechMeta, supportAi, techBanner, techTools, timeSavings } from "@/content/advisor";
 import { photos } from "@/content/images";
 import { pageMetadata } from "@/lib/metadata";
@@ -47,6 +48,11 @@ export default function AdvisorTechPage() {
                     </h2>
                     <p className="mt-2 text-sm text-brand-ink/65">{tool.text}</p>
                     {"note" in tool && <p className="mt-3 text-xs text-brand-ink/50">* {tool.note}</p>}
+                    {"link" in tool && tool.link && (
+                      <SmartLink href={tool.link.href} className="mt-4 inline-block text-sm font-semibold text-brand-purple underline underline-offset-4">
+                        {tool.link.label}
+                      </SmartLink>
+                    )}
                   </div>
                 </div>
               </Reveal>

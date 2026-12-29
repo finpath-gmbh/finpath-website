@@ -60,6 +60,7 @@ export const footer = {
         { label: "Technologie", href: "/berater/technologie" },
         { label: "Über uns", href: "/berater/ueber-uns" },
         { label: "Offene Stellen", href: "/career" },
+        { label: "Finly: CRM für Broker", href: links.finly },
       ],
     },
     {
