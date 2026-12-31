@@ -181,6 +181,184 @@ Willst du deine Abzüge für 2027 planen? Lies dazu unsere Beiträge zur [Säule
     ],
   },
   {
+    slug: "praemienverbilligung-2027-anspruch-antrag",
+    title: "Prämienverbilligung 2027: Habe ich Anspruch und wie beantrage ich sie?",
+    excerpt:
+      "Wer Anspruch auf Prämienverbilligung hat, welche Einkommensgrenzen im Kanton Zürich gelten, welche Fristen 2027 noch laufen und was du tust, wenn kein Formular kommt.",
+    category: "Versicherungen",
+    date: "2026-12-31",
+    readingMinutes: 7,
+    image: blogImages.krankenkasse,
+    keyPoints: [
+      "Prämienverbilligung bekommst du, wenn dein Einkommen und dein Vermögen unter den Grenzen deines Wohnkantons liegen. Diese Grenzen unterscheiden sich stark.",
+      "Je nach Kanton kommt das Geld automatisch, nach einem zugeschickten Formular oder nur auf deinen eigenen Antrag.",
+      "Auch die Fristen sind verschieden: Im Aargau endet sie für 2027 bereits am 31. Dezember 2026, im Kanton Zürich erst am 31. März 2028.",
+      "Im Kanton Zürich kannst du die Verbilligung für 2026 noch bis zum 31. März 2027 beantragen.",
+      "Ausbezahlt wird direkt an deine Krankenkasse. Steigt dein Einkommen, musst du das melden, sonst droht eine Rückforderung.",
+    ],
+    body: `Die erste Prämienrechnung des Jahres liegt im Briefkasten, und sie ist wieder höher als im Vorjahr. Du fragst dich, ob dir der Staat einen Teil davon bezahlt? Das kann gut sein, auch wenn du arbeitest und keine Sozialhilfe beziehst.
+
+Die Krankenkassenprämien steigen 2027 im Schnitt um rund 5 %. Gleichzeitig zahlen Bund und Kantone jedes Jahr Milliarden an Verbilligungen aus, 2025 waren es rund 7,3 Milliarden Franken. In vielen Kantonen musst du dafür aber selbst aktiv werden. Hier siehst du, wie du deinen Anspruch prüfst und welche Frist für dich gilt.
+
+## Was ist die Prämienverbilligung?
+
+Die individuelle Prämienverbilligung, kurz IPV, ist ein Beitrag an deine obligatorische Grundversicherung. Sie ist für Personen in bescheidenen wirtschaftlichen Verhältnissen gedacht. Bund und Kantone bezahlen sie gemeinsam.
+
+Das Geld geht direkt an deine Krankenkasse, und deine Rechnung wird entsprechend tiefer. Zusatzversicherungen werden nicht verbilligt.
+
+Für Familien gibt es eine Mindestregel, die in der ganzen Schweiz gilt. Bei unteren und mittleren Einkommen müssen die Kantone die Prämien so senken:
+
+- **Kinder:** um mindestens 80 %
+- **Junge Erwachsene in Ausbildung:** um mindestens 50 %
+
+## Habe ich Anspruch auf Prämienverbilligung?
+
+Das entscheidet dein Wohnkanton. Er schaut auf dein Einkommen, dein Vermögen und deine Familiensituation. Basis sind meist Steuerdaten, die zwei bis drei Jahre alt sind.
+
+Wie hoch die Grenzen liegen können, zeigt der Kanton Zürich. Für 2027 gelten in der Prämienregion 1, zu der auch die Stadt Zürich gehört, diese Werte für Personen über 25 Jahre:
+
+| Haushalt (Region 1, über 25 Jahre) | Einkommensgrenze 2027 |
+| --- | --- |
+| Alleinstehend, ohne Kinder | 59'420 Franken |
+| Alleinerziehend, 1 Kind | 73'700 Franken |
+| Alleinerziehend, 2 Kinder | 88'000 Franken |
+| Verheiratet, ohne Kinder | 94'670 Franken |
+| Verheiratet, 1 Kind | 106'040 Franken |
+| Verheiratet, 2 Kinder | 117'420 Franken |
+
+In den Regionen 2 und 3 und für Personen bis 25 Jahre sind die Grenzen tiefer. Der Regierungsrat kann die Berechnungsgrundlagen zudem bis im Herbst 2027 noch anpassen.
+
+Andere Kantone sind strenger. Im Kanton Bern liegt die Grenze 2027 bei 36'000 Franken für Erwachsene ohne Kinder und bei 50'000 Franken für Familien.
+
+### Welches Einkommen zählt?
+
+Nicht dein Bruttolohn und auch nicht einfach dein steuerbares Einkommen. Jeder Kanton rechnet mit einem **massgebenden Einkommen**. In Zürich startest du bei deinen Einkünften, ziehst die Abzüge der Steuererklärung ab und rechnest einige davon wieder dazu:
+
+- Einzahlungen in die Säule 3a
+- in der Steuererklärung abgezogene Beiträge an die 2. Säule, zum Beispiel Einkäufe in die Pensionskasse
+- 10 % des Vermögens über dem Freibetrag von 75'000 Franken, bei Verheirateten und Alleinerziehenden 150'000 Franken
+
+Eine Einzahlung in die [Säule 3a](/blog/saeule-3a-vor-jahresende-checkliste) senkt also deine Steuern, erhöht in Zürich aber nicht deine Prämienverbilligung.
+
+### Spielt das Vermögen eine Rolle?
+
+Ja. Im Kanton Zürich hast du ab einem gewissen Vermögen keinen Anspruch mehr, auch wenn du wenig verdienst. Die Grenze liegt bei 150'000 Franken für Alleinstehende und bei 300'000 Franken für Verheiratete und Alleinerziehende.
+
+## Wie hoch ist die Prämienverbilligung?
+
+Auch das regelt jeder Kanton selbst. Zürich nimmt eine Referenzprämie und zieht davon deinen Eigenanteil ab. Der Eigenanteil ist ein fester Prozentsatz deines massgebenden Einkommens:
+
+| Eigenanteil im Kanton Zürich | Verheiratet / alle anderen |
+| --- | --- |
+| 2026 | 11,0 % / 8,8 % |
+| 2027 | 11,8 % / 9,4 % |
+
+> **Rechenbeispiel (Annahme):** Du bist alleinstehend, wohnst in der Region 1 und hast 2026 ein massgebendes Einkommen von 40'000 Franken. Die Referenzprämie beträgt 5'776 Franken, dein Eigenanteil 3'520 Franken (40'000 × 8,8 %). Das ergibt eine Prämienverbilligung von 2'256 Franken für das Jahr, also 188 Franken pro Monat.
+
+Zürich zahlt zuerst nur 80 % des berechneten Betrags aus. Abgerechnet wird, sobald deine definitiven Steuerdaten für das betreffende Jahr vorliegen. Dann bekommst du den Rest oder zahlst etwas zurück.
+
+## Bis wann muss ich den Antrag stellen?
+
+Hier gehen die Kantone am weitesten auseinander. Diese Auswahl gibt dir einen Überblick:
+
+| Kanton | Frist und Ablauf |
+| --- | --- |
+| **Zürich** | für 2027 bis 31. März 2028, für 2026 bis 31. März 2027 |
+| **Aargau** | für 2027 bis 31. Dezember 2026, danach nicht mehr möglich |
+| **Luzern** | für 2027 bis 31. Oktober 2026; bei späterer Anmeldung Anspruch erst ab dem Folgemonat |
+| **Bern** | meist automatisch; wer nichts erhält, stellt selbst einen Antrag |
+| **Zug** | 30. April; Schreiben mit Login bis Mitte Februar |
+| **St. Gallen*** | 31. März |
+| **Glarus*** | 31. Januar; bei späterer Anmeldung Anspruch erst ab dem Folgemonat |
+| **Schaffhausen*** | 30. April |
+| **Solothurn*** | 31. Juli; bei Quellensteuer 31. Dezember |
+| **Basel-Stadt*** | keine Frist, die Prämie sinkt ab dem Folgemonat |
+
+*Bei den Kantonen mit Stern stammt die Angabe aus den Unterlagen für 2026. Prüfe das Datum für 2027 auf der Webseite deines Kantons. Dein Kanton fehlt in der Tabelle? Die zuständige Stelle findest du in der Liste des Bundes, die wir unten bei den Quellen verlinken.*
+
+> **Unser Tipp aus der Praxis:** Wohnst du im Kanton Zürich und hast für 2026 nichts beantragt? Dann prüfe beide Jahre auf einmal. Der Antrag für 2026 ist noch bis zum 31. März 2027 möglich, und du brauchst dafür fast die gleichen Unterlagen.
+
+## Was mache ich, wenn ich kein Formular bekommen habe?
+
+Kein Brief heisst nicht, dass du keinen Anspruch hast. Die Kantone wählen die Empfänger anhand älterer Steuerdaten aus. Verdienst du heute weniger als damals oder bist du neu zugezogen, kann dich das System übersehen.
+
+1. **Grenze prüfen:** Viele Kantone haben einen Online-Rechner. Halte deine letzte Steuererklärung bereit.
+2. **Antrag selbst stellen:** Zuständig ist je nach Kanton die Ausgleichskasse, die SVA, ein Amt oder die Gemeinde. In Zürich gibt es dafür eine Online-Nachmeldung.
+3. **Unterlagen beilegen:** Krankenkassenpolice, letzte Steuererklärung, bei Quellensteuer der Lohnausweis, bei jungen Erwachsenen die Ausbildungsbestätigung.
+4. **Prämien weiter bezahlen:** In Zürich kann der Entscheid bis zu sechs Monate dauern. Bis dahin schuldest du deiner Kasse die volle Prämie.
+5. **Nächstes Jahr wieder daran denken:** In Zürich und Glarus zum Beispiel musst du den Antrag jedes Jahr neu stellen.
+
+Beziehst du Ergänzungsleistungen, brauchst du in Kantonen wie Zürich, Aargau, Zug und Glarus keinen eigenen Antrag. Fallen die Ergänzungsleistungen weg, musst du dich selbst anmelden.
+
+## Was gilt, wenn sich mein Einkommen oder meine Familie ändert?
+
+Die Steuerdaten hinken deinem Leben hinterher. Darum kannst und musst du grössere Änderungen melden.
+
+- **Du verdienst weniger,** etwa wegen eines kleineren Pensums oder Arbeitslosigkeit: Verlange eine neue Berechnung. In Zürich geht das ab 10'000 Franken Unterschied beim Bruttoeinkommen, in Luzern ab einer Verschlechterung von mehr als 25 %.
+- **Du verdienst mehr:** In Zürich meldest du das ebenfalls ab 10'000 Franken Unterschied. Im Aargau gilt eine Meldepflicht innert 60 Tagen, wenn dein Einkommen um 20 % oder 20'000 Franken steigt.
+- **Du erbst oder verkaufst ein Haus:** Auch mehr Vermögen kann den Anspruch beenden.
+- **Du bekommst ein Kind:** Bist du in Zürich bereits anspruchsberechtigt, läuft die Verbilligung für das Kind ab dem Monat nach der Geburt automatisch.
+- **Du ziehst in einen anderen Kanton:** In Zürich zählt, wo du am 1. Januar wohnst.
+
+Wechselst du nur die Krankenkasse, musst du das in Zürich und im Aargau nicht melden. Die bisherige Kasse informiert die zuständige Stelle.
+
+> **Aus unseren Beratungen:** Typisch sind zwei Situationen. Paare reduzieren nach der Geburt eines Kindes ihr Pensum und denken nicht daran, dass sie mit dem tieferen Einkommen Anspruch haben könnten. Und junge Erwachsene schliessen ihre Ausbildung ab, verdienen plötzlich deutlich mehr und erhalten später eine Rückforderung. In beiden Fällen hilft es, die Prämienverbilligung bei jeder grösseren Veränderung kurz zu prüfen.
+
+## Fazit
+
+Ob du Anspruch hast, findest du in wenigen Minuten heraus. Entscheidend sind dein Wohnkanton, dein massgebendes Einkommen und die Frist. Warte nicht auf ein Formular, sondern prüfe deinen Anspruch selbst, vor allem wenn du heute weniger verdienst als vor zwei oder drei Jahren.
+
+Reicht es nicht für eine Verbilligung, kannst du trotzdem sparen: mit der passenden Franchise, einem anderen Modell oder einer günstigeren Kasse. Mehr dazu liest du im Beitrag [Schweizer Krankenkassen](/blog/schweizer-krankenkassen-alles-was-du-wissen-musst.-7). Gerne schauen wir deine [Krankenkasse](/services/krankenkasse), dein [Budget](/services/budgetplanung) und deine [Steuererklärung](/services/steuererklarung) gemeinsam an.`,
+    faq: [
+      {
+        question: "Wer hat Anspruch auf Prämienverbilligung?",
+        answer:
+          "Personen mit obligatorischer Krankenversicherung, deren Einkommen und Vermögen unter den Grenzen ihres Wohnkantons liegen. Im Kanton Zürich liegt die Einkommensgrenze 2027 für Alleinstehende über 25 Jahre ohne Kinder in der Region 1 bei 59'420 Franken.",
+      },
+      {
+        question: "Bekomme ich die Prämienverbilligung automatisch?",
+        answer:
+          "Das hängt vom Kanton ab. In Bern läuft es meist automatisch über die Steuerdaten. In Zürich, im Aargau und in Luzern musst du einen Antrag stellen, auch wenn du vom Kanton Post erhalten hast.",
+      },
+      {
+        question: "Kann ich Prämienverbilligung rückwirkend beantragen?",
+        answer:
+          "In einigen Kantonen ja. Im Kanton Zürich kannst du den Antrag für 2026 noch bis zum 31. März 2027 stellen. Im Aargau ist nach Ablauf der Frist kein Antrag mehr möglich.",
+      },
+      {
+        question: "Wird mir die Prämienverbilligung aufs Konto überwiesen?",
+        answer:
+          "Nein. Der Kanton zahlt sie direkt an deine Krankenkasse. Diese zieht den Betrag von deiner Prämienrechnung ab.",
+      },
+      {
+        question: "Muss ich Prämienverbilligung zurückzahlen?",
+        answer:
+          "Ja, wenn du zu viel erhalten hast, zum Beispiel weil dein Einkommen gestiegen ist. Im Kanton Zürich wird der Betrag nach der definitiven Steuerveranlagung neu berechnet und die Differenz über die Krankenkasse abgerechnet.",
+      },
+      {
+        question: "Bekommen junge Erwachsene in Ausbildung Prämienverbilligung?",
+        answer:
+          "Oft ja. Bei unteren und mittleren Einkommen müssen die Kantone ihre Prämien um mindestens 50 % verbilligen. Im Kanton Zürich zählen dafür in der Regel auch die Steuerdaten der Eltern, selbst wenn die Kinder volljährig sind.",
+      },
+    ],
+    sources: [
+      { label: "Bundesamt für Gesundheit: Faktenblatt Prämienverbilligung (29. September 2026)", href: "https://www.bag.admin.ch/dam/de/sd-web/AkafhnrJfHSO/PG27-FB-Pr%C3%A4mienverbilligung_DE.pdf" },
+      { label: "Bundesamt für Gesundheit: Prämienverbilligung (Mindestregeln für Kinder und junge Erwachsene)", href: "https://www.bag.admin.ch/de/krankenversicherung-praemienverbilligung" },
+      { label: "Bundesamt für Gesundheit: Kantonale Stellen für die Prämienverbilligung (Liste 2025)", href: "https://www.bag.admin.ch/dam/de/sd-web/qWdCRIbMa780/kantonale%20Stellen%20Pr%C3%A4mienverbilligung%202025.pdf" },
+      { label: "Gesundheitsdirektorenkonferenz (GDK): Prämienverbilligung in den Kantonen, Übersicht 2026", href: "https://www.gdk-cds.ch/fileadmin/docs/public/gdk/themen/krankenversicherung/praemienverbilligung/TB_IPV_Synopsis_2026.pdf" },
+      { label: "Kanton Zürich: Prämienverbilligungen 2027 (Medienmitteilung vom 29. September 2026)", href: "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/09/kanton-legt-praemienverbilligungen-2027-fest.html" },
+      { label: "SVA Zürich: Einkommens- und Vermögensgrenzen 2027", href: "https://svazurich.ch/ihr-anliegen/privatpersonen/praemienverbilligung/praemienverbilligung_2027/einkommensgrenzen-2027.html" },
+      { label: "SVA Zürich: Berechnung der Prämienverbilligung (Eigenanteil, Referenzprämie, massgebendes Einkommen)", href: "https://svazurich.ch/unsere-produkte/weitere-produkte/krankenversicherung--kvg-/praemienverbilligung/leistung.html" },
+      { label: "SVA Zürich: Kundeninformation Prämienverbilligung 2027 (Fristen, Auszahlung, Rückforderung)", href: "https://svazurich.ch/dam/sva-dokumente/4000_ipv/4000_vl3_ipv_kundeninformation_2027.pdf" },
+      { label: "SVA Zürich: Änderungen melden", href: "https://svazurich.ch/ihr-anliegen/privatpersonen/praemienverbilligung/haeufige-fragen-zur-praemienverbilligung/aenderungen-melden.html" },
+      { label: "SVA Aargau: Informationsblatt Prämienverbilligung 2027", href: "https://www.sva-aargau.ch/informationsblattpv" },
+      { label: "WAS Luzern: Merkblatt Prämienverbilligung 2027", href: "https://www.was-luzern.ch/sites/default/files/documents/AK_Merkblatt_PV%202027.pdf" },
+      { label: "Kanton Zug: Prämienverbilligung", href: "https://zg.ch/de/gesundheit/krankenversicherung/praemienverbilligung" },
+      { label: "Kanton Glarus: Merkblatt Prämienverbilligung 2026", href: "https://www.gl.ch/public/upload/assets/63123/02%20Merkblatt%20IPV%202026.pdf?fp=1" },
+      { label: "Swissinfo: Das ändert sich 2027 im Kanton Bern (Einkommensgrenzen)", href: "https://www.swissinfo.ch/ger/steuern%2c-pr%c3%a4mien%2c-w%c3%a4rmepumpen%3a-das-%c3%a4ndert-sich-2027-im-kanton-bern/92600756" },
+    ],
+  },
+  {
     slug: "eigenmietwert-abschaffung-2029",
     title: "Eigenmietwert abgeschafft: Was gilt ab 2029 – und was solltest du bis Ende 2028 tun?",
     excerpt:
