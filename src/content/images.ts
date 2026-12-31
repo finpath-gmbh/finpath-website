@@ -41,6 +41,7 @@ export const charts = {
 
 /** Blog header pictures: Pfädi scenes rendered with Higgsfield (gpt_image_2_6), 1344 × 752. */
 export const blogImages = {
+  quellensteuer: img("/images/blog/quellensteuer.webp", 1344, 752),
   eigenmietwert: img("/images/blog/eigenmietwert.webp", 1344, 752),
   skiunfall: img("/images/blog/skiunfall.webp", 1344, 752),
   pensionskasseEinkauf: img("/images/blog/pensionskasse-einkauf.webp", 1344, 752),
