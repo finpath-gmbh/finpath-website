@@ -55,7 +55,7 @@ export const systemsSection = {
   systems: [
     { key: "finly", name: "Finly", tagline: "Dein digitales Dossier", text: "Unser eigenes System: alle Verträge, Dokumente und Aufgaben an einem Ort. Unterschreiben kannst du digital – ganz ohne Papier.", points: ["100+ Datenpunkte pro Person", "Digitale Signatur", "Lückenloses Protokoll jeder Anfrage"] },
     { key: "advisely", name: "Advisely", tagline: "Interaktive Beratung", text: "Statt 40 Seiten PDF zeigen wir dir deine Finanzen interaktiv: Vorsorge, Steuern und Vergleiche verständlich auf einen Blick.", points: ["Vergleiche live im Gespräch", "Klare Empfehlungen", "Bericht jederzeit abrufbar"] },
-    { key: "app", name: "Kundenportal", tagline: "Alles auf dem Handy", text: "Deine Versicherungsübersicht, dein Status und was als Nächstes ansteht – immer dabei.", points: ["Versicherungsübersicht", "Erinnerungen vor Fristen", "Direkter Draht zu deinem Berater"], note: portalStatusNote },
+    { key: "app", name: "Kundenportal", tagline: "Alles auf dem Handy", text: "Alle Verträge in einer App und eine KI, die deine Fragen dazu beantwortet. Wird es wichtig, weiss dein Berater Bescheid.", points: ["Alle Verträge und Fristen", "Antworten aus Police und AVB, mit Quelle", "Direkter Draht zu deinem Berater"], note: portalStatusNote },
   ] satisfies { key: SystemKey; name: string; tagline: string; text: string; points: string[]; note?: string }[],
   notes: [
     { title: "Deine Daten sind geschützt", text: "Bearbeitet nach Schweizer Datenschutzgesetz auf Servern in der Schweiz und der EU, mit digitaler Signatur und klaren Freigaben. Details in der Datenschutzerklärung." },
