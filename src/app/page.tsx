@@ -6,15 +6,15 @@ import { PartnerMarquee } from "@/components/home/PartnerMarquee";
 import { PlansSection } from "@/components/home/PlansSection";
 import { ReferralSection } from "@/components/home/ReferralSection";
 import { SystemsSection } from "@/components/home/SystemsSection";
+import { WishCards } from "@/components/home/WishCards";
 import { Pfaedi } from "@/components/pfaedi/Pfaedi";
 import { CtaBanner } from "@/components/ui/CtaBanner";
-import { FeatureGrid } from "@/components/ui/FeatureGrid";
 import { Icon } from "@/components/ui/Icon";
 import { PhotoStrip } from "@/components/ui/PhotoStrip";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { StatsBar } from "@/components/ui/StatsBar";
-import { homeCta, homeFeatures, homeFeaturesHead, homeHero, homeMeta, homePeople, homeStats, homeWhy } from "@/content/home";
+import { homeCta, homeHero, homeMeta, homePeople, homeStats, homeWhy, homeWishes, homeWishesHead } from "@/content/home";
 import { services } from "@/content/services";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -34,8 +34,8 @@ export default function HomePage() {
         </section>
       </div>
       <section className="container-fp pb-20">
-        <SectionHead {...homeFeaturesHead} mascot={<Pfaedi pose="point" prop="magnifier" mood="grin" hat="purple" look="right" className="h-40 w-auto" />} />
-        <FeatureGrid items={homeFeatures} />
+        <SectionHead {...homeWishesHead} mascot={<Pfaedi pose="point" prop="magnifier" mood="grin" hat="purple" look="right" className="h-40 w-auto" />} />
+        <WishCards items={homeWishes} />
       </section>
       <PartnerMarquee />
       <MasterclassSection />
