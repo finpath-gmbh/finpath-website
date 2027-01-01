@@ -11,6 +11,195 @@ import type { BlogPost } from "./blog";
 
 export const newPosts: BlogPost[] = [
   {
+    slug: "steuererklaerung-2026-unterlagen-checkliste",
+    title: "Steuererklärung 2026: Welche Unterlagen brauche ich?",
+    excerpt:
+      "Die Checkliste für deine Steuererklärung 2026: welche Belege du brauchst, woher du sie bekommst, was du einreichen musst und was du tust, wenn bis zur Frist etwas fehlt.",
+    category: "Steuern",
+    date: "2027-01-01",
+    readingMinutes: 7,
+    image: blogImages.steuern,
+    keyPoints: [
+      "Für fast alle brauchst du vier Dinge: Lohnausweis, Steuerbescheinigungen der Banken per 31. Dezember 2026, Bescheinigung der Säule 3a und den Steuerauszug der Krankenkasse.",
+      "Die meisten Unterlagen kommen im Januar und Februar. Den Lohnausweis bekommst du üblicherweise bis Ende Januar.",
+      "Nicht jeder Beleg muss mit. Was du nicht einreichst, bewahrst du auf, bis deine Veranlagung rechtskräftig ist.",
+      "In Zürich und Basel-Stadt läuft die Frist bis zum 31. März 2027, in Bern für Angestellte bis zum 15. März und in Zug bis zum 30. April.",
+      "Fehlt dir etwas, verlängere die Frist, bevor sie abläuft. Danach ist es meist zu spät.",
+    ],
+    body: `Bald liegt die Aufforderung vom Steueramt im Briefkasten, und du fragst dich: Was muss ich eigentlich alles zusammensuchen? Das Ausfüllen selbst geht oft schneller, als man denkt. Mühsam wird es, wenn mittendrin ein Beleg fehlt.
+
+Mit dieser Checkliste legst du alles bereit, bevor du beginnst. Sie gilt für die Steuererklärung 2026, die du im Frühling 2027 einreichst. Es zählen also dein Einkommen im Jahr 2026 und dein Vermögen am 31. Dezember 2026.
+
+## Welche Unterlagen brauchen fast alle?
+
+Diese Dokumente brauchst du in den meisten Fällen. Rechts siehst du, woher sie kommen.
+
+| Unterlage | Woher du sie bekommst |
+| --- | --- |
+| **Lohnausweis 2026** | vom Arbeitgeber, üblicherweise bis Ende Januar; pro Stelle einer |
+| **Steuerbescheinigung für jedes Konto** | von der Bank oder aus dem E-Banking, Stand 31. Dezember 2026 |
+| **Bescheinigung der Säule 3a** | von der Bank oder Versicherung, bei der du einzahlst |
+| **Steuerauszug der Krankenkasse** | je nach Kasse per Post oder im Kundenportal; die CSS zum Beispiel verschickt ihn Ende Januar |
+| **Zugangscode für die Online-Steuererklärung** | auf dem Schreiben des Steueramts |
+| **Steuererklärung vom letzten Jahr** | aus deinen eigenen Unterlagen |
+
+Die letzte Steuererklärung ist nicht vorgeschrieben, aber deine beste Gedächtnisstütze. Gehe sie Zeile für Zeile durch. So siehst du schnell, welches Konto oder welcher Abzug dieses Jahr noch fehlt.
+
+### Diese Konten gehen leicht vergessen
+
+Du gibst **alle** Bankkonten an, auch wenn fast nichts darauf liegt. Dazu gehören das Mietkautionskonto, Konten bei Smartphone-Banken und Konten im Ausland. Ausgenommen sind nur Guthaben in der Säule 3a und auf Freizügigkeitskonten.
+
+Das lohnt sich auch für dich: Auf Schweizer Zinsen und Dividenden zieht der Bund oft 35 % Verrechnungssteuer ab. Du bekommst sie zurück, wenn du die Erträge in der Steuererklärung angibst.
+
+## Welche Belege brauche ich für meine Abzüge?
+
+Für jeden Abzug brauchst du einen Nachweis oder zumindest eine nachvollziehbare Aufstellung. Die Beträge in dieser Tabelle gelten für die direkte Bundessteuer 2026. Dein Kanton kann andere Höchstbeträge haben.
+
+| Abzug | Das brauchst du dafür |
+| --- | --- |
+| **Arbeitsweg** (höchstens 3'300 Franken) | Rechnung für GA oder Abo; beim Auto die Kilometer und die Anzahl Arbeitstage |
+| **Weiterbildung** (höchstens 13'000 Franken) | Rechnungen für Kurse und Prüfungen, die du selbst bezahlt hast |
+| **Kinderbetreuung** (höchstens 25'800 Franken pro Kind) | Jahresbestätigung von Kita, Hort oder Tagesfamilie |
+| **Säule 3a** (mit Pensionskasse höchstens 7'258 Franken) | Bescheinigung der Bank oder Versicherung |
+| **Einkauf in die Pensionskasse** | Bescheinigung deiner Pensionskasse |
+| **Krankheitskosten** | Steuerauszug der Krankenkasse, Zahnarzt- und Optikerrechnungen |
+| **Spenden** | Spendenbestätigungen |
+| **Schuldzinsen** | Zins- und Schuldenbescheinigung per 31. Dezember 2026 |
+| **Alimente** | Aufstellung der Zahlungen mit Empfängerin oder Empfänger |
+
+Mehr zu den Einzahlungen liest du in den Beiträgen zur [Säule 3a](/blog/saeule-3a-vor-jahresende-checkliste) und zum [Einkauf in die Pensionskasse](/blog/pensionskasse-einkauf-vor-jahresende). Wie du Abzüge gut planst, zeigen unsere [Tipps für tiefere Steuern](/blog/tipps-und-tricks-fur-tiefere-steuern-4).
+
+### Lohnt es sich, Arztrechnungen zu sammeln?
+
+Das hängt von deinem Einkommen ab. Beim Bund und in fast allen Kantonen zählt nur der Teil, der über 5 % deines Nettoeinkommens liegt. Es geht dabei um Kosten, die du selbst bezahlt hast, also auch Franchise, Selbstbehalt und Zahnarzt.
+
+> **Rechenbeispiel (Annahme):** Dein massgebendes Nettoeinkommen beträgt 70'000 Franken. 5 % davon sind 3'500 Franken. Hast du 2026 insgesamt 5'000 Franken selbst bezahlt, kannst du 1'500 Franken abziehen. Bei Kosten von 3'000 Franken gibt es keinen Abzug.
+
+Schau zuerst auf den Steuerauszug der Krankenkasse und zähle grosse Rechnungen dazu. Dann weisst du schnell, ob sich die Suche nach weiteren Belegen lohnt.
+
+## Was brauche ich zusätzlich in besonderen Situationen?
+
+Hake ab, was 2026 auf dich zutrifft:
+
+- **Aktien, Fonds oder ETF:** Steuerbescheinigung oder Steuerauszug des Depots, dazu Belege für Käufe und Verkäufe.
+- **Kryptowährungen:** Auszug des Wallets oder der Plattform per 31. Dezember 2026. Für Bitcoin veröffentlicht die Eidgenössische Steuerverwaltung einen Jahresendkurs.
+- **Eigenheim:** Rechnungen für Unterhalt, Hypothekarzinsen, Versicherung und Verwaltung. Warum du Renovationsbelege jetzt besonders gut aufbewahren solltest, liest du im Beitrag zum [Eigenmietwert](/blog/eigenmietwert-abschaffung-2029).
+- **Arbeitslosigkeit, Mutterschaft oder Militär:** Bescheinigungen über Taggelder, soweit sie nicht im Lohnausweis enthalten sind.
+- **Rente:** Bescheinigungen von AHV, IV, Pensionskasse oder Unfallversicherung.
+- **Kapitalbezug aus der Vorsorge:** Abrechnung mit Datum und Betrag.
+- **Lebensversicherung:** Bescheinigung über den Rückkaufswert.
+- **Erbschaft oder Schenkung:** Namen, Datum und Betrag, auch wenn du selbst etwas verschenkt hast.
+- **Selbständigkeit:** Bilanz und Erfolgsrechnung oder eine Aufstellung von Einnahmen und Ausgaben.
+
+Bist du 2026 volljährig geworden? Dann füllst du jetzt zum ersten Mal selbst eine Steuererklärung für das ganze Jahr aus, auch wenn du noch in Ausbildung bist und nichts verdienst.
+
+### Brauche ich den kostenpflichtigen Steuerauszug der Bank?
+
+Nicht unbedingt. Die meist kostenlose Steuerbescheinigung genügt, du musst die Werte aber selbst übertragen. Ein Steuerauszug fasst alles zusammen, und die elektronische Version liest du direkt in die Steuersoftware ein.
+
+Je nach Bank ist er gratis oder kostet bis zu mehrere hundert Franken (Stand Juli 2026). Bei zwei oder drei Positionen reicht oft die einfache Bescheinigung. Bei vielen Titeln spart dir der Auszug Zeit und Fehler.
+
+## Welche Belege muss ich einreichen und welche nur aufbewahren?
+
+Das ist je nach Kanton verschieden. Im Kanton Zürich zeigt dir die Online-Steuererklärung an, welche Belege Pflicht sind. Ohne sie kannst du nicht abschliessen. Freiwillige Belege sind dort in der Regel nur bei grösseren Beträgen sinnvoll.
+
+Luzern verlangt unter anderem Lohnausweis, Rentenausweise, die 3a-Bescheinigung sowie Bankbelege zu Schulden und Zinsen. In manchen Kantonen schickt der Arbeitgeber den Lohnausweis direkt ans Steueramt.
+
+Drei Regeln helfen dir überall:
+
+1. **Kopien statt Originale:** Viele Steuerämter scannen Papierbelege ein und schicken sie nicht zurück. Im Aargau ist nur der Lohnausweis im Original nötig.
+2. **Abzüge klar benennen:** «Zahnarzt, Rechnung vom 12. Mai» ist besser als «Diverses».
+3. **Alles aufbewahren:** Das Steueramt kann Belege nachfordern, bis deine Veranlagung rechtskräftig ist. Renovationsbelege behältst du bis zum Verkauf des Hauses.
+
+> **Unser Tipp aus der Praxis:** Lege heute auf dem Handy oder Computer einen Ordner «Steuern 2026» und gleich einen zweiten für 2027 an. Fotografiere jede Rechnung, sobald du sie bezahlt hast. Dann ist die Suche im nächsten Januar schon erledigt.
+
+## Bis wann muss ich die Steuererklärung 2026 einreichen?
+
+Massgebend ist das Datum auf deinem Formular oder Schreiben. Diese Auswahl gilt für Angestellte:
+
+| Kanton | Frist und Verlängerung |
+| --- | --- |
+| **Zürich** | 31. März 2027; auf Gesuch bis längstens 30. November |
+| **Bern*** | 15. März; Verlängerung online oder schriftlich |
+| **Aargau*** | 31. März; bis 30. Juni ohne Gesuch und ohne Mahnung |
+| **Luzern** | Datum auf dem Formular; online verlängerbar bis 31. August 2027 |
+| **Zug*** | 30. April; auf Gesuch bis 31. Dezember |
+| **Basel-Stadt** | 31. März 2027; online gratis verlängerbar bis 30. September |
+
+*Bei den Kantonen mit Stern stammt die Angabe aus Unterlagen ohne Jahreszahl oder für das Vorjahr. Prüfe das Datum auf deinem Formular.*
+
+In Zürich steht die Online-Steuererklärung 2026 ab dem 25. Januar 2027 bereit. Vorher kannst du bereits Belege sammeln.
+
+Wirst du an der Quelle besteuert? Dann gelten für dich eigene Regeln. Frage im Zweifel bei deinem kantonalen Steueramt nach.
+
+## Was mache ich, wenn ein Beleg fehlt oder die Zeit nicht reicht?
+
+1. **Beleg nachfordern:** Fehlt der Lohnausweis oder ist er falsch, wende dich direkt an deinen Arbeitgeber. Er ist verpflichtet, jedes Jahr einen auszustellen. Bei Bank, Krankenkasse und Kita hilft oft ein Blick ins Kundenportal.
+2. **Frist verlängern:** Stelle das Gesuch, **bevor** die Frist abläuft. In vielen Kantonen geht das online in wenigen Minuten.
+3. **Nicht einfach abwarten:** Auf die Frist folgt die Mahnung. Sie kostet im Kanton Bern 60 Franken, im Aargau beim ersten Mal 35 Franken. In Zürich ist sie gratis, dafür hast du nur noch 10 Tage Zeit, und diese Frist lässt sich nicht verlängern.
+
+Reagierst du auch auf die Mahnung nicht, schätzt das Steueramt dein Einkommen und Vermögen. Diese Einschätzung fällt in der Regel höher aus als deine eigene Steuererklärung, und du kannst dich nur noch beschränkt dagegen wehren. Dazu kommt eine Busse, bei der direkten Bundessteuer bis zu 1'000 Franken und in schweren Fällen bis zu 10'000 Franken.
+
+> **Aus unseren Beratungen:** Viele schieben die Steuererklärung nicht wegen der Formulare auf, sondern wegen der Belegsuche. Oft fehlt am Schluss nur noch ein einzelnes Dokument, und gerade kleinere Abzüge gehen dabei vergessen. Wer zuerst die Liste abhakt und erst dann ausfüllt, kommt meist in einem Zug durch.
+
+## Fazit
+
+Lohnausweis, Bankbescheinigungen, Säule 3a und Krankenkasse: Damit hast du den grössten Teil beisammen. Ergänze die Belege für deine Abzüge und alles, was 2026 in deinem Leben neu war. Und wenn es knapp wird, verlängerst du die Frist rechtzeitig.
+
+Du möchtest das lieber abgeben? Du schickst uns die Unterlagen, wir machen deine [Steuererklärung](/services/steuererklarung) und prüfen am Schluss auch die Veranlagung. Wenn du schon weisst, dass du 2027 mehr abziehen möchtest, planen wir mit dir auch deine [Altersvorsorge](/services/altersvorsorge).`,
+    faq: [
+      {
+        question: "Welche Unterlagen brauche ich für die Steuererklärung in der Schweiz?",
+        answer:
+          "In den meisten Fällen Lohnausweis, Steuerbescheinigungen aller Bankkonten per 31. Dezember, Bescheinigung der Säule 3a und den Steuerauszug der Krankenkasse. Dazu kommen Belege für Abzüge wie Weiterbildung, Kinderbetreuung, Spenden oder Schuldzinsen.",
+      },
+      {
+        question: "Wann bekomme ich den Lohnausweis 2026?",
+        answer:
+          "Üblicherweise bis Ende Januar 2027. Hast du 2026 die Stelle gewechselt oder mehrere Stellen gehabt, bekommst du von jedem Arbeitgeber einen eigenen Lohnausweis. Fehlt er, frage direkt beim Arbeitgeber nach.",
+      },
+      {
+        question: "Muss ich alle Belege mit der Steuererklärung einreichen?",
+        answer:
+          "Nein, das hängt vom Kanton ab. Im Kanton Zürich zeigt die Online-Steuererklärung an, welche Belege Pflicht sind. Alle anderen bewahrst du auf, bis die Veranlagung rechtskräftig ist.",
+      },
+      {
+        question: "Muss ich ein Konto mit wenig Geld angeben?",
+        answer:
+          "Ja. Du gibst alle Bankkonten an, auch Mietkautionskonten und Konten im Ausland. Nur Guthaben in der Säule 3a und auf Freizügigkeitskonten gehören nicht ins Verzeichnis.",
+      },
+      {
+        question: "Was passiert, wenn ich die Steuererklärung zu spät einreiche?",
+        answer:
+          "Zuerst erhältst du eine Mahnung, je nach Kanton mit Gebühr. Reagierst du nicht, schätzt das Steueramt deine Steuern. Dazu kann eine Busse kommen, bei der direkten Bundessteuer bis zu 1'000 Franken, in schweren Fällen bis zu 10'000 Franken.",
+      },
+      {
+        question: "Kann ich die Frist für die Steuererklärung verlängern?",
+        answer:
+          "Ja, wenn du das Gesuch vor Ablauf der Frist stellst. Im Kanton Zürich ist eine Verlängerung bis längstens 30. November möglich, im Kanton Luzern für Angestellte online bis zum 31. August 2027.",
+      },
+    ],
+    sources: [
+      { label: "Kanton Zürich: Steuererklärung Privatpersonen (Online-Start, Pflichtbelege, Fristerstreckung)", href: "https://www.zh.ch/de/steuern-finanzen/steuern/steuern-natuerliche-personen/steuererklaerung-natuerliche-personen.html" },
+      { label: "Kanton Zürich, Steuerbuch: Aufforderung zur Einreichung der Steuererklärungen 2027 (Frist, Bussen)", href: "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/steuern-finanzen/steuern/vertreter/steuerbuch/zstb-nr-133-1/ZStB-Nr-133-1_Aufforderung-2027.pdf" },
+      { label: "Kanton Zürich, Steuerbuch: Weisung über das Steuererklärungsverfahren (Fristerstreckung, Mahnung)", href: "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-132-1.html" },
+      { label: "Kanton Zürich, Steuerbuch: Kryptowährungen (Deklaration, Nachweis)", href: "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-16-5.html" },
+      { label: "Eidgenössische Steuerverwaltung: Rundschreiben zu Abzügen und Ansätzen 2026", href: "https://www.estv.admin.ch/dam/de/sd-web/sqbIsYvx0tZg/2-220-D-2026-de.pdf" },
+      { label: "Eidgenössische Steuerverwaltung: Leitfaden für zukünftige Steuerpflichtige (Unterlagen, Volljährigkeit, Ermessen)", href: "https://www.estv.admin.ch/dam/de/sd-web/br6OroPN2ZBz/estv-leitfadensteuerpflichtige-de.pdf" },
+      { label: "ch.ch: Lohnausweis", href: "https://ch.ch/de/arbeit/lohnausweis" },
+      { label: "ch.ch: Verrechnungssteuer", href: "https://ch.ch/de/steuern-und-finanzen/steuerarten/verrechnungssteuer" },
+      { label: "Kanton Bern: Abgabefrist, Fristverlängerung, Gebühren", href: "https://www.taxinfo.sv.fin.be.ch/taxinfo/1cce120a-05da-45e8-8968-b66ae236fee5" },
+      { label: "Kanton Aargau: Wegleitung zur Steuererklärung 2025 (Frist, Mahngebühren, Belege)", href: "https://www.ag.ch/media/kanton-aargau/dfr/dokumente/steuern/natuerliche-personen/steuererklaerung/wegleitung-zur-steuererkl-rung-2025-kanton-aargau.pdf" },
+      { label: "Kanton Luzern: Wegleitung zur Steuererklärung 2026 (Belege, Fristerstreckung)", href: "https://steuern.lu.ch/-/media/Steuern/Dokumente/Steuerformulare/2026/Wegleitung930109LU2026VADEFneu.pdf" },
+      { label: "Kanton Zug: Fristerstreckung Steuererklärung", href: "https://zg.ch/de/steuern-finanzen/steuern/natuerliche-personen/fristerstreckung-steuererklaerung" },
+      { label: "Kanton Basel-Stadt: Wegleitung zur Steuererklärung 2026", href: "https://media.bs.ch/original_file/d2ea08f7875b1987c47f5323b96446582a81f30c/15500-fw-np-ste-26-01-b-wegleitung-bf.pdf" },
+      { label: "Zürcher Kantonalbank: Checkliste Steuererklärung", href: "https://www.zkb.ch/de/private/steuern/rechner-hilfsmittel/checkliste-steuererklaerung.html" },
+      { label: "CSS: Krankenkasse und Steuererklärung (Steuerauszug, Krankheitskosten)", href: "https://www.css.ch/de/privatkunden/richtig-versichert/gut-zu-wissen/versicherungstipps/krankenkasse-steuererklaerung.html" },
+      { label: "Moneyland: Bankkonten in der Steuererklärung (5. Februar 2026)", href: "https://www.moneyland.ch/de/bankkonto-steuern-schweiz" },
+      { label: "Moneyland: Kosten für Steuerauszüge (27. Juli 2026)", href: "https://www.moneyland.ch/de/steuerauszug-schweiz-kosten" },
+    ],
+  },
+  {
     slug: "praemienverbilligung-2027-anspruch-antrag",
     title: "Prämienverbilligung 2027: Habe ich Anspruch und wie beantrage ich sie?",
     excerpt:
