@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BlogTeaser } from "@/components/blog/BlogTeaser";
+import { AppTeaser } from "@/components/app/AppTeaser";
 import { HomeHero } from "@/components/home/HomeHero";
 import { MasterclassSection } from "@/components/home/MasterclassSection";
 import { PartnerMarquee } from "@/components/home/PartnerMarquee";
@@ -37,6 +38,7 @@ export default function HomePage() {
         <SectionHead {...homeWishesHead} mascot={<Pfaedi pose="point" prop="magnifier" mood="grin" hat="purple" look="right" className="h-40 w-auto" />} />
         <WishCards items={homeWishes} />
       </section>
+      <AppTeaser />
       <PartnerMarquee />
       <MasterclassSection />
       <section className="fp-lines fp-lines-dark fp-slant relative overflow-hidden bg-brand-purple text-white">
