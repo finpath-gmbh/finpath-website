@@ -11,6 +11,176 @@ import type { BlogPost } from "./blog";
 
 export const newPosts: BlogPost[] = [
   {
+    slug: "quellensteuer-zurueckfordern-antrag-31-maerz",
+    title: "Quellensteuer zurückfordern: Lohnt sich der Antrag bis zum 31. März 2027?",
+    excerpt:
+      "Mit einer nachträglichen ordentlichen Veranlagung holst du Abzüge wie die Säule 3a nach. Der Antrag gilt aber auch für die Folgejahre. So prüfst du vorher, ob er sich lohnt.",
+    category: "Steuern",
+    date: "2026-12-31",
+    readingMinutes: 7,
+    image: blogImages.quellensteuer,
+    keyPoints: [
+      "Für das Steuerjahr 2026 musst du den Antrag bis zum 31. März 2027 einreichen. Diese Frist lässt sich nicht verlängern.",
+      "Einzahlungen in die Säule 3a, Einkäufe in die Pensionskasse und höhere Berufskosten kannst du nur mit einer nachträglichen ordentlichen Veranlagung (NOV) abziehen.",
+      "Wohnst du in der Schweiz, gilt der Antrag auch für alle folgenden Jahre, bis deine Quellensteuerpflicht endet. In Kantonen wie Zürich, Bern und Freiburg kannst du ihn ausdrücklich nicht zurückziehen.",
+      "Die NOV kann auch zu einer Nachzahlung führen, etwa in einer Gemeinde mit hohem Steuerfuss. Rechne deshalb vorher.",
+      "Verdienst du brutto 120'000 Franken oder mehr im Jahr, ist die NOV obligatorisch.",
+    ],
+    body: `Dir wird die Steuer jeden Monat direkt vom Lohn abgezogen, und du fragst dich, ob du einen Teil davon zurückbekommst? Das ist möglich, wenn du Abzüge hast, die im Quellensteuertarif fehlen. Automatisch passiert es aber nicht: Du musst bis zum 31. März einen Antrag stellen.
+
+Bevor du ihn abschickst, solltest du rechnen. Der Antrag bindet dich nämlich über das eine Jahr hinaus, und nicht immer kommt Geld zurück.
+
+## Wer zahlt in der Schweiz Quellensteuer?
+
+Quellensteuer zahlst du, wenn du in der Schweiz wohnst und arbeitest, aber weder den Schweizer Pass noch die Niederlassungsbewilligung C hast. Dein Arbeitgeber zieht sie vom Lohn ab und überweist sie dem Kanton.
+
+**Nicht** an der Quelle besteuert wirst du, wenn deine Ehepartnerin oder dein Ehepartner den Schweizer Pass oder die C-Bewilligung hat und in der Schweiz wohnt. Dasselbe gilt bei einer eingetragenen Partnerschaft. Dann füllst du eine normale Steuererklärung aus.
+
+Auch wer im Ausland wohnt und hier arbeitet, kann quellensteuerpflichtig sein. Für diese Personen gelten eigene Regeln, die wir weiter unten kurz erklären.
+
+## Welche Abzüge fehlen im Quellensteuertarif?
+
+Der Tarif berücksichtigt deinen Zivilstand, deine Kinder und Pauschalen für typische Ausgaben. Beim Bund sind 2026 zum Beispiel 800 Franken Fahrkosten und 3'200 Franken für auswärtiges Essen eingerechnet. Was darüber hinausgeht, kennt der Tarif nicht.
+
+| Im Tarif pauschal enthalten | Nur mit NOV abziehbar |
+| --- | --- |
+| AHV, ALV und Unfallversicherung | Einzahlungen in die **Säule 3a** |
+| Ordentliche Beiträge an die Pensionskasse | Freiwillige **Einkäufe in die Pensionskasse** |
+| Pauschale für Berufskosten | **Effektive Berufskosten**, wenn sie höher sind |
+| Pauschale für Versicherungen | **Weiterbildung** und **Kinderbetreuung** durch Dritte |
+| Kinderabzug je nach Tarif | **Alimente**, **Schuldzinsen** und selbst bezahlte **Krankheitskosten** |
+
+Für viele dieser Abzüge gibt es Höchstbeträge oder einen Selbstbehalt, und sie unterscheiden sich je nach Kanton.
+
+Bis Ende 2020 konntest du die Säule 3a noch mit einer einfachen Tarifkorrektur geltend machen. Das geht nicht mehr. Seit 2021 brauchst du dafür die NOV.
+
+## Was ist die nachträgliche ordentliche Veranlagung?
+
+Mit der nachträglichen ordentlichen Veranlagung, kurz NOV, füllst du eine Steuererklärung aus wie alle anderen. Das Steueramt berechnet deine Steuern neu und rechnet die bezahlte Quellensteuer ohne Zins an. Hast du zu viel bezahlt, bekommst du die Differenz zurück. Hast du zu wenig bezahlt, zahlst du nach.
+
+In der Steuererklärung gibst du dein **weltweites** Einkommen und Vermögen an, also auch Konten oder eine Wohnung im Ausland.
+
+### Wann ist die NOV obligatorisch?
+
+Wohnst du in der Schweiz, wirst du in diesen Fällen auf jeden Fall ordentlich veranlagt:
+
+- **Bruttolohn ab 120'000 Franken im Jahr:** Bei Ehepaaren zählen die Löhne nicht zusammen. Es reicht aber, wenn eine Person die Grenze erreicht.
+- **Weitere Einkünfte ab 3'000 Franken**, die nicht an der Quelle besteuert werden, zum Beispiel aus Vermietung oder Wertschriften.
+- **Vermögen über der kantonalen Grenze:** Im Kanton Zürich sind es 80'000 Franken, für Ehepaare 160'000 Franken. Andere Kantone haben andere Grenzen.
+
+Bei zusätzlichen Einkünften oder Vermögen musst du dich selbst melden. Im Kanton Zürich gilt auch dafür der 31. März. Zudem brauchst du dort eine NOV, wenn du die Verrechnungssteuer zurückfordern möchtest.
+
+## Lohnt sich der Antrag für dich?
+
+Entscheidend sind zwei Dinge: wie hoch deine zusätzlichen Abzüge sind und wo du wohnst.
+
+### Warum der Wohnort so wichtig ist
+
+Der Quellensteuertarif ist innerhalb eines Kantons überall gleich. Bei der NOV zählt dagegen der Steuerfuss deiner Gemeinde. Der Kanton Aargau zeigt, wie gross der Unterschied sein kann: Im Tarif 2026 ist ein Gemeindesteuerfuss von 104 % eingerechnet.
+
+| Gemeinde (Aargau, 2026) | Steuerfuss |
+| --- | --- |
+| Oberwil-Lieli | 48 % |
+| Baden | 89 % |
+| **Im Quellensteuertarif eingerechnet** | **104 %** |
+| Ammerswil und Mellikon | 127 % |
+
+In Baden wirkt der tiefere Steuerfuss bei einer NOV zu deinen Gunsten. In Ammerswil oder Mellikon müssen deine Abzüge zuerst den höheren Steuerfuss ausgleichen, bevor du etwas zurückbekommst.
+
+### Ein Beispiel zum Mitrechnen
+
+> **Rechenbeispiel (Annahme):** Du hast 2026 den Höchstbetrag von 7'258 Franken in die Säule 3a einbezahlt. Bei einem Grenzsteuersatz von 20 % senkt das deine Steuern um rund 1'450 Franken. Liegt die ordentliche Steuer in deiner Gemeinde ohne diesen Abzug 500 Franken über der Quellensteuer, bleiben dir rund 950 Franken. Zahlst du im nächsten Jahr nichts in die Säule 3a ein, zahlst du 500 Franken nach.
+
+| Spricht eher für den Antrag | Spricht eher dagegen |
+| --- | --- |
+| Du zahlst **jedes Jahr** in die Säule 3a ein | Du hast nur **einmal** einen kleinen Abzug |
+| Du planst Einkäufe in die Pensionskasse | Deine Gemeinde hat einen hohen Steuerfuss |
+| Du hast hohe Kosten für Arbeitsweg, Kinderbetreuung oder Weiterbildung | Deine Ausgaben liegen im Rahmen der Pauschalen |
+
+> **Unser Tipp aus der Praxis:** Rechne nicht nur 2026, sondern auch ein Jahr ohne besondere Abzüge. Nutze dafür den Steuerrechner deines Kantons und vergleiche das Ergebnis mit der Quellensteuer auf deinem Lohnausweis. Erst wenn beide Jahre für dich stimmen, reichst du den Antrag ein.
+
+## Kannst du den Antrag wieder zurückziehen?
+
+Rechne nicht damit. Die Kantone Zürich, Bern und Freiburg halten ausdrücklich fest, dass ein eingereichter Antrag nicht zurückgezogen werden kann.
+
+Wohnst du in der Schweiz, wirst du danach **jedes Jahr** ordentlich veranlagt, bis deine Quellensteuerpflicht endet. Das ist zum Beispiel der Fall, wenn du die C-Bewilligung erhältst. Der Arbeitgeber zieht dir die Quellensteuer bis dahin weiterhin ab, und du füllst zusätzlich jedes Jahr eine Steuererklärung aus.
+
+> **Aus unseren Beratungen:** Typisch sind zwei Situationen. Die einen zahlen seit Jahren in die Säule 3a ein und wissen nicht, dass sie den Abzug ohne Antrag gar nicht erhalten. Die anderen möchten wegen einer einzelnen Weiterbildung rasch einen Antrag stellen und merken erst beim Rechnen, dass sie in den Folgejahren draufzahlen könnten. In beiden Fällen hilft ein Vergleich über mehrere Jahre.
+
+## Wie stellst du den Antrag bis zum 31. März 2027?
+
+1. **Unterlagen sammeln:** Lohnausweis 2026, Bescheinigung der Säule 3a oder der Pensionskasse und Belege für weitere Abzüge.
+2. **Vergleich rechnen:** Quellensteuer gemäss Lohnausweis gegen ordentliche Steuer in deiner Gemeinde, einmal mit und einmal ohne besondere Abzüge.
+3. **Antrag einreichen:** Zuständig ist dein Wohnkanton. In Zürich läuft der Antrag online über ZHServices, im Aargau seit 2026 über den eService NOV. Andere Kantone haben ein Formular.
+4. **Bestätigung aufbewahren:** So kannst du belegen, dass du rechtzeitig warst.
+5. **Steuererklärung ausfüllen:** Du erhältst sie nach dem Antrag vom Steueramt. Die Belege reichst du erst dann ein.
+6. **Veranlagung prüfen:** Ist etwas falsch, hast du in der Regel 30 Tage Zeit für eine Einsprache.
+
+Verlässt du die Schweiz vor dem 31. März, musst du den Antrag spätestens bis zu deiner Abmeldung stellen.
+
+### Nur der Tarif ist falsch? Dann reicht eine Korrektur
+
+Vielleicht hat dein Arbeitgeber einen falschen Tarif oder einen falschen Bruttolohn verwendet, etwa weil er von deinem Kind nichts wusste. Dann brauchst du keine NOV. Du beantragst eine **Neuberechnung der Quellensteuer**, in Zürich «Quellensteuerkorrektur» genannt. Auch hier gilt der 31. März des Folgejahres.
+
+Zusätzliche Abzüge kannst du damit nicht geltend machen. Dafür bindet dich die Korrektur auch nicht für die Folgejahre.
+
+### Du wohnst im Ausland?
+
+Dann kannst du eine NOV in der Regel nur verlangen, wenn mindestens 90 % der weltweiten Einkünfte in der Schweiz steuerbar sind, bei Ehepaaren zusammen gerechnet. Den Antrag stellst du jedes Jahr neu.
+
+## Fazit
+
+Die NOV lohnt sich vor allem, wenn du regelmässig hohe Abzüge hast und deine Gemeinde keinen hohen Steuerfuss hat. Für einen einmaligen kleinen Abzug kann sie dich über die Jahre mehr kosten, als sie bringt. Rechne deshalb im Januar oder Februar in Ruhe nach und warte nicht bis Ende März.
+
+Willst du deine Abzüge für 2027 planen? Lies dazu unsere Beiträge zur [Säule 3a](/blog/saeule-3a-vor-jahresende-checkliste) und zum [Einkauf in die Pensionskasse](/blog/pensionskasse-einkauf-vor-jahresende). Bei der [Steuererklärung](/services/steuererklarung) und deiner [Altersvorsorge](/services/altersvorsorge) unterstützen wir dich gerne. Im kostenlosen Erstgespräch klären wir, wo du stehst.`,
+    faq: [
+      {
+        question: "Bis wann muss ich die NOV für 2026 beantragen?",
+        answer:
+          "Bis zum 31. März 2027 bei der Steuerverwaltung deines Wohnkantons. Die Frist kann nicht verlängert werden, und verspätete Anträge werden nicht behandelt. Ziehst du vorher ins Ausland, musst du den Antrag spätestens bis zur Abmeldung stellen.",
+      },
+      {
+        question: "Kann ich die Säule 3a abziehen, wenn ich Quellensteuer zahle?",
+        answer:
+          "Ja, aber nur mit einer nachträglichen ordentlichen Veranlagung. Der Quellensteuertarif berücksichtigt die Säule 3a nicht, und eine einfache Tarifkorrektur reicht seit 2021 nicht mehr aus.",
+      },
+      {
+        question: "Muss ich nach dem Antrag jedes Jahr eine Steuererklärung ausfüllen?",
+        answer:
+          "Ja, wenn du in der Schweiz wohnst. Du wirst bis zum Ende deiner Quellensteuerpflicht jedes Jahr nachträglich ordentlich veranlagt. Wohnst du im Ausland, stellst du den Antrag jedes Jahr neu.",
+      },
+      {
+        question: "Kann ich mit der NOV auch mehr Steuern zahlen?",
+        answer:
+          "Ja. Bei der NOV zählt der Steuerfuss deiner Gemeinde statt des im Tarif eingerechneten Werts, und dein weltweites Einkommen und Vermögen wird berücksichtigt. Sind deine Abzüge klein, kann eine Nachzahlung entstehen.",
+      },
+      {
+        question: "Ab welchem Lohn ist die Steuererklärung trotz Quellensteuer Pflicht?",
+        answer:
+          "Ab einem Bruttolohn von 120'000 Franken im Jahr, wenn du in der Schweiz wohnst. Bei Ehepaaren werden die Löhne nicht zusammengezählt, es genügt aber, wenn eine Person die Grenze erreicht. Auch weitere Einkünfte ab 3'000 Franken oder ein Vermögen über der kantonalen Grenze führen dazu.",
+      },
+      {
+        question: "Was passiert, wenn ich die C-Bewilligung erhalte?",
+        answer:
+          "Ab dem Folgemonat wird dir keine Quellensteuer mehr abgezogen. Du wirst für das ganze Jahr ordentlich veranlagt und füllst eine Steuererklärung aus. Die bereits bezahlte Quellensteuer wird ohne Zins angerechnet.",
+      },
+    ],
+    sources: [
+      { label: "Eidgenössische Steuerverwaltung: Quellensteuer (Fragen und Antworten zu Säule 3a, Frist, Folgejahren)", href: "https://www.estv.admin.ch/de/quellensteuer" },
+      { label: "Eidgenössische Steuerverwaltung: Berechnungsgrundlagen der Quellensteuertarife 2026 (Pauschalen beim Bund)", href: "https://www.estv.admin.ch/dam/de/sd-web/nuQbhdzXDPm0/qst-berechnungsgrundlagen-2026-de.pdf" },
+      { label: "Kanton Zürich: Quellensteuerpflichtige Personen (Pflicht, Ehe, Grenzen, Wohnsitz im Ausland)", href: "https://www.zh.ch/de/steuern-finanzen/steuern/quellensteuer/Quellensteuerpflichtige-Personen.html" },
+      { label: "Kanton Zürich: Nachträgliche ordentliche Veranlagung beantragen (Abzüge, Frist, Vorgehen)", href: "https://www.zh.ch/de/steuern-finanzen/steuern/quellensteuer/nachtraegliche-ordentliche-veranlagung-oder-quellensteuerkorrekt.html" },
+      { label: "Kanton Zürich, Steuerbuch: Merkblatt Quellenbesteuerung von Arbeitnehmerinnen und Arbeitnehmern (Rückzug, Folgejahre, C-Bewilligung)", href: "https://www.zh.ch/de/steuern-finanzen/steuern/treuhaender/steuerbuch/steuerbuch-definition/zstb-87-3.html" },
+      { label: "Kanton Zürich: Quellensteuerkorrektur beantragen", href: "https://www.zh.ch/de/steuern-finanzen/steuern/quellensteuer/quellensteuerkorrektur-beantragen.html" },
+      { label: "Kanton Bern: Merkblatt nachträgliche ordentliche Veranlagung (Rückzug, Folgejahre)", href: "https://www.sv.fin.be.ch/content/dam/sv_fin/dokumente/de/info_10minuten/info-nov_de.pdf" },
+      { label: "Kanton Freiburg: Infos für quellensteuerpflichtige Personen (Rückzug, Einsprache)", href: "https://www.fr.ch/de/steuern/quellensteuer/quellensteuerpflichtige-person-qsp" },
+      { label: "Kanton Thurgau, Steuerpraxis (Stand 2026): Grundsätze der nachträglichen ordentlichen Veranlagung", href: "https://steuerpraxis.tg.ch/steuerpraxis/2026-09/stp-113-nr-1-grundsatze-der-nachtraglich-ordentlichen-veranlagung" },
+      { label: "Kanton Aargau: Berechnungsgrundlagen Quellensteuertarif 2026 (Gemeindesteuerfuss 104 %)", href: "https://www.ag.ch/media/kanton-aargau/dfr/dokumente/steuern/quellensteuer/quellensteuer-arbeitgebende/qust-tarife-und-wegleitungen/qust-berechnungsgrundlagen-tarife-2026.pdf" },
+      { label: "Kanton Aargau: Gemeinde- und Kirchensteuerfüsse 2026", href: "https://www.ag.ch/media/kanton-aargau/dfr/dokumente/steuern/natuerliche-personen/steuerberechnung-tarife-natuerliche-personen/gemeinde-und-kirchensteuerf-sse-2026-v5.pdf" },
+      { label: "Kanton Aargau: Quellensteuerverfahren 2026 (eService NOV)", href: "https://www.ag.ch/media/kanton-aargau/dfr/dokumente/steuern/quellensteuer/quellensteuer-arbeitgebende/qust-merkblaetter-publikationen/quellensteuerverfahren-2026.pdf" },
+    ],
+  },
+  {
     slug: "praemienverbilligung-2027-anspruch-antrag",
     title: "Prämienverbilligung 2027: Habe ich Anspruch und wie beantrage ich sie?",
     excerpt:
