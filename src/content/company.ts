@@ -31,6 +31,8 @@ export const links = {
   privacyPolicyPdf: "/docs/datenschutzerklaerung-finpath.pdf",
   /** TODO(Fynn): referral page is a temporary link; replace with an own address such as finpath.ch/empfehlen. */
   referral: "https://claude.ai/artifact/NyDpCvzGGzEHXDddPM6Fsr",
+  /** Finly, the CRM of Finpath GmbH for other advisors (own website, repo finly-website). */
+  finly: "https://finly.finpath.ch/",
   maps: "https://maps.google.com/?q=S%C3%A4gereistrasse%2024%208152%20Glattbrugg",
 };
 

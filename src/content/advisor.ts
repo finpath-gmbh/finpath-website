@@ -133,7 +133,7 @@ export const advisorTechHero: PageHeroContent = {
 export const techBanner = { text: "Eigene Entwickler. Eigene Systeme. Für Berater gebaut.", imageAlt: "Entwicklung unserer eigenen Software" };
 
 export const techTools = [
-  { name: "Finly", tagline: "CRM & Analyse", text: "Über 100 Datenpunkte pro Kunde, Aufgaben, Dokumente, digitale Signatur und Rechnungen – alles an einem Ort.", image: systemImages.finly },
+  { name: "Finly", tagline: "CRM & Analyse", text: "Über 100 Datenpunkte pro Kunde, Aufgaben, Dokumente, digitale Signatur und Rechnungen – alles an einem Ort.", image: systemImages.finly, link: { label: "Mehr über Finly", href: links.finly } },
   { name: "Advisely", tagline: "Beratungstool", text: "Finanzplanungen, Vergleiche und klare Empfehlungen in einem Bruchteil der üblichen Zeit.", image: systemImages.advisely },
   { name: "Kundenportal", tagline: "App für deine Kunden", text: "Deine Kunden sehen Policen, Dokumente und ihren Status auf dem Handy – und erreichen dich direkt.", image: systemImages.app, note: portalStatusNote },
 ];

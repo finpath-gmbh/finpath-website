@@ -2,7 +2,7 @@
 import { links } from "./company";
 import { archivedPosts } from "./blog-archive";
 import { newPosts } from "./blog-posts";
-import type { ImageAsset, PageHeroContent, PageMeta } from "./types";
+import type { FaqItem, ImageAsset, PageHeroContent, PageMeta, SourceLink } from "./types";
 
 export interface BlogPost {
   slug: string;
@@ -19,9 +19,9 @@ export interface BlogPost {
   keyPoints?: string[];
   body: string;
   /** Frequently asked questions, shown below the text and marked up for search engines. */
-  faq?: { question: string; answer: string }[];
+  faq?: FaqItem[];
   /** Where the figures in the post come from. */
-  sources?: { label: string; href: string }[];
+  sources?: SourceLink[];
 }
 
 /** All posts, newest first. */

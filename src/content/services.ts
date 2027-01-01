@@ -382,6 +382,8 @@ export const serviceDetailTexts = {
   pointsTitle: "Das machen wir für dich",
   factsTitle: "Gut zu wissen",
   factsNote: "Allgemeine Informationen, Stand 2026. Deine persönliche Situation prüfen wir im Gespräch.",
+  faqTitle: "Häufige Fragen",
+  sourcesTitle: "Quellen",
   factsheetTitle: "Du brauchst mehr Informationen?",
   factsheetText: (title: string) => `Alles Wichtige zu «${title}» kompakt in unserem Factsheet. Für weitere Fragen sind wir jederzeit für dich da.`,
   factsheetDownload: "Factsheet herunterladen",

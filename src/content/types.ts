@@ -76,3 +76,15 @@ export interface TeamMember {
   image: ImageAsset;
   text: string;
 }
+
+/** A frequently asked question with its answer (plain text). */
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+/** Where a figure or statement comes from. */
+export interface SourceLink {
+  label: string;
+  href: string;
+}
