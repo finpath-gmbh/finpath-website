@@ -2,19 +2,19 @@
 import { customerCount, links } from "./company";
 import { photos } from "./images";
 import type { PhotoStripItem } from "@/components/ui/PhotoStrip";
-import type { CtaBannerContent, Feature, PageMeta, SectionContent, Stat } from "./types";
+import type { CallToAction, CtaBannerContent, Feature, PageMeta, SectionContent, Stat } from "./types";
 
 export const homeMeta: PageMeta = {
   title: "Finpath – Unabhängige Finanzberatung, 100 % digital",
   description:
-    "Versicherungen, Vorsorge, Steuern, Eigenheim und Vermögen: Finpath bringt deine Finanzen in Ordnung und bleibt danach an deiner Seite.",
+    "Prämien prüfen, Überblick gewinnen, ehrlich beraten werden: Finpath bringt Versicherungen, Vorsorge und Steuern in Ordnung und bleibt an deiner Seite.",
 };
 
 export const homeHero = {
   eyebrow: "Unabhängige Finanzberatung · 100 % digital",
   title: "Ein letztes Mal über Finanzen sprechen –",
   highlight: "aber richtig.",
-  text: "Versicherungen, Vorsorge, Steuern, Eigenheim und Vermögen: Wir bringen deine Finanzen in Ordnung und bleiben danach an deiner Seite. Ein Ansprechpartner, ein Plan, ein Leben lang.",
+  text: "Zahlst du zu viel Prämie? Fehlt dir der Überblick? Wir prüfen Versicherungen, Vorsorge und Steuern, bringen alles an einen Ort und sagen dir ehrlich, was sich lohnt. Ein Ansprechpartner, ein Leben lang.",
   badges: ["Mit Erfolgsgarantie", "100 % digital", "Expertengeprüft"],
   primary: { label: "Kostenloses Erstgespräch buchen", href: links.booking },
   primaryNote: "15 Minuten per Videocall · kostenlos und unverbindlich",
@@ -32,16 +32,39 @@ export const homeStats: Stat[] = [
   { value: "1", label: "Ansprechpartner, ein Leben lang" },
 ];
 
-export const homeFeaturesHead: SectionContent = {
-  eyebrow: "Bekomme deine Finanzen in den Griff",
-  title: "Wir prüfen alles – und begleiten dich Schritt für Schritt",
+export const homeWishesHead: SectionContent = {
+  eyebrow: "Was möchtest du erreichen?",
+  title: "Tiefere Prämien, endlich Überblick, ehrliche Beratung",
 };
 
-export const homeFeatures: Feature[] = [
-  { icon: "RefreshCw", title: "Lebenslange Prüfung", text: "Eine Analyse – danach prüfen wir laufend und erinnern dich rechtzeitig an jeden nötigen Schritt." },
-  { icon: "Globe", title: "Zeit- & ortsunabhängig", text: "Beratung per Video, Chat und digitaler Unterschrift. Wann und wo es dir passt." },
-  { icon: "LayoutGrid", title: "Keine Bereiche off-limit", text: "Von der ersten Anlage bis zur letzten Zusatzversicherung: Wir schauen uns alles an." },
-  { icon: "HeartHandshake", title: "Kalkuliert und doch menschlich", text: "Ein ernstes Thema – mit einem persönlichen Gegenüber, das zuhört und Klartext spricht." },
+export interface Wish extends Feature {
+  points: string[];
+  cta: CallToAction;
+}
+
+/** What customers want most, in order of importance. */
+export const homeWishes: Wish[] = [
+  {
+    icon: "PiggyBank",
+    title: "Prämien senken",
+    text: "Wir prüfen deine Versicherungen und vergleichen über 20 Partner. Du siehst, wo du zu viel bezahlst und was ein Wechsel bringt.",
+    points: ["Krankenkasse: Franchise, Modell und Kasse im Vergleich", "Unnötige und doppelte Deckungen finden", "Krankenkassenwechsel inkl. Kündigung erledigen wir"],
+    cta: { label: "Krankenkasse prüfen", href: "/services/krankenkasse" },
+  },
+  {
+    icon: "LayoutGrid",
+    title: "Endlich Überblick",
+    text: "Alle Verträge, Dokumente und Aufgaben in einem digitalen Dossier. Du weisst, was du hast, was fehlt und was als Nächstes ansteht.",
+    points: ["Versicherungen, Vorsorge und Steuern zusammen betrachtet", "Verständlicher Bericht mit klaren Empfehlungen", "Wir melden uns, bevor etwas fällig wird"],
+    cta: { label: "So arbeiten wir", href: "/#systeme" },
+  },
+  {
+    icon: "HeartHandshake",
+    title: "Ehrliche Beratung",
+    text: "Wir erklären dir jede Empfehlung verständlich, und du entscheidest. Passt dein Vertrag, sagen wir dir das auch.",
+    points: ["Unabhängig, ohne Produktgeber im Rücken", "Laufende Betreuung zum Fixpreis", "Ein persönlicher Ansprechpartner, der dich kennt"],
+    cta: { label: "Unser Versprechen", href: "/additional-advantages" },
+  },
 ];
 
 export const partnersMarqueeText = "Täglich im Austausch mit über 20 Partnern in der ganzen Schweiz";

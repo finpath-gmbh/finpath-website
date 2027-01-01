@@ -49,7 +49,7 @@ export const masterclassVisuals = {
 export const systemsSection = {
   head: {
     eyebrow: "Unsere Systeme",
-    title: "Eigene Technologie – damit du mehr Beratung und weniger Papier bekommst",
+    title: "Eigene Technologie – damit du den Überblick behältst",
     text: "Wir arbeiten nicht mit Excel und Ordnern, sondern mit eigener Software und KI. So sehen unsere Systeme aus:",
   } satisfies SectionContent,
   systems: [
